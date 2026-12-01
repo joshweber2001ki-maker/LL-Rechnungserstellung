@@ -4,7 +4,7 @@ Diese Datei ist die fachliche Wahrheit für die Rechnungserstellung. Claude lies
 komplett und wendet sie an. Neue Regeln werden unten unter „Änderungsprotokoll" mit Datum ergänzt
 (Befehl `rechnung regel "..."`). Bei Widerspruch gilt die jüngere Regel.
 
-Stand: 2026-11-17 · Quelle: bisherige Rechnungen 2026, n8n-Workflow, Absprachen mit Josh/Steuerberatung.
+Stand: 2026-12-01 · Quelle: bisherige Rechnungen 2026, n8n-Workflow, Absprachen mit Josh/Steuerberatung.
 
 ---
 
@@ -60,6 +60,8 @@ mehr auf der Rechnung); Creator Handle (für die Leistungsbeschreibung).
     Adress- oder Landzeile. Schweizer UID (`CHE-…`, ggf. mit MWST/TVA/IVA) und EU-USt-IdNr. (Länderkürzel + Ziffern)
     ⇒ Steuer-ID; alles andere ⇒ Referenzzeile ohne Bezeichnung. Die Landzeile davor wird normal erkannt. Je Fall ein
     Hinweis (`info`) in der Zusammenfassung. PLZ-Ort-Zeilen („3013 Bern“) und Straßen zählen nicht dazu.
+  - **Britische Postleitzahlen (01.12.2026):** Zeilen im Format einer UK-Postleitzahl (`SE1 9GL`, `EC1A 1BB`, `M1 1AE`)
+    sind PLZ-/Adresszeilen, nie Referenz- oder Steuernummer. Anlass: Sheet 342 Rituals/Goat Solutions Ltd.
 - Land fehlt und PLZ ist 5-stellig numerisch ⇒ Deutschland annehmen. Sonst: Land aus `customers.yaml`,
   sonst **Rückfrage**.
 - Steht im Feld `pending` ⇒ **keine Rechnung**, Rückfrage.
@@ -201,7 +203,9 @@ in beiden Betriebsmodi.
 - Hat das Register für eine Sheet-Nummer schon eine aktive Reservierung, bekommt ein erneuter Lauf dieselbe Nummer
   (keine Doppelvergabe). Nennt das Finanzsheet für die Zeile eine andere Nummer als das Register, oder ist die
   Sheet-Nummer im Register einem anderen Vorgang zugeordnet ⇒ **Stopp und Rückfrage**.
-- Eine Nummer wird erst beim Anlegen des Entwurfs reserviert, nicht schon bei einem Stopp-Befund. Wird der Entwurf verworfen,
+- Eine Nummer wird erst beim Anlegen des Entwurfs reserviert, nicht schon bei einem Stopp-Befund. **Bei einem Stopp wird
+  auch keine Nummer vorgemerkt** (01.12.2026): `build` nimmt die Laufvormerkung in `out/_vergeben.json` zurück, damit
+  folgende Events am selben Tag keine Lücke bekommen. Wird der Entwurf verworfen,
   bleibt die Zeile mit Status `verworfen` + Grund (Lücke erklärbar). Nächster Entwurf nimmt die nächste freie
   Nummer – eine verworfene Nummer wird **nicht** wiederverwendet.
 - Ausnahme (17.11.2026): Verworfene Nummern, die **nie verschickt** wurden (weder an Kunde noch Creator:in), gibt Josh
@@ -411,6 +415,10 @@ leistendes Unternehmen). Stornos und Neudrucke älterer Rechnungen behalten das 
 ---
 
 ## Änderungsprotokoll
+
+- 2026-12-01 · Regel 3: Britische Postleitzahlen gelten als PLZ, nicht als Referenznummer (Anlass Sheet 342 Rituals,
+  „SE1 9GL“). Regel 8: Bei einem Stopp wird keine Nummer vorgemerkt (Anlass Lauf 01.12.: Stopps 340/341/342 hatten
+  Nummern in `out/_vergeben.json` belegt). Sheet 340 Salamander/Daniel Reith nach Sheet-Korrektur freigegeben (Josh).
 
 - 2026-11-28 · Regel 7a erweitert: Vertragsabgleich prüft auch die Rechnungsvorgaben des Vertrags (Zahlungsziel,
   Rechnungsadresse, Leistungsbezeichnung, Leistungszeitraum, Referenzen, Versandweg, Vergütung, Steuer/KSK) und meldet

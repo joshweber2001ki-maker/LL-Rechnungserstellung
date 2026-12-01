@@ -100,7 +100,17 @@ def assign_numbers(row, rows, out_root, issue, modus):
     state[str(row["nummer"])] = result
     state_file.parent.mkdir(parents=True, exist_ok=True)
     state_file.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
-    return result, findings
+    return dict(result, _neu_vorgemerkt=True), findings
+
+
+def release_numbers(out_root, nummer):
+    """Nimmt die Vormerkung einer Sheet-Nummer aus out/_vergeben.json zurück (Stopp-Befund, Regel 8)."""
+    state_file = Path(out_root) / "_vergeben.json"
+    if not state_file.exists():
+        return
+    state = json.loads(state_file.read_text(encoding="utf-8"))
+    if state.pop(str(nummer), None) is not None:
+        state_file.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def cmd_build(a):
@@ -134,7 +144,7 @@ def cmd_build(a):
                          number_fee=nr_fee or "ENTWURF", expenses=expenses, lang_override=a.lang)
     res["findings"] = num_findings + res["findings"]
     if num_info:
-        res["meta"]["nummern"] = num_info
+        res["meta"]["nummern"] = {k: v for k, v in num_info.items() if not k.startswith("_")}
     res["sheet_max_numbers"] = sheet.max_numbers(rows, row.get("jahr") or issue.year)
     res["row"] = row
     befund = {k: res[k] for k in ("findings", "tax_case", "meta", "sheet_max_numbers", "row")}
@@ -142,6 +152,12 @@ def cmd_build(a):
     stop = any(x["level"] == "stop" for x in res["findings"])
     print(json.dumps({"findings": res["findings"], "tax_case": res["tax_case"], "meta": res["meta"]}, ensure_ascii=False, indent=2, default=str))
     if stop or not res["customer"]:
+        # Regel 8 (01.12.2026): Bei Stopp wird keine Nummer vorgemerkt – Vormerkung dieses Aufrufs zurücknehmen,
+        # damit folgende Events keine Lücke bekommen.
+        if num_info and num_info.get("_neu_vorgemerkt"):
+            release_numbers(out.parent, row["nummer"])
+        if num_info:
+            num_info.pop("_neu_vorgemerkt", None)
         return 3
     for key in ("customer", "fee"):
         doc = res[key]

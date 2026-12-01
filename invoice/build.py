@@ -51,6 +51,8 @@ BARE_VAT_PATTERN = re.compile(
     re.I)
 # Kennung ohne Bezeichnung: enthält Ziffern, kein Wort aus 3+ Buchstaben (sonst wäre es z. B. "3013 Bern" oder eine Straße)
 BARE_ID_PATTERN = re.compile(r"^(?=.*\d)(?!.*[A-Za-zÄÖÜäöüß]{4,})(?!\d{4,5}\s+[A-Za-zÄÖÜäöüß])[A-Za-z0-9.\-/\s]{4,}$")
+# Regel 3 (01.12.2026): Britische Postleitzahlen (z. B. "SE1 9GL", "EC1A 1BB", "M1 1AE") sind PLZ, keine Referenznummer.
+UK_POSTCODE_PATTERN = re.compile(r"^(?:[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}|GIR\s*0AA)$", re.I)
 MONTHS_DE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
 MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
@@ -99,6 +101,8 @@ def parse_recipient(raw, customers_cfg, customer_name):
     trailing = []
     while len(out_lines) > 1:
         last = out_lines[-1].strip()
+        if UK_POSTCODE_PATTERN.match(last):
+            break
         if BARE_VAT_PATTERN.match(last):
             trailing.insert(0, ("id", last))
         elif BARE_ID_PATTERN.match(last) and last.lower() not in COUNTRY_NAMES:
