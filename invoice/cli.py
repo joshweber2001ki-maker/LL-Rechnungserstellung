@@ -145,6 +145,14 @@ def cmd_build(a):
     res["findings"] = num_findings + res["findings"]
     if num_info:
         res["meta"]["nummern"] = {k: v for k, v in num_info.items() if not k.startswith("_")}
+    # Regel 18 (01.12.2026): zuständige Mitarbeiterin für Rückfragen
+    from . import team
+    person, grund = team.zustaendig(row)
+    res["meta"]["betreuung"] = person
+    res["meta"]["betreuung_grund"] = grund
+    for fnd in res["findings"]:
+        if fnd["level"] in ("stop", "warn", "warning"):
+            fnd["nachfragen_bei"] = person or "Josh (Zuständigkeit offen)"
     res["sheet_max_numbers"] = sheet.max_numbers(rows, row.get("jahr") or issue.year)
     res["row"] = row
     befund = {k: res[k] for k in ("findings", "tax_case", "meta", "sheet_max_numbers", "row")}

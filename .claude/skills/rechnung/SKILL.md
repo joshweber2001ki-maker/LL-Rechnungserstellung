@@ -161,6 +161,11 @@ Für jedes Event des Tages:
     eigener kurzer Befund und im Betreff als Rückfrage gezählt. Liegt so ein Fall vor, zusätzlich `PushNotification`
     mit einem Satz je Fall. Beim manuellen `rechnung erstellen` steht das Ergebnis im Chat vor der Freigabe.
 
+**Wen fragen (Regel 18):** Jeder Stopp, jede Warnung und jede Rückfrage in Zusammenfassung und Chat bekommt den Zusatz
+„Bei <Name> nach <was fehlt> fragen“ – Name aus `befund.json` → `meta.betreuung` bzw. `findings[].nachfragen_bei`
+(Quelle `config/team.yaml`; Speaking/Events ⇒ Nicole). Ohne Zuordnung: „Zuständigkeit offen – wer betreut <Creator>?“.
+Reine Finance-/Steuer-/Code-Fragen ohne Namen.
+
 Niemals: Finanzsheet schreiben, Mails senden, Nummern raten, bei Stopp-Befund trotzdem rendern.
 
 ## Zahlungserinnerungen (Regel 15) – jeder Tageslauf, auch ohne Events, in beiden Modi

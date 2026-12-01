@@ -413,6 +413,19 @@ leistendes Unternehmen). Stornos und Neudrucke älterer Rechnungen behalten das 
 - Zusammenfassung an finance@: Anzahl, Lücken in den Nummernkreisen, Rechnungen ohne PDF, geschätzte Daten,
   Dubletten. Werkzeug: `python3 -m invoice.steuerbuero`, Ablauf im Skill.
 
+## 18. Zuständigkeit im Team – wen fragen? (Regel vom 01.12.2026)
+
+- Wer welche Creator:innen betreut, steht in `config/team.yaml` (Angabe Josh):
+  Caro – Marco, Daniel · Alice – Katrin, Kira, Julie · Laura – Emma, Marina, Annahita ·
+  Wendy – Jan, Selina, Amelie & Leena · **Nicole – alles rund um Speaking und Events** (geht vor der Creator-Zuordnung;
+  erkannt an Stichwörtern wie Speaking, Keynote, Panel, Event, Summit, Workshop in Kunde/Leistungen).
+- Fehlt zum Erstellen einer Rechnung etwas oder ist etwas unklar (Stopp, Warnung, Vertragsabweichung, fehlende
+  Vorgangs-/PO-Nummer, fehlende VAT-ID, Land unklar, Betrag weicht vom Vertrag ab …), steht in Zusammenfassung und Chat
+  direkt dabei, wen Josh fragen kann: **„Bei <Name> nach <was fehlt> fragen“** (z. B. „Bei Caro nach der PO-Nummer von
+  Goat fragen“). `build` schreibt die Person in `meta.betreuung` und bei Stopps/Warnungen in `nachfragen_bei`.
+- Keine Zuständigkeit hinterlegt ⇒ „Zuständigkeit offen“ und Josh fragen, wer es ist; danach `config/team.yaml` ergänzen.
+- Fragen, die nur Josh/Finance klären kann (Steuerfall, Regelfrage, Code-Fehler), bekommen keinen Namen.
+
 ## 14. Betriebsmodus
 
 - **Rechnungsnummern laufen in beiden Modi wie produktiv** (Regel 8): Vergabe aus Finanzsheet/Register,
@@ -427,6 +440,9 @@ leistendes Unternehmen). Stornos und Neudrucke älterer Rechnungen behalten das 
 ---
 
 ## Änderungsprotokoll
+
+- 2026-12-01 · Neu Regel 18: Zuständigkeiten im Team (`config/team.yaml`); bei fehlenden/unklaren Angaben steht in
+  Zusammenfassung und Chat „Bei <Name> nach … fragen“ (Josh).
 
 - 2026-12-01 · Regel 3: Fehlt das Land, wird es aus eindeutigen Indizien ergänzt (Landname im Feld, UK-/Präfix-/NL-PLZ,
   PLZ + passende USt-ID), Stopp nur noch bei unklarem/widersprüchlichem Land. Regel 7a/12.11: Fehlende Pflichtreferenz

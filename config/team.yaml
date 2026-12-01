@@ -1,0 +1,27 @@
+# Betreuung im L&L-Team (Angabe Josh, 01.12.2026) – Regel 18.
+# Wer ist für eine Creatorin / einen Vorgang zuständig? Bei Stopps, Rückfragen und fehlenden Angaben steht in
+# Zusammenfassung und Chat „Bei <Name> nachfragen: …“.
+#
+# creators: Vorname(n) der Creator:in (wie im Finanzsheet, ohne Titel) -> Mitarbeiterin
+# themen:   Vorgänge zu Speaking/Events gehen an diese Person, egal welche Creator:in (Erkennung über Stichwörter in
+#           Kunde/Leistungen/Art der Kooperation)
+
+creators:
+  Marco: Caro          # Marco Hausdörfer
+  Daniel: Caro         # Daniel Reith
+  Katrin: Alice        # Katrin Stockinger
+  Kira: Alice          # Kira Marie Löhden
+  Julie: Alice         # Julie Lepique
+  Emma: Laura          # Emma-Isadora Hagen
+  Marina: Laura        # Marina Ziblis
+  Annahita: Laura      # Annahita Esmailzadeh
+  Jan: Wendy
+  Selina: Wendy        # Selina Hehl
+  Amelie: Wendy        # Amelie & Leena
+  Leena: Wendy
+
+themen:
+  speaking_events:
+    person: Nicole
+    stichwoerter: [speaking, speaker, keynote, vortrag, talk, panel, moderation, event, messe, expo, konferenz,
+                   conference, summit, workshop, lesung]
