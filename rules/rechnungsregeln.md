@@ -194,7 +194,7 @@ in beiden Betriebsmodi.
 - **Sonst nur Hinweis, kein Stopp:** Der Entwurf wird trotzdem erzeugt. Die Leistungsbeschreibung kommt weiter aus den
   Sheet-Daten (Regel 7) und wird nicht automatisch an den Vertrag angepasst; ebenso werden Zahlungsziel, Adresse usw.
   nicht automatisch geändert – Josh entscheidet (Korrektur per `rechnung korrigieren`). Jede Abweichung bei den
-  Rechnungsvorgaben zählt im Betreff der Zusammenfassung als Rückfrage und löst eine Push-Nachricht aus.
+  Rechnungsvorgaben zählt in der Chat-Zusammenfassung als Rückfrage und löst eine Push-Nachricht aus.
 - **Kurze Info an Josh** in genau diesen Fällen, jeweils mit Sheet-Nummer und Dateilink, falls vorhanden:
   1. Unstimmigkeit: was steht im Sheet, was im Dokument
   2. Kein Vertrag und kein Angebot gefunden
@@ -364,7 +364,7 @@ angelegt, nie gesendet. Werkzeug: `python3 -m invoice.erinnerung` (pruefen / tex
   Sammelpostfach ohne Ansprechpartner ⇒ „ihr“. Ton freundlich, keine Mahngebühren, keine Fristsetzung.
 - **Keine Mailadresse** im Sheet („Sonderfall“, Portal) ⇒ kein Entwurf, Hinweis „manuell erinnern“.
 - **Information an Josh:** jeder angelegte Entwurf, jede Zurückstellung und jede Rückfrage steht im Chat-Protokoll des
-  Laufs und in der Zusammenfassungsmail (Abschnitt „Zahlungserinnerungen“), bei neuem Entwurf oder neuer Rückfrage
+  Laufs (Chat-Zusammenfassung, Abschnitt „Zahlungserinnerungen“), bei neuem Entwurf oder neuer Rückfrage
   zusätzlich Push. Das Protokoll wird committet und gepusht.
 
 ## 16. Rechnungsdesign Kundenrechnung (Regel vom 17.11.2026)
@@ -426,20 +426,60 @@ leistendes Unternehmen). Stornos und Neudrucke älterer Rechnungen behalten das 
 - Keine Zuständigkeit hinterlegt ⇒ „Zuständigkeit offen“ und Josh fragen, wer es ist; danach `config/team.yaml` ergänzen.
 - Fragen, die nur Josh/Finance klären kann (Steuerfall, Regelfrage, Code-Fehler), bekommen keinen Namen.
 
+## 19. Posteingang finance@ (Regel vom 01.12.2026)
+
+Jeder Tageslauf liest die **neuen** Mails im Posteingang von finance@ einmal und ordnet sie ein. Werkzeug:
+`python3 -m invoice.posteingang` (seit / bekannt / log), Protokoll `register/posteingang.csv` (committen + pushen).
+
+- **Welche Mails:** `in:inbox` seit dem letzten Lauf (`posteingang seit`), ohne Werbung/Social
+  (`-category:promotions -category:social`). Threads, deren neueste Nachricht schon im Protokoll steht, werden
+  übersprungen. Thread immer mit `get_thread` ganz lesen; zählt die neueste Nachricht.
+- **Keine Antwort nötig** (`keine_antwort`): Newsletter, automatische Mails (noreply, Bank, Tools, Kalender,
+  Drive-Freigaben, Zustellbenachrichtigungen, Abwesenheitsnotizen), reine Info/Dank („Rechnung erhalten“, „danke“),
+  letzte Nachricht im Thread ist schon von finance@, oder es liegt bereits ein Entwurf im Thread.
+- **Gehört zum Rechnungslauf** (`rechnung`): Rückmeldungen zu überfälligen Rechnungen (Regel 15), Mails mit PO-/
+  Vorgangsnummern, Adress- oder Rechnungskorrekturen – im jeweiligen Abschnitt behandeln und dort nennen.
+- **Entwurf** (`entwurf`) nur, wenn (1) die Mail wirklich eine Antwort braucht **und** (2) die Antwort sicher aus
+  belegbaren Fakten folgt (Register, Finanzsheet, Rechnungs-PDFs, frühere Mails, `company.yaml`): z. B. Rechnung erneut
+  schicken/PDF anhängen, Rechnungsnummer/Betrag/Fälligkeit nennen, Bankverbindung, Bestätigung eines Eingangs,
+  Weiterleitungsbitte an die richtige Adresse. Antwort im Thread (`replyToMessageId`), `includeSignature: true`, keine
+  eigene Signatur, Sprache und Du/Sie wie die Mail, kurz und freundlich. Nie senden.
+- **Braucht Josh** (`josh`): alles, was eine Entscheidung oder Fachwissen braucht – Zahlungszusagen oder -termine von
+  L&L, Änderungen an Beträgen, Konditionen oder Verträgen, Steuer-/Rechtsfragen, Reklamationen, Mahnungen an L&L,
+  Bewerbungen/Angebote, Unklares. Kein Entwurf; im Chat ein Satz, worum es geht, was zu entscheiden ist und – wenn
+  möglich – ein Antwortvorschlag; Zuständigkeit nach Regel 18 („Bei <Name> nachfragen“), wenn eine Creator-Betreuerin
+  die Info hat.
+- Im Zweifel `josh` statt Entwurf. Im Chat ein eigener Block **Posteingang**; Push, wenn Entwürfe angelegt wurden oder
+  etwas Josh braucht.
+
+## 20. Ausgabe des Tageslaufs (Regel vom 01.12.2026)
+
+- **Keine Zusammenfassungsmail mehr** an finance@ – der Tageslauf sendet überhaupt keine Mail. Die Zusammenfassung steht
+  nur im Chat (gleicher Inhalt wie bisher: Events, Befunde, Vorschläge, Zahlungserinnerungen, Posteingang).
+- Im Chat steht immer der **Link zum Drive-Ordner** mit den Rechnungen des Tages (Schatten:
+  `_parallelbetrieb/<JJJJ-MM-TT>`, `folderId` aus der Upload-Antwort der Brücke ⇒
+  `https://drive.google.com/drive/folders/<folderId>`; produktiv: Monatsordner der Rechnungskopien). Ohne neue PDFs:
+  „heute keine neuen Rechnungen“.
+- Push wie bisher bei Rückfragen, neuen Erinnerungsentwürfen und (Regel 19) Posteingang.
+
 ## 14. Betriebsmodus
 
 - **Rechnungsnummern laufen in beiden Modi wie produktiv** (Regel 8): Vergabe aus Finanzsheet/Register,
   sofortige Reservierung im Register, Commit + Push + Spiegel, Widerspruch Register ↔ Finanzsheet = Stopp.
   Josh verwendet die Claude-Rechnungen; n8n läuft nur noch zum Abgleich.
 - `modus: schatten` – PDFs nach `Locker & Lauter Finanzen/_parallelbetrieb/<Datum>/`, Gmail-Entwurf an den Kunden
-  laut Regel 13a (keiner an die Creatorin), keine Ablage in Rechnungskopien/Kampagnenordner. Vergleichsmail an
-  finance@ mit Abweichungen zur n8n-Rechnung (Betrag, Steuerfall, Texte; vergibt n8n eine andere Nummer, ist das ein
-  Befund – maßgeblich ist die Register-Nummer).
+  laut Regel 13a (keiner an die Creatorin), keine Ablage in Rechnungskopien/Kampagnenordner. Abweichungen zur
+  n8n-Rechnung (Betrag, Steuerfall, Texte; vergibt n8n eine andere Nummer, ist das ein Befund – maßgeblich ist die
+  Register-Nummer) stehen in der Chat-Zusammenfassung (Regel 20).
 - `modus: produktiv` – voller Ablauf nach Abschnitt 8 und 13.
 
 ---
 
 ## Änderungsprotokoll
+
+- 2026-12-01 · Neu Regel 19 Posteingang: neue Mails an finance@ einmal lesen; Antwortentwurf nur, wenn eine Antwort
+  nötig und sicher ist, sonst „braucht Josh“. Neu Regel 20: keine Zusammenfassungsmail mehr, nur Chat; Drive-Ordner-Link
+  immer im Chat (Josh).
 
 - 2026-12-01 · Neu Regel 18: Zuständigkeiten im Team (`config/team.yaml`); bei fehlenden/unklaren Angaben steht in
   Zusammenfassung und Chat „Bei <Name> nach … fragen“ (Josh).

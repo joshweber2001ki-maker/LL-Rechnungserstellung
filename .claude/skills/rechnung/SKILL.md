@@ -15,7 +15,7 @@ Das Finanzsheet wird **nie** beschrieben. Nichts wird automatisch per Mail verse
 Modi wie produktiv** (Schritt 5 + 9: Vergabe, sofortige Reservierung im Register, Commit + Push). Im Schattenmodus
 unterscheiden sich nur Ablage und Mails: PDFs nur in
 `Locker & Lauter Finanzen/_parallelbetrieb/<JJJJ-MM-TT>/`, Gmail-Entwurf an den Kunden (Regel 13a), keiner an die
-Creatorin, Vergleichsmail an finance@.
+Creatorin. Keine Mail an finance@ – Ausgabe nur im Chat (Regel 20).
 
 ## Werkzeuge im Repo
 
@@ -151,9 +151,9 @@ Für jedes Event des Tages:
    Push-Konflikt ⇒ `git pull --rebase`, Nummern erneut prüfen (keine Doppelvergabe), nochmal pushen.
    Danach `python3 -m invoice.register mirror` – spiegelt die CSV ins Google Sheet „Rechnungsregister L&L"
    (nur Anzeige für Josh/Laura; die CSV im Repo bleibt die Wahrheit, das Sheet wird bei jedem Lauf überschrieben).
-10. Zusammenfassung per `send_message` an `finance@lockerundlauter.com`, Betreff
-    `Rechnungslauf <Datum>: <n> Entwürfe, <m> Rückfragen` – je Event eine Zeile (Nummer, Kunde, Creator,
-    Steuerfall, Netto/Brutto, Status, Drive-Link), danach alle Befunde im Klartext. Im Schattenmodus zusätzlich
+10. Zusammenfassung **nur im Chat** (Regel 20, keine Mail), oben der Link zum Drive-Ordner des Tages
+    (`https://drive.google.com/drive/folders/<folderId>` aus der Upload-Antwort) – je Event eine Zeile (Nummer, Kunde,
+    Creator, Steuerfall, Netto/Brutto, Status, Drive-Link), danach alle Befunde im Klartext. Im Schattenmodus zusätzlich
     der Vergleich: `meta.sheet_gross` (Rechnungsbetrag laut Finanzsheet = das, was n8n gestellt hat) gegen
     `meta.gross`; weicht es ab, steht der Befund bereits in `findings`. Die n8n-PDF selbst ist per Connector nicht
     lesbar (kein Anhang-Download) – Josh vergleicht das Layout anhand der Freigabe-Mail von n8n.
@@ -206,6 +206,23 @@ Nach den Rechnungen, vor der Zusammenfassung. `git pull` und `data/sheet.json` s
    bis <Datum>, weil … / Rückfrage: … / bereits erinnert am … / keine Adresse). Dazu `bereits_erinnert_offen` kurz
    als Liste, Einträge mit `hinweis` hervorheben. Neuer Entwurf oder neue Rückfrage ⇒ `PushNotification` mit einem
    Satz je Fall. Gibt es gar nichts Überfälliges: eine Zeile „Keine überfälligen Rechnungen ohne Erinnerung“.
+
+## Posteingang finance@ (Regel 19) – jeder Tageslauf, nach den Zahlungserinnerungen
+
+1. `python3 -m invoice.posteingang seit` → Zeitraum; `python3 -m invoice.posteingang bekannt` → schon eingeordnete Threads.
+2. Gmail `search_threads` `in:inbox <seit> -category:promotions -category:social` (`THREAD_VIEW_SUMMARY`, ggf. mehrere
+   Seiten). Threads überspringen, deren neueste Nachricht-ID schon bekannt ist oder deren letzte Nachricht von finance@ ist.
+3. Jeden übrigen Thread mit `get_thread` (`PLAIN_TEXT`) ganz lesen und nach Regel 19 einordnen. Bei Antwortbedarf zuerst
+   `list_drafts` mit `rfc822msgid:`/Betreff prüfen (liegt schon ein Entwurf? ⇒ `keine_antwort`, Grund „Entwurf vorhanden“).
+   Fakten nachschlagen statt raten (Register, `data/sheet.json`, Drive-PDF, frühere Mails).
+4. Entwurf nur bei klarer, belegbarer Antwort: `create_draft` mit `replyToMessageId` = neueste Nachricht, `to` = Absender
+   (Adresse aus `get_thread`, nie aus Suchvorschau), CC wie im Thread, `includeSignature: true`, ggf. PDF-Anhang als
+   Datei-Referenz. Danach sofort `posteingang log <thread> <msg> --aktion entwurf --draft-id <id> …`.
+5. Alle anderen sofort protokollieren (`keine_antwort` / `rechnung` / `josh` mit `--grund`, bei Regel 18 `--frage-an`).
+6. `git add register/posteingang.csv && git commit -m "posteingang: <n> eingeordnet" && git push`.
+7. Im Chat Block **Posteingang**: Entwürfe (Betreff, an wen, Gmail-Link), „Braucht dich“ (je ein Satz: worum, was zu
+   entscheiden, Antwortvorschlag, ggf. „Bei <Name> nachfragen“), „Keine Antwort nötig“ (Anzahl + Stichworte).
+   Push bei Entwurf oder „braucht dich“.
 
 ## Monatsversand ans Steuerbüro (Regel 17) – geplante Aufgabe am 5. des Monats
 
