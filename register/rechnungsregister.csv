@@ -48,7 +48,7 @@ DR-2026-038,kunde,DR,2026,38,308,HIDROFUGAL,Daniel Reith,12.11.2026,1200.0,228.0
 DR-2026-039,kunde,DR,2026,39,315,Casio,Daniel Reith,12.11.2026,3200.0,608.0,3808.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1B6vckq15DrW_ogclSz1hghkMxTeTgxED/view,,r-5382416154283260197,7erog1bequ7jgopf49rnrc8ff3,2026-11-12 06:19,,schatten,
 DR-2026-040,kunde,DR,2026,40,333,Geely,Daniel Reith,19.11.2026,7612.14,1446.31,9058.45,EUR,DE,gesendet,,https://drive.google.com/file/d/19mPiCv5Pw6xK9S0XN7SPHv_yWTWssmto/view,,r-7423848171930014210,72kipahi6dbcvia22sur34m88l,2026-11-19 06:15,2026-11-19,schatten,
 DR-2026-041,kunde,DR,2026,41,229,PALU,Daniel Reith,19.11.2026,625.0,118.75,743.75,EUR,DE,gesendet,,https://drive.google.com/file/d/1gEW3_upneLMeYfrsKKoYEwDg7fFOmDNX/view,,r-1565196479284164080,7l9bo0dqh4m868m5mphppbk7fo,2026-11-19 09:24,2026-11-19,schatten,Event 7l9bo0dqh4m868m5mphppbk7fo trug irrtümlich Sheet 338; Nummer von 338 übernommen (Josh 19.11.)
-DR-2026-042,kunde,DR,2026,42,330,SANVT,Daniel Reith,01.12.2026,1500.0,285.0,1785.0,EUR,DE,entwurf,,,,,6ct0he17s3su91eaoimog58rrc,2026-12-01 07:14,,schatten,
+DR-2026-042,kunde,DR,2026,42,330,SANVT,Daniel Reith,01.12.2026,1500.0,285.0,1785.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1Cr6qx_KEFxLsDOjtiKMPCy2bGmcBs4vb/view,,r6015404590521418640,6ct0he17s3su91eaoimog58rrc,2026-12-01 07:14,,schatten,
 EIH-2026-001,kunde,EIH,2026,1,160,CHRIST,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 EIH-2026-002,kunde,EIH,2026,2,158,E-COMMERCE BERLIN EXPO,Emma-Isadora Hagen,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 EIH-2026-003,kunde,EIH,2026,3,152,PRUEFSTER,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
@@ -289,8 +289,8 @@ LL-2026-169,fee,LL,2026,169,305,Freelance Summit,Marina Ziblis,24.11.2026,1400.0
 LL-2026-170,fee,LL,2026,170,291,Scalable Capital,Annahita Esmailzadeh,24.11.2026,4166.67,791.67,4958.34,EUR,DE,entwurf,,https://drive.google.com/file/d/1jxHs_W9bI3ulnOf58WgVR0OWp40zyQlX/view,,,6phpf8m2qkka75udb66f4t8tn9,2026-11-24 14:43,,schatten,
 LL-2026-171,fee,LL,2026,171,301,Probonio,Kira Marie Löhden,27.11.2026,1200.0,228.0,1428.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1qR78ql5VFjesBjE_O6wNPS9CWiSFIyhX/view,,,0v13kqu6u7glgt5jv6ocvf44te,2026-11-27 07:15,,schatten,
 LL-2026-172,fee,LL,2026,172,,Union Investment,Emma-Isadora Hagen,30.11.2026,7274.25,1382.11,8656.36,EUR,DE,entwurf,,https://drive.google.com/file/d/18i5j3nhCaKcxEGHe1DIJ_3_wEW-7X5y0/view,,,manuell-2026-11-30,2026-11-30 11:46,,schatten,"Sonderfall Union Investment 3. Teilrechnung (25 % Content, ohne Exklusivität); Sheet-Nummer fehlt noch, Josh trägt nach (30.11.)"
-LL-2026-173,fee,LL,2026,173,343,Kolsquare,Sophia Tran,01.12.2026,487.5,92.63,580.13,EUR,EU,entwurf,,,,,4pe1pq4sbflnvaaqkm6juuc8tr,2026-12-01 07:14,,schatten,
-LL-2026-174,fee,LL,2026,174,330,SANVT,Daniel Reith,01.12.2026,375.0,71.25,446.25,EUR,DE,entwurf,,,,,6ct0he17s3su91eaoimog58rrc,2026-12-01 07:14,,schatten,
+LL-2026-173,fee,LL,2026,173,343,Kolsquare,Sophia Tran,01.12.2026,487.5,92.63,580.13,EUR,EU,entwurf,,https://drive.google.com/file/d/1_rgYtpfZJQMKWLFmDSo7-WDH5S-wroUW/view,,,4pe1pq4sbflnvaaqkm6juuc8tr,2026-12-01 07:14,,schatten,
+LL-2026-174,fee,LL,2026,174,330,SANVT,Daniel Reith,01.12.2026,375.0,71.25,446.25,EUR,DE,entwurf,,https://drive.google.com/file/d/1fB9AXWibySqY2NqWLlW-naoWFgCcQcdX/view,,,6ct0he17s3su91eaoimog58rrc,2026-12-01 07:14,,schatten,
 MH-2026-001,kunde,MH,2026,1,161,Brooklyn Soap,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MH-2026-002,kunde,MH,2026,2,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MH-2026-003,kunde,MH,2026,3,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
@@ -324,7 +324,7 @@ MZ-2026-022,kunde,MZ,2026,22,335,Deloitte,Marina Ziblis,,,,,EUR,,altsystem,,,,,,
 MZ-2026-023,kunde,MZ,2026,23,305,Freelance Summit,Marina Ziblis,24.11.2026,7000.0,1330.0,8330.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1Osx3Fm7qxndsCne82BgAFe2COxoskA9P/view,,r-9049220319746899598,37dt7qttkh0jrstm02i3d9nttb,2026-11-24 07:15,,schatten,
 SH-2026-001,kunde,SH,2026,1,302,Die Lizenz zum Erfolg - Buchlaunch,Selina Hehl,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 ST-2026-001,kunde,ST,2026,1,325,Chat GPT,Sophia Tran,17.11.2026,9750.0,0.0,9750.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1gTSI9scb2CrefyXU8bTNtWVA8TdEMGK-/view,,r-6310711836796517967,2pclglmk0mqbh1h5maans4hn1a,2026-11-17 06:16,,schatten,
-ST-2026-002,kunde,ST,2026,2,343,Kolsquare,Sophia Tran,01.12.2026,2045.55,0.0,2045.55,EUR,EU,entwurf,,,,,4pe1pq4sbflnvaaqkm6juuc8tr,2026-12-01 07:14,,schatten,
+ST-2026-002,kunde,ST,2026,2,343,Kolsquare,Sophia Tran,01.12.2026,2045.55,0.0,2045.55,EUR,EU,entwurf,,https://drive.google.com/file/d/1zcq0qwnwKi1FVdtxtUtWS9HkyoNZkYIK/view,,r6690078963933453555,4pe1pq4sbflnvaaqkm6juuc8tr,2026-12-01 07:14,,schatten,
 VE-2026-001,kunde,VE,2026,1,164,Burda,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 VE-2026-002,kunde,VE,2026,2,159,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 VE-2026-003,kunde,VE,2026,3,179,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
