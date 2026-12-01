@@ -118,13 +118,19 @@ def parse_recipient(raw, customers_cfg, customer_name):
             refs.append({"label": "", "value": val})
             findings.append({"level": "info", "text": f"Nummer ohne Bezeichnung am Ende des Empfängerfelds als Referenz übernommen: {val} – Bezeichnung ggf. im Sheet ergänzen."})
     # Land: letzte Zeile oder "…, Land"
-    if out_lines:
-        last = out_lines[-1]
+    # Regel 3 (01.12.2026): steht unter der Landzeile noch eine britische PLZ ("London, UK" / "SE1 9GL"),
+    # wird die Zeile davor auf das Land geprüft.
+    candidates = out_lines[-1:]
+    if len(out_lines) > 1 and UK_POSTCODE_PATTERN.match(out_lines[-1].strip()):
+        candidates = [out_lines[-1], out_lines[-2]]
+    for last in candidates:
         key = last.lower().strip()
         if key in COUNTRY_NAMES:
             country = COUNTRY_NAMES[key]
         elif "," in last and last.split(",")[-1].strip().lower() in COUNTRY_NAMES:
             country = COUNTRY_NAMES[last.split(",")[-1].strip().lower()]
+        if country:
+            break
     cust = customer_override(customers_cfg, customer_name)
     if cust.get("country"):
         country = cust["country"]
