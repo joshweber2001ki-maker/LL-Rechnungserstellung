@@ -71,14 +71,15 @@ Für jedes Event des Tages:
 2. Idempotenz: Event-ID schon im Register oder `find_by_sheet(<N>)` liefert eine aktive Kundenrechnung ⇒
    nur Hinweis in der Zusammenfassung, nichts erzeugen.
 3. `build --datum <heute>` laufen lassen (vergibt die Nummern automatisch, siehe Schritt 5) → Befund lesen.
-   - Stopp-Befund ⇒ in die Zusammenfassung, weiter mit dem nächsten Event.
+   - Stopp-Befund ⇒ in die Zusammenfassung, weiter mit dem nächsten Event (build nimmt die Laufvormerkung selbst zurück).
+   - Land ergänzt (`info` „Land fehlte … ergänzt“, Regel 3) ⇒ kein Stopp, Hinweis in die Event-Zeile.
    - Warnungen ⇒ Entwurf trotzdem erzeugen, Warnungen in die Zusammenfassung.
    - Hinweise (`level: info`, z. B. verwendetes Handle bei Scalable) ⇒ in die Event-Zeile der Zusammenfassung, kein Rückfragegrund.
 4. **Leistungsbeschreibung prüfen** (`out/<N>/<Kundenrechnungs-Nr>.json`, `items[0]`): Titel muss eine
    kurze, lesbare Leistung sein (z. B. „4 × LinkedIn-Beiträge als Co-Author"), Unterzeilen Kampagne/Go Live,
    Handles, Deliverables. Ist der automatische Titel unglücklich (zu lang, Füllwörter, „Content-Paket"),
    formuliere ihn aus den Sheet-Daten besser – **keine** Inhalte erfinden, keine Beträge ändern. JSON anpassen.
-   **Danach Abgleich mit Vertrag/Angebot (Regel 7a):** Kampagnenordner per Connector suchen: `search_files`
+   **Danach Abgleich mit Vertrag/Angebot (Regel 7a) – VOR der Reservierung in Schritt 5:** Kampagnenordner per Connector suchen: `search_files`
    `title contains '<Kunde>' and mimeType = 'application/vnd.google-apps.folder'`, auch ohne Leerzeichen im Kundennamen
    (Sheet „AT World“, Ordner `13_ATWorld_10/2026`). Treffer über `get_file_metadata` (`parentId`) bis zum Ordner
    `<CREATOR> (L&L)` prüfen; Monat steht im Ordnernamen. Darin `search_files` `parentId = '<Kampagnenordner>'` ⇒
@@ -89,7 +90,11 @@ Für jedes Event des Tages:
    Zahlungsziel ↔ `meta.due`/Sheet „Zahlungsfrist“, Rechnungsempfänger/-adresse, Vergütung, Leistungsbezeichnung,
    Leistungszeitraum, Job-/Bestell-/PO-Nummer, Versandweg, Teilzahlungen, Steuer/KSK. Je Abweichung ein Befund
    „<Feld>: Rechnung <x>, Vertrag <y> (<Fundstelle>)“ – zählt als Rückfrage, PushNotification.
-   Ergebnis je Event notieren: ok / Unstimmigkeit / kein Dokument / unklar. Kein Stopp, JSON nicht aus dem Vertrag ändern.
+   Ergebnis je Event notieren: ok / Unstimmigkeit / kein Dokument / unklar. JSON nicht aus dem Vertrag ändern.
+   **Einzige Stopp-Ausnahme (Regel 7a/12.11):** Vertrag verlangt eine PO-/Bestell-/Vorgangs-/Job-Nummer (oder macht
+   die Rechnungsbearbeitung davon abhängig) und sie fehlt im Sheet ⇒ Stopp: `python3 -m invoice.cli freigeben --nummer <N>`,
+   nichts reservieren, rendern oder als Entwurf anlegen; Befund in die Zusammenfassung + PushNotification.
+   Alle anderen Abweichungen: kein Stopp.
 5. Nummern (vergibt `build` selbst, Standard `--nummern auto`; Ergebnis in `befund.json` → `meta.nummern`):
    - Steht für die Zeile schon eine Nummer im Finanzsheet (`Rechnung Creator:in` / `Rechnung L&L`), wird sie übernommen
      (`quelle: finanzsheet`). Widerspricht sie dem Register ⇒ Stopp.

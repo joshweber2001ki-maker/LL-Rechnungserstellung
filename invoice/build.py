@@ -135,15 +135,73 @@ def parse_recipient(raw, customers_cfg, customer_name):
     if cust.get("country"):
         country = cust["country"]
     if country is None:
-        # 5-stellige PLZ in einer der Zeilen ⇒ Deutschland (Landzeile ergänzen, damit alle Rechnungen gleich aussehen)
-        if any(re.match(r"^\d{5}\s+\S", l) for l in out_lines):
-            country = "DE"
-            out_lines.append("Deutschland")
+        # Regel 3 (01.12.2026): Land fehlt ⇒ aus eindeutigen Indizien ergänzen (PLZ-Format, USt-ID-Präfix),
+        # Landzeile anfügen + Hinweis. Nur wenn unklar oder widersprüchlich ⇒ Stopp.
+        country, why = infer_country(out_lines, ids)
+        if country:
+            out_lines.append(COUNTRY_LINE.get(country, country))
+            if country != "DE":
+                findings.append({"level": "info", "text": f"Land fehlte im Empfängerfeld, ergänzt: {COUNTRY_LINE.get(country, country)} ({why}) – bitte im Sheet nachtragen."})
         else:
-            findings.append({"level": "stop", "text": f"Land des Kunden nicht erkennbar (Adresse: {' / '.join(out_lines)}). In customers.yaml hinterlegen."})
+            findings.append({"level": "stop", "text": f"Land des Kunden nicht eindeutig erkennbar ({why}; Adresse: {' / '.join(out_lines)}). Im Sheet ergänzen oder in customers.yaml hinterlegen."})
     if cust.get("vat_id") and not ids:
         ids.append({"label": None, "value": cust["vat_id"]})
     return {"lines": out_lines, "ids": ids, "refs": refs, "country": country, "findings": findings}
+
+
+COUNTRY_LINE = {"DE": "Deutschland", "AT": "Austria", "CH": "Switzerland", "GB": "United Kingdom", "NL": "Netherlands",
+                "BE": "Belgium", "LU": "Luxembourg", "FR": "France", "IT": "Italy", "ES": "Spain", "PT": "Portugal",
+                "DK": "Denmark", "SE": "Sweden", "FI": "Finland", "NO": "Norway", "PL": "Poland", "CZ": "Czech Republic",
+                "IE": "Ireland", "US": "United States"}
+# Präfix-PLZ ("CH-6331", "A-1010", "D-20095", "NL-1012", "L-1234" …)
+PLZ_PREFIX = {"CH": "CH", "A": "AT", "AT": "AT", "D": "DE", "DE": "DE", "NL": "NL", "B": "BE", "BE": "BE", "L": "LU",
+              "LU": "LU", "F": "FR", "FR": "FR", "I": "IT", "IT": "IT", "E": "ES", "ES": "ES", "DK": "DK", "S": "SE",
+              "SE": "SE", "FI": "FI", "FIN": "FI", "N": "NO", "NO": "NO", "PL": "PL", "CZ": "CZ"}
+PLZ5 = {"DE", "FR", "IT", "ES", "FI", "EE", "HR", "LT", "SE", "US"}
+PLZ4 = {"AT", "CH", "BE", "NL", "DK", "LU", "NO", "HU", "BG", "SI", "CY", "PT"}
+VAT_PREFIX = {"EL": "GR", "XI": "GB", "CHE": "CH"}
+
+
+def infer_country(lines, ids):
+    """Regel 3 (01.12.2026): Land aus eindeutigen Indizien. -> (Land | None, Begründung)."""
+    vat = None
+    for i in ids:
+        m = re.match(r"^\s*(CHE|[A-Z]{2})[-\s]?[0-9A-Z]", str(i.get("value", "")).upper())
+        if m:
+            code = VAT_PREFIX.get(m.group(1), m.group(1))
+            if code in COUNTRY_LINE or code in EU or code == "GR":
+                vat = code
+                break
+    plz, plz_why = None, None
+    segs = [seg.strip() for l in lines for seg in str(l).split(",") if seg.strip()]
+    for t in segs:
+        if t.lower() in COUNTRY_NAMES:
+            plz, plz_why = {COUNTRY_NAMES[t.lower()]}, f"Landname „{t}“ im Feld"
+            break
+        if UK_POSTCODE_PATTERN.match(t) or re.search(r"\b[A-Z]{1,2}\d[A-Z\d]?\s\d[A-Z]{2}$", t):
+            plz, plz_why = {"GB"}, "britische PLZ"
+        elif (m := re.match(r"^([A-Z]{1,3})-\s?\d{3,5}\s+\S", t)) and m.group(1) in PLZ_PREFIX:
+            plz, plz_why = {PLZ_PREFIX[m.group(1)]}, f"PLZ mit Länderkennung {m.group(1)}-"
+        elif re.match(r"^\d{4}\s?[A-Z]{2}\s+\S", t):
+            plz, plz_why = {"NL"}, "niederländische PLZ"
+        elif re.match(r"^\d{5}\s+\S", t):
+            plz, plz_why = PLZ5, "PLZ 5-stellig"
+        elif re.match(r"^\d{4}\s+\S", t):
+            plz, plz_why = PLZ4, "PLZ 4-stellig"
+    if plz and len(plz) == 1:
+        (c,) = plz
+        if vat and vat != c:
+            return None, f"{plz_why} ⇒ {c}, USt-ID ⇒ {vat} – widersprüchlich"
+        return c, plz_why + (f" + USt-ID {vat}" if vat else "")
+    if plz and vat:
+        if vat in plz:
+            return vat, f"USt-ID {vat} passt zu {plz_why}"
+        return None, f"USt-ID {vat} passt nicht zu {plz_why}"
+    if plz == PLZ5:
+        return "DE", "PLZ 5-stellig"   # bisherige Regel: 5-stellige PLZ ohne ausländische USt-ID ⇒ Deutschland
+    if vat and not plz:
+        return None, f"nur USt-ID {vat}, keine erkennbare PLZ"
+    return None, "keine eindeutigen Indizien"
 
 
 def customer_override(customers_cfg, name):

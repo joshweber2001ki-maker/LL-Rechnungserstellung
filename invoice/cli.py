@@ -214,6 +214,10 @@ def main(argv=None):
     s.add_argument("--out")
     s.add_argument("--pdf", action="store_true")
     s.set_defaults(fn=cmd_storno)
+    r = sub.add_parser("freigeben", help="Laufvormerkung einer Sheet-Nummer zurücknehmen (Stopp nach build, z. B. Regel 7a/12.11)")
+    r.add_argument("--nummer", required=True)
+    r.add_argument("--out-root", default="out")
+    r.set_defaults(fn=lambda a: (release_numbers(a.out_root, a.nummer), print(f"Vormerkung für {a.nummer} zurückgenommen"), 0)[2])
     a = ap.parse_args(argv)
     return a.fn(a)
 

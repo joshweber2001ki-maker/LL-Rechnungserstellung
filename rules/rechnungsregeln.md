@@ -62,8 +62,12 @@ mehr auf der Rechnung); Creator Handle (für die Leistungsbeschreibung).
     Hinweis (`info`) in der Zusammenfassung. PLZ-Ort-Zeilen („3013 Bern“) und Straßen zählen nicht dazu.
   - **Britische Postleitzahlen (01.12.2026):** Zeilen im Format einer UK-Postleitzahl (`SE1 9GL`, `EC1A 1BB`, `M1 1AE`)
     sind PLZ-/Adresszeilen, nie Referenz- oder Steuernummer. Anlass: Sheet 342 Rituals/Goat Solutions Ltd.
-- Land fehlt und PLZ ist 5-stellig numerisch ⇒ Deutschland annehmen. Sonst: Land aus `customers.yaml`,
-  sonst **Rückfrage**.
+- **Land fehlt (01.12.2026):** Ist das Land aus dem Feld **eindeutig** erkennbar, wird die Landzeile ergänzt und nicht
+  gestoppt (Hinweis `info` „Land ergänzt … – bitte im Sheet nachtragen“). Eindeutig heißt: ein Landname irgendwo im Feld
+  (auch „London, UK“), eine britische PLZ, eine PLZ mit Länderkennung (`CH-6331`, `A-5020`), eine niederländische PLZ
+  (`1012 AB`), oder eine 4-/5-stellige PLZ zusammen mit einer passenden USt-ID (`1010 Wien` + `ATU…`). 5-stellige PLZ
+  ohne ausländische USt-ID ⇒ Deutschland (wie bisher, ohne Hinweis). Sonst `customers.yaml`.
+  **Nur wenn unklar oder widersprüchlich** (z. B. nur USt-ID ohne PLZ, britische PLZ + deutsche USt-ID) ⇒ Stopp.
 - Steht im Feld `pending` ⇒ **keine Rechnung**, Rückfrage.
 
 ## 4. Steuerfall (entscheidet Summenblock + Hinweistexte)
@@ -180,7 +184,14 @@ in beiden Betriebsmodi.
   (Adresse/Portal), **Teilzahlungen/Abrechnungszeitpunkt** und **Steuer/KSK**-Vorgaben. Jede Abweichung ist ein
   Befund mit Fundstelle (Vertragsabschnitt) und beiden Werten, z. B. „Zahlungsziel: Rechnung 30 Tage, Vertrag 60
   Tage (BV ‚Sonstiges‘)“. Anlass: DR-2026-038 Intermate – Vertrag 60 Tage, Rechnung 30 Tage; Kunde musste nachfragen.
-- **Nur Hinweis, kein Stopp:** Der Entwurf wird trotzdem erzeugt. Die Leistungsbeschreibung kommt weiter aus den
+- **Stopp bei fehlender Pflichtreferenz (01.12.2026):** Verlangt der Vertrag für die Rechnung eine Referenz – PO-/
+  Purchase-Order-, Bestell-, Vorgangs-, Job- oder Auftragsnummer, Kostenstelle – oder macht die Bearbeitung der Rechnung
+  davon abhängig, und steht diese Nummer nicht im Sheet beim Rechnungsempfänger ⇒ **Stopp**: kein Rendern, keine
+  Reservierung (Laufvormerkung mit `python3 -m invoice.cli freigeben --nummer <N>` zurücknehmen), kein Mail-Entwurf;
+  Befund + Push an Josh. Deshalb wird der Vertrag **vor** der Reservierung gelesen. Kein Stopp, wenn der Vertrag die
+  Referenz ausdrücklich nicht verlangt („PO/Bestellnummer entfällt“) oder nur „sofern mitgeteilt“ und keine mitgeteilt
+  wurde. Anlass: Sheet 342 Rituals/Goat – Rechnung wird ohne Purchase Order nicht bearbeitet.
+- **Sonst nur Hinweis, kein Stopp:** Der Entwurf wird trotzdem erzeugt. Die Leistungsbeschreibung kommt weiter aus den
   Sheet-Daten (Regel 7) und wird nicht automatisch an den Vertrag angepasst; ebenso werden Zahlungsziel, Adresse usw.
   nicht automatisch geändert – Josh entscheidet (Korrektur per `rechnung korrigieren`). Jede Abweichung bei den
   Rechnungsvorgaben zählt im Betreff der Zusammenfassung als Rückfrage und löst eine Push-Nachricht aus.
@@ -268,6 +279,7 @@ in beiden Betriebsmodi.
    die Gesellschaft lautet, oder wenn die USt-IdNr. im deutschen und englischen Text voneinander abweicht.
 9. Währung ≠ EUR.
 10. Mehr als ein Kalender-Event am Tag mit derselben Sheet-Nummer.
+11. Vertrag verlangt eine Pflichtreferenz (PO-, Bestell-, Vorgangsnummer …), die im Sheet fehlt (Regel 7a).
 
 ## 13. Ablage und Versand
 
@@ -415,6 +427,11 @@ leistendes Unternehmen). Stornos und Neudrucke älterer Rechnungen behalten das 
 ---
 
 ## Änderungsprotokoll
+
+- 2026-12-01 · Regel 3: Fehlt das Land, wird es aus eindeutigen Indizien ergänzt (Landname im Feld, UK-/Präfix-/NL-PLZ,
+  PLZ + passende USt-ID), Stopp nur noch bei unklarem/widersprüchlichem Land. Regel 7a/12.11: Fehlende Pflichtreferenz
+  aus dem Vertrag (PO/Bestell-/Vorgangsnummer) ist ein Stopp mit Hinweis; Vertrag wird dafür vor der Reservierung
+  gelesen. Sheet 342 Rituals verschoben bis PO vorliegt, MH-2026-013/LL-2026-177 freigegeben (Josh).
 
 - 2026-12-01 · Regel 3: Britische Postleitzahlen gelten als PLZ, nicht als Referenznummer (Anlass Sheet 342 Rituals,
   „SE1 9GL“). Regel 8: Bei einem Stopp wird keine Nummer vorgemerkt (Anlass Lauf 01.12.: Stopps 340/341/342 hatten
