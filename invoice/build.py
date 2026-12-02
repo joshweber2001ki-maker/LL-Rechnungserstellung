@@ -500,11 +500,17 @@ def build_invoices(row, creator_addr, *, issue_date=None, number_customer="ENTWU
     expenses_net = Decimal("0")
     if expenses:
         for e in expenses:
-            expense_items.append({"title": e["title"], "net": q(e["net"]), "gross": q(e.get("gross", e["net"])), "pages": e.get("pages")})
-        expenses_net = sum(e["net"] for e in expense_items)
+            # Regel 6 (02.12.2026): netto nur, wenn die Creatorin sich die Vorsteuer aus dem Beleg erstatten lassen kann
+            # ("vorsteuerabzug": true, Standard), sonst brutto ("vorsteuerabzug": false). "charged" = weiterberechneter Betrag.
+            net_e, gross_e = q(e["net"]), q(e.get("gross", e["net"]))
+            abzug = e.get("vorsteuerabzug", True)
+            expense_items.append({"title": e["title"], "net": net_e, "gross": gross_e, "pages": e.get("pages"),
+                                  "vorsteuerabzug": abzug, "charged": net_e if abzug else gross_e})
+        expenses_net = sum(e["charged"] for e in expense_items)
     elif zusatz and zusatz > 0:
         expenses_net = zusatz
-        expense_items.append({"title": ("Auslagen lt. Belegliste" if lang == "de" else "Expenses as per receipts"), "net": zusatz, "gross": zusatz, "pages": None})
+        expense_items.append({"title": ("Auslagen lt. Belegliste" if lang == "de" else "Expenses as per receipts"), "net": zusatz, "gross": zusatz, "pages": None,
+                              "vorsteuerabzug": True, "charged": zusatz})
         findings.append({"level": "warn", "text": f"Zusatzkosten {zusatz} € aus dem Sheet übernommen (Netto-Belegliste bestätigen – Sheet-Wert ist oft brutto)."})
 
     # --- Positionen Kundenrechnung
@@ -552,9 +558,29 @@ def build_invoices(row, creator_addr, *, issue_date=None, number_customer="ENTWU
                 if lang == "de" else
                 "Please note that the artists' social security contributions must be paid directly to the Künstlersozialkasse (KSK) by the exploiter or event organizer in the applicable amount, currently 4.9%, in addition to the net fee stated above.")
 
+    alle_netto = all(e["vorsteuerabzug"] for e in expense_items)
+
+    def add_expense_items():
+        """Auslagen-Positionen (Regel 6) – für alle Steuerfälle gleich."""
+        if len(expense_items) >= 4:
+            # Ab 4 Belegen stehen die Einzelbelege nur in der Anlage-Aufstellung; auf der Rechnung eine Sammelposition
+            # (Regel 6, Josh 16.11.2026).
+            n = len(expense_items)
+            items.append({"title": (("Weiterberechnete Auslagen (netto)" if alle_netto else "Weiterberechnete Auslagen") if lang == "de"
+                                    else ("Reimbursed expenses (net)" if alle_netto else "Reimbursed expenses")),
+                          "lines": [(f"{n} Belege · Aufstellung siehe Anlage, Belege im Anhang" if lang == "de"
+                                     else f"{n} receipts · see schedule in the annex, receipts attached")],
+                          "qty": 1, "unit_price": f(expenses_net), "amount": f(expenses_net)})
+        elif expense_items:
+            items.append({"kind": "group", "title": (("Weiterberechnete Auslagen (netto, Belege im Anhang)" if alle_netto else "Weiterberechnete Auslagen (Belege im Anhang)") if lang == "de"
+                                                     else ("Reimbursed expenses (net, receipts attached)" if alle_netto else "Reimbursed expenses (receipts attached)")), "lines": []})
+            for e in expense_items:
+                items.append({"kind": "sub", "title": e["title"], "qty": 1, "unit_price": f(e["charged"]), "amount": f(e["charged"])})
+
     if tax_case == "CREATOR_AT":
         items.append({"title": title, "lines": sublines + ["inkl. Management Fee" if lang == "de" else "incl. management fee"],
                       "qty": 1, "unit_price": f(creator_net + fee_net), "amount": f(creator_net + fee_net)})
+        add_expense_items()
         net = creator_net + fee_net + expenses_net
         totals = [{"label": "NETTOSUMME:" if lang == "de" else "net amount:", "value": f(net), "style": "sub"},
                   {"label": "UMSATZSTEUER (0 %)*:" if lang == "de" else "VAT (0 %)*:", "value": 0.0},
@@ -563,6 +589,11 @@ def build_invoices(row, creator_addr, *, issue_date=None, number_customer="ENTWU
         notes = [hinweis,
                  f"* Die Leistung ist in Österreich nicht steuerbar; Leistungsort ist {('die ' if customer_country == 'CH' else '')}{land_de} (§ 3a Abs. 6 UStG AT). Die Steuerschuld geht auf den Leistungsempfänger über" + (" (Bezugsteuer, Art. 45 MWSTG)." if customer_country == "CH" else " (Reverse Charge)."),
                  f"Service not subject to Austrian VAT (place of supply: {land_en}). The recipient is liable to account for VAT (reverse charge)."]
+        if expense_items:
+            notes.append(("Die Reisekosten werden " + ("zu Nettokosten " if alle_netto else "") + "als Teil des Entgelts weiterberechnet (Belege im Anhang); "
+                          "die Steuerschuld geht auch insoweit auf den Leistungsempfänger über.") if lang == "de" else
+                         ("Travel expenses are charged " + ("at net cost " if alle_netto else "") + "as part of the consideration for the service (receipts attached); "
+                          "reverse charge applies to the full amount."))
         notes = notes[1:] + [hinweis]
         gross = net
     else:
@@ -578,18 +609,7 @@ def build_invoices(row, creator_addr, *, issue_date=None, number_customer="ENTWU
             items.append({"title": (f"Kostenumlage Künstlersozialabgabe ({satz} % auf {money_txt(creator_net + fee_net, lang)})" if lang == "de"
                                     else f"Cost allocation for artists' social security contribution (KSK, {satz} % of {money_txt(creator_net + fee_net, lang)})"),
                           "qty": 1, "unit_price": f(ksk_umlage), "amount": f(ksk_umlage)})
-        if len(expense_items) >= 4:
-            # Ab 4 Belegen stehen die Einzelbelege nur in der Anlage-Aufstellung; auf der Rechnung eine Sammelposition
-            # (Regel 6, Josh 16.11.2026).
-            n = len(expense_items)
-            items.append({"title": ("Weiterberechnete Auslagen (netto)" if lang == "de" else "Reimbursed expenses (net)"),
-                          "lines": [(f"{n} Belege · Aufstellung siehe Anlage, Belege im Anhang" if lang == "de"
-                                     else f"{n} receipts · see schedule in the annex, receipts attached")],
-                          "qty": 1, "unit_price": f(expenses_net), "amount": f(expenses_net)})
-        elif expense_items:
-            items.append({"kind": "group", "title": ("Weiterberechnete Auslagen (netto, Belege im Anhang)" if lang == "de" else "Reimbursed expenses (net, receipts attached)"), "lines": []})
-            for e in expense_items:
-                items.append({"kind": "sub", "title": e["title"], "qty": 1, "unit_price": f(e["net"]), "amount": f(e["net"])})
+        add_expense_items()
         subtotal = creator_net + fee_net
         ksk_hinweis = ("Hinweis zur Künstlersozialabgabe: Die Kostenumlage ist Teil des Entgelts und unterliegt der Umsatzsteuer." if lang == "de"
                        else "Note on the artists' social security contribution (KSK): the cost allocation is part of the consideration for the service and is treated for VAT purposes in the same way as the fee.")
@@ -614,7 +634,7 @@ def build_invoices(row, creator_addr, *, issue_date=None, number_customer="ENTWU
                 net = subtotal + ksk + expenses_net
                 totals = [{"label": "subtotal:", "value": f(subtotal)}] + ([] if ohne_mwst_ksk else [
                           {"label": "KSK (4,9 % of subtotal):", "value": f(ksk)}]) + [
-                          {"label": "expenses (net):", "value": f(expenses_net)},
+                          {"label": "expenses (net):" if alle_netto else "expenses:", "value": f(expenses_net)},
                           {"label": "net amount:", "value": f(net), "style": "sub"},
                           {"label": "VAT (reverse charge):", "value": 0.0},
                           {"label": "total amount:", "value": f(net), "style": "grand"}]
@@ -634,7 +654,8 @@ def build_invoices(row, creator_addr, *, issue_date=None, number_customer="ENTWU
             else:
                 notes.append("Reverse Charge Procedure applies. The customer is required to account for the VAT.")
             if expense_items:
-                notes[-1] = "Expenses are charged at net cost as part of the consideration for the service; receipts attached. " + notes[-1].replace("Reverse Charge Procedure applies.", "Reverse Charge Procedure applies to the full amount.")
+                notes[-1] = ("Expenses are charged at net cost as part" if alle_netto else
+                             "Expenses are charged at cost (net where input VAT is recoverable, otherwise gross) as part") + " of the consideration for the service; receipts attached. " + notes[-1].replace("Reverse Charge Procedure applies.", "Reverse Charge Procedure applies to the full amount.")
             if ksk_umlage:
                 notes.append(ksk_hinweis)
             notes.append(hinweis)
@@ -664,9 +685,15 @@ def build_invoices(row, creator_addr, *, issue_date=None, number_customer="ENTWU
         customer_doc["annexes"] = [{
             "title": (f"Aufstellung der weiterberechneten Auslagen zu Rechnung {number_customer}" if lang == "de"
                       else f"Schedule of reimbursed expenses for invoice {number_customer}"),
-            "intro": ("Weiterberechnet wird der Nettobetrag der Belege (ohne enthaltene Umsatzsteuer); Belege ohne Umsatzsteuer in voller Höhe. Belege vollständig im Anhang."
-                      if lang == "de" else "Receipts are charged at their net amount (excluding VAT contained); receipts without VAT in full. All receipts attached."),
-            "rows": [{"title": e["title"], "pages": e["pages"], "gross": f(e["gross"]), "net": f(e["net"])} for e in expense_items],
+            "intro": (("Weiterberechnet wird der Nettobetrag der Belege (ohne enthaltene Umsatzsteuer); Belege ohne Umsatzsteuer in voller Höhe. Belege vollständig im Anhang."
+                       if alle_netto else
+                       "Weiterberechnet wird der Nettobetrag, wenn die enthaltene Vorsteuer erstattungsfähig ist, sonst der Bruttobetrag; Belege ohne Umsatzsteuer in voller Höhe. Belege vollständig im Anhang.")
+                      if lang == "de" else
+                      ("Receipts are charged at their net amount (excluding VAT contained); receipts without VAT in full. All receipts attached."
+                       if alle_netto else
+                       "Receipts are charged at their net amount where the VAT contained is recoverable, otherwise at the gross amount; receipts without VAT in full. All receipts attached.")),
+            "col_net": None if alle_netto else ("Berechnet" if lang == "de" else "Charged"),
+            "rows": [{"title": e["title"], "pages": e["pages"], "gross": f(e["gross"]), "net": f(e["charged"])} for e in expense_items],
         }]
 
     # --- Fee-Rechnung (immer Deutsch)

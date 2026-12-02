@@ -168,7 +168,7 @@
   <p>{{ annex.intro }}</p>
   {% if annex.rows %}
   <table class="annex">
-    <thead><tr><th>{{ t.col_no }}</th><th>{{ t.col_receipt }}</th><th>{{ t.col_pages }}</th><th class="num">{{ t.col_gross }}</th><th class="num">{{ t.col_net }}</th></tr></thead>
+    <thead><tr><th>{{ t.col_no }}</th><th>{{ t.col_receipt }}</th><th>{{ t.col_pages }}</th><th class="num">{{ t.col_gross }}</th><th class="num">{{ annex.col_net or t.col_net }}</th></tr></thead>
     <tbody>
       {% for r in annex.rows %}
       <tr><td>{{ loop.index }}</td><td>{{ r.title }}</td><td>{{ r.pages or '' }}</td><td class="num">{{ r.gross | money(d.currency, d.lang) }}</td><td class="num">{{ r.net | money(d.currency, d.lang) }}</td></tr>
