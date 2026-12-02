@@ -264,7 +264,7 @@ Nach den Rechnungen, vor der Zusammenfassung. `git pull` und `data/sheet.json` s
   Betrifft die Regel eine Creatorin/einen Kunden ⇒ zusätzlich `creators.yaml` / `customers.yaml`.
 - **`rechnung sonderfall <N> "<Text>"`** – Einzelfall-Anweisung für genau diese Sheet-Nummer (z. B. Netto-Belegliste,
   abweichende Sprache, Bestellnummer). In `cases/<N>.md` ablegen (Datum, Text) und beim Lauf für N berücksichtigen
-  (`--expenses` aus der Belegliste bauen: `[{"title": "...", "net": 56.07, "gross": 66.72, "pages": "S. 3"}]`).
+  (`--expenses` aus der Belegliste bauen: `[{"title": "...", "net": 56.07, "gross": 66.72, "vorsteuerabzug": true, "pages": "S. 3"}]` – `vorsteuerabzug` je Beleg nach Regel 6: false ⇒ brutto weiterberechnet).
 - **`rechnung status [<Nr>|offen|heute]`** – Registerauszug; `offen` = Status `entwurf`/`gesendet`.
 - **`rechnung gesendet <Nr>`** – Status auf `gesendet` (Datum). **Kein** simbadirekt-Entwurf – das Steuerbüro bekommt
   die Rechnungen gesammelt am 5. des Folgemonats (Regel 17).

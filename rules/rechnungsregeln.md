@@ -110,7 +110,14 @@ sagt explizit etwas anderes (dann Sheet).
 
 ## 6. Fremdkosten / Auslagen
 
-- Weiterberechnung **immer netto** (Creatorinnen sind umsatzsteuerpflichtig). Der Sheet-Wert
+- **Netto oder brutto je Beleg (02.12.2026):** Für jeden Beleg wird geprüft, ob sich die Creatorin die enthaltene
+  Vorsteuer vom Finanzamt zurückholen kann. Ja ⇒ **Nettobetrag** weiterberechnen, nein ⇒ **Bruttobetrag**. Belege ohne
+  USt in voller Höhe. Faustregel: USt des eigenen Sitzlands ist bei umsatzsteuerpflichtigen Creator:innen abziehbar
+  (DE-Creatorin + deutsche USt, AT-Creatorin + österreichische USt); ausländische USt (z. B. deutsche Bahn-USt bei
+  Selina/AT) nur über das Vorsteuervergütungsverfahren (Mindestbetrag 50 € je Jahr) ⇒ im Regelfall brutto.
+  Kleinunternehmer:innen ohne Vorsteuerabzug ⇒ alles brutto. In der Belegliste (`--expenses`) je Beleg
+  `"vorsteuerabzug": true|false`; Anlage zeigt dann Spalte „Berechnet“. Gilt für alle Steuerfälle inkl. CREATOR-AT.
+  Unklarer Fall ⇒ Rückfrage. (Früher: „immer netto“.) Der Sheet-Wert
   „Zusatzkosten" ist nicht verlässlich (teils brutto, teils Belegsumme) ⇒ **jede Rechnung mit
   Zusatzkosten > 0 wird nur als Entwurf mit Rückfrage erstellt**, bis Josh die Netto-Belegliste bestätigt
   (per Chat: `rechnung sonderfall <Nr> "..."`).
@@ -476,6 +483,12 @@ Jeder Tageslauf liest die **neuen** Mails im Posteingang von finance@ einmal und
 ---
 
 ## Änderungsprotokoll
+
+- 2026-12-02 · Regel 6: Reisekosten je Beleg netto, wenn die Creatorin die Vorsteuer zurückholen kann, sonst brutto
+  (statt „immer netto“). Auslagen-Position und Reisekosten-Hinweis jetzt auch im Steuerfall CREATOR-AT (Code-Lücke).
+  Angewendet: SH-2026-002 (Sheet 331 Team Beverage) korrigiert – DB-Tickets brutto, Taxi Wien netto, Auslagen
+  858,07 €; SH-2026-003 (Sheet 277 Open-i) – Uber Wien netto 66,72 €. 277 freigegeben, Rechnung im Namen von Selina
+  als Person, nicht über ihre GmbH (Josh).
 
 - 2026-12-01 · Neu Regel 19 Posteingang: neue Mails an finance@ einmal lesen; Antwortentwurf nur, wenn eine Antwort
   nötig und sicher ist, sonst „braucht Josh“. Neu Regel 20: keine Zusammenfassungsmail mehr, nur Chat; Drive-Ordner-Link
