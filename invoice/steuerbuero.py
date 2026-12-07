@@ -104,6 +104,33 @@ def pick_file(nr, kunde, used):
     return None, cands
 
 
+SUFFIXE = "BCDEFGHIJ"
+
+
+def _sortdatum(it):
+    try:
+        d = datetime.strptime(str(it.get("datum") or "").strip(), "%d.%m.%Y")
+    except ValueError:
+        d = datetime.max
+    return (d, it.get("erstellt_am") or "")
+
+
+def anhang_namen(items):
+    """Dateiname je Anhang (Regel 13): Storno ⇒ `Stornorechnung-<Nr>.pdf`, sonst `Rechnung-<Nr>.pdf`. Doppelt vergebene
+    Nummer ⇒ die zuerst ausgestellte Rechnung behält den Namen, jede weitere bekommt `-B`, `-C` … (`Rechnung-<Nr>-B.pdf`),
+    damit nie zwei Anhänge gleich heißen. Setzt `it['datei']` (und `it['suffix']`)."""
+    by_nr = {}
+    for it in items:
+        by_nr.setdefault(it["nummer"], []).append(it)
+    for nr, lst in by_nr.items():
+        for i, it in enumerate(sorted(lst, key=_sortdatum)):
+            praefix = "Stornorechnung" if it.get("typ") == "storno" else "Rechnung"
+            suffix = "" if i == 0 else f"-{SUFFIXE[i - 1]}"
+            it["suffix"] = suffix.lstrip("-")
+            it["datei"] = f"{praefix}-{nr}{suffix}.pdf"
+    return items
+
+
 def liste(ym, with_drive=True, sheet_json=None):
     year, month = (int(x) for x in ym.split("-"))
     rows = reg.load()
@@ -122,7 +149,7 @@ def liste(ym, with_drive=True, sheet_json=None):
             continue
         it = {"nummer": nr, "typ": r.get("typ"), "datum": r.get("datum"), "kunde": r.get("kunde"),
               "sheet_nummer": r.get("sheet_nummer"), "status": r.get("status"), "datum_geschaetzt": False,
-              "drive_id": drive_id(r.get("drive_kopie")), "quelle": "register"}
+              "drive_id": drive_id(r.get("drive_kopie")), "quelle": "register", "erstellt_am": r.get("erstellt_am", "")}
         items.append(it)
         if it["drive_id"]:
             used.add(it["drive_id"])
@@ -141,15 +168,20 @@ def liste(ym, with_drive=True, sheet_json=None):
             f, cands = pick_file(it["nummer"], it["kunde"], used)
             if f:
                 it["drive_id"], it["quelle"] = f["id"], it["quelle"] + " + Drive: " + "/".join(reversed(f.get("parents", [])[:2]))
+                if str(f.get("name", "")).startswith("Stornorechnung"):
+                    it["typ"] = "storno"
                 used.add(f["id"])
             else:
                 it["kandidaten"] = [{"id": c["id"], "ordner": "/".join(reversed(c.get("parents", [])[:3]))} for c in cands]
+    anhang_namen(items)
     ohne_pdf = [i for i in items if not i["drive_id"]]
     items = [i for i in items if i["drive_id"]]
     from collections import Counter
     for nr, n in Counter(i["nummer"] for i in items + ohne_pdf).items():
         if n > 1:
-            befunde.append(f"{nr} kommt im Monat {n}× vor (verschiedene Vorgänge, alle Dateien angehängt) – bitte prüfen.")
+            namen = ", ".join(f"{i['datei']} ({i.get('kunde') or '?'}, {i.get('datum')})"
+                              for i in sorted(items + ohne_pdf, key=_sortdatum) if i["nummer"] == nr)
+            befunde.append(f"{nr} kommt im Monat {n}× vor (Nummer doppelt vergeben) – Anhänge: {namen}.")
     geschaetzt = [i["nummer"] for i in items + ohne_pdf if i.get("datum_geschaetzt")]
     # Lücken je Nummernkreis zwischen kleinster und größter Nummer des Monats
     luecken, anderer_monat = [], []
@@ -222,8 +254,17 @@ def entwurf(ym, neu=False, sheet_json=None):
         subject = f"Ausgangsrechnungen {MONATE[month - 1]} {year}{suffix}"
         text = (f"Ausgangsrechnungen {MONATE[month - 1]} {year} – {len(part)} Rechnungen "
                 f"(Kundenrechnungen und Management-Fee-Rechnungen):\n\n"
-                + "\n".join(f"{i['nummer']} · {i['datum']} · {i['kunde'] or ''}" for i in part))
-        out = call("draftDrive", to=[SIMBA_A], subject=subject, text=text, fileIds=[i["drive_id"] for i in part])
+                + "\n".join(f"{i['nummer']}{'-' + i['suffix'] if i.get('suffix') else ''} · {i['datum']} · {i['kunde'] or ''}"
+                            + (" (Storno)" if i.get("typ") == "storno" else "")
+                            + (" (Nummer doppelt vergeben)" if sum(x["nummer"] == i["nummer"] for x in items) > 1 else "")
+                            for i in part))
+        namen = [i["datei"] for i in part]
+        out = call("draftDrive", to=[SIMBA_A], subject=subject, text=text, fileIds=[i["drive_id"] for i in part],
+                   names=namen)
+        if out.get("files") and list(out["files"]) != namen:
+            data["befunde"].append(
+                f"Teil {t}: Brücke hat die Anhangnamen nicht übernommen (ältere Apps-Script-Version) – Anhänge heißen wie "
+                f"in Drive. Entwurf vor dem Senden prüfen; bridge/Code.gs neu bereitstellen.")
         write_log({"monat": ym, "teil": f"{t}/{len(teile)}", "nummern": " ".join(i["nummer"] for i in part),
                    "anzahl": len(part), "draft_id": out["draftId"], "erstellt_am": datetime.now().strftime("%Y-%m-%d %H:%M"),
                    "status": "entwurf_angelegt", "notiz": f"{out.get('bytes')} Bytes"})

@@ -88,17 +88,19 @@ function draft(req) {
   return { ok: true, draftId: d.getId(), messageId: d.getMessage().getId() };
 }
 
-/** {to, cc?, subject, text?, html?, fileIds:[...]} → Entwurf mit Drive-Dateien als Anhang (serverseitig, ohne Base64
+/** {to, cc?, subject, text?, html?, fileIds:[...], names?:[...]} → Entwurf mit Drive-Dateien als Anhang (serverseitig, ohne Base64
  *  im Aufruf) – z. B. Monatssammlung Ausgangsrechnungen an simbadirekt. → {ok, draftId, messageId, files, bytes} */
 function draftDrive(req) {
   var atts = [], bytes = 0, names = [];
-  (req.fileIds || []).forEach(function (id) {
+  (req.fileIds || []).forEach(function (id, i) {
     var f = DriveApp.getFileById(id);
     if (f.isTrashed()) throw new Error('Datei im Papierkorb: ' + f.getName() + ' (' + id + ')');
     var b = f.getBlob();
+    // Anhangname: req.names[i] (z. B. Stornorechnung-…, Rechnung-…-B bei doppelter Nummer), sonst Drive-Name
+    var name = (req.names && req.names[i]) || f.getName();
     bytes += b.getBytes().length;
-    atts.push(b.setName(f.getName()));
-    names.push(f.getName());
+    atts.push(b.setName(name));
+    names.push(name);
   });
   if (bytes > 24 * 1024 * 1024) throw new Error('Anhänge zu groß: ' + bytes + ' Bytes');
   var opts = { attachments: atts };

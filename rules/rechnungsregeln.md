@@ -295,6 +295,9 @@ in beiden Betriebsmodi.
   `<CREATOR> (L&L)/02_Partners/01_Bezahlte Partnerschaften/<Jahr>/<NN_Kunde_MM/JJJJ>/06_Rechnungen`
   (Match über Creator + Kunde + Monat; 0 oder >1 Treffer ⇒ nur Rechnungskopien + Hinweis).
 - Dateinamen: `Rechnung-<Nr>.pdf`, `Stornorechnung-<Nr>.pdf`, `Rechnung-<Nr>_Belege.pdf` (Belegbündel).
+  **Doppelt vergebene Nummer (07.12.2026):** Nie zwei Dateien mit gleichem Namen – die zuerst ausgestellte Rechnung
+  behält `Rechnung-<Nr>.pdf`, jede weitere bekommt `-B`, `-C` … (`Rechnung-<Nr>-B.pdf`, Storno analog
+  `Stornorechnung-<Nr>-B.pdf`). Gilt für Drive-Ablage und Anhänge (Steuerbüro, Regel 17).
 - Gmail-Entwürfe (finance@): (a) an den Kunden mit Kundenrechnung, immer (Regel 13a); (b) an die Creatorin mit
   Fee-Rechnung nur im Modus `produktiv`. Nichts wird automatisch gesendet.
 - Ans Steuerbüro (simbadirekt) gehen Rechnungen **nicht einzeln** nach Versand, sondern gesammelt einmal im Monat
@@ -414,6 +417,9 @@ leistendes Unternehmen). Stornos und Neudrucke älterer Rechnungen behalten das 
   Nummern gehen nicht mit.
 - PDFs: Register-Link (`drive_kopie`), sonst Drive-Suche nach `Rechnung-<Nr>.pdf` (Kampagnenordner vor
   `_parallelbetrieb`). Mehrdeutig/nicht gefunden ⇒ nicht anhängen, in der Zusammenfassung mit Kandidaten nennen.
+- **Anhangnamen (07.12.2026):** werden aus dem Register vergeben, nicht vom Drive-Namen übernommen: Storno ⇒
+  `Stornorechnung-<Nr>.pdf`, sonst `Rechnung-<Nr>.pdf`; doppelt vergebene Nummer ⇒ ab der zweiten (nach Rechnungsdatum)
+  `Rechnung-<Nr>-B.pdf`, `-C` … (Regel 13). In der Liste im Mailtext steht dann `<Nr>-B` mit „(Nummer doppelt vergeben)“.
 - Es wird nur ein **Gmail-Entwurf** angelegt (Betreff `Ausgangsrechnungen <Monat> <Jahr>`, Liste der Nummern im Text,
   PDFs als Anhang, über die Brücke `draftDrive`); Josh prüft und sendet. Ein Entwurf je Monat (Protokoll
   `register/steuerbuero.csv`); > 20 MB ⇒ mehrere Teile.
@@ -483,6 +489,11 @@ Jeder Tageslauf liest die **neuen** Mails im Posteingang von finance@ einmal und
 ---
 
 ## Änderungsprotokoll
+
+- 2026-12-07 · Regel 13/17: Dateinamen eindeutig – Storno immer `Stornorechnung-<Nr>.pdf`, doppelt vergebene Nummer ab der
+  zweiten Rechnung `Rechnung-<Nr>-B.pdf` (`-C` …). Steuerbüro-Anhänge bekommen ihre Namen aus dem Register (Brücke
+  `draftDrive` mit `names`, Apps Script neu bereitstellen). Anlass: Monatsversand November mit zwei Anhängen
+  `Rechnung-KML-2026-024.pdf` (MDCT 09.11. / Scalable 24.11.) (Josh).
 
 - 2026-12-02 · Regel 6: Reisekosten je Beleg netto, wenn die Creatorin die Vorsteuer zurückholen kann, sonst brutto
   (statt „immer netto“). Auslagen-Position und Reisekosten-Hinweis jetzt auch im Steuerfall CREATOR-AT (Code-Lücke).

@@ -231,11 +231,13 @@ Nach den Rechnungen, vor der Zusammenfassung. `git pull` und `data/sheet.json` s
    und `list_drafts` mit demselben Betreff. Schon gesendet oder Entwurf vorhanden ⇒ keinen neuen, nur Hinweis.
 3. `python3 -m invoice.steuerbuero liste <JJJJ-MM> --sheet-json data/sheet.json > out/steuerbuero/<JJJJ-MM>.json` lesen:
    `items` (mit PDF), `ohne_pdf` (mit `kandidaten`), `luecken`, `anderer_monat`, `datum_geschaetzt`, `befunde`.
+   Jedes Item hat `datei` = Anhangname nach Regel 13 (`Stornorechnung-<Nr>.pdf`, doppelte Nummer ⇒ `Rechnung-<Nr>-B.pdf`).
 4. `python3 -m invoice.steuerbuero entwurf <JJJJ-MM> --sheet-json data/sheet.json` – legt über die Brücke (`draftDrive`)
    den Entwurf an Postfach A an und schreibt `register/steuerbuero.csv`; dann
    `git add register && git commit -m "steuerbuero: <JJJJ-MM>" && git push`. Brücke kennt `draftDrive`/`info` nicht
    (`unknown action`) ⇒ kein Entwurf; Liste + Hinweis „Apps Script neu bereitstellen (bridge/Code.gs)“ in die
-   Zusammenfassung. Nie per Connector-Base64 Dutzende PDFs laden.
+   Zusammenfassung. Nie per Connector-Base64 Dutzende PDFs laden. Meldet `befunde` „Brücke hat die Anhangnamen nicht
+   übernommen“, heißen die Anhänge noch wie in Drive ⇒ Josh vor dem Senden darauf hinweisen (doppelte Namen möglich).
 5. `send_message` an finance@: Betreff `Steuerbüro <Monat Jahr>: <n> Rechnungen im Entwurf[, <k> offen]`; Inhalt: Entwurf
    (Link/ID, Teile), je Rechnung eine Zeile (Nr · Datum · Kunde · Herkunft), dann ohne PDF (mit Kandidaten),
    Lücken, geschätzte Daten, Dubletten. Bei offenen Punkten zusätzlich `PushNotification`.
