@@ -143,6 +143,11 @@ Für jedes Event des Tages:
      `Invoice <Nr>`; Text = Standardvorlage DE/EN mit Signatur; Anhang Kundenrechnung. Befunde aus der Ausgabe
      (kein Empfänger, kein Ansprechpartner) in die Zusammenfassung, Draft-ID mit in die Zeile.
      Vor jedem neuen Entwurf (auch bei Nacharbeit am selben Tag) erneut `in:sent subject:"<Nr>"` prüfen.
+   - **Direktversand (Regel 13b):** Sheet-Nummer in `config/versand.yaml` und heute ≤ `gueltig_bis` ⇒ statt
+     `create_draft` die Prüfungen 1–5 der Regel 13b; alle bestanden ⇒ `send_message` (gleiche Felder,
+     `includeSignature: true`, gleicher Anhang), dann Register `status=gesendet gesendet_am=…` + Message-ID, commit, push.
+     Eine Prüfung scheitert ⇒ normaler Entwurf + Push „<Nr> nicht versendet, weil …“. Im Chat je Event „versendet“
+     bzw. „Entwurf (Grund)“.
    - an Creatorin (nur `produktiv`) (Adresse: Josh fragen bzw. `creators.yaml` `email`, falls gepflegt; sonst ohne Empfänger),
      Betreff `Management-Fee-Rechnung <LL-Nr> zu <Kundenrechnungs-Nr>`, Anhang Fee-Rechnung.
    - Draft-IDs ins Register (`gmail_draft`).

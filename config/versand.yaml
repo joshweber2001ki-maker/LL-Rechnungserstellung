@@ -1,0 +1,22 @@
+# Direktversand statt Gmail-Entwurf – befristete Ausnahme (Regel 13b, Angabe Josh 07.12.2026)
+#
+# Nur für die hier gelisteten Sheet-Nummern und nur bis einschließlich `gueltig_bis` wird die Kundenrechnung
+# direkt per Gmail send_message an den Kunden geschickt statt als Entwurf angelegt – ohne Freigabe durch Josh.
+# Alles andere (Fee-Rechnungen, Zahlungserinnerungen, Posteingang, andere Sheet-Nummern) bleibt Entwurf.
+# Nach Ablauf gilt wieder ausnahmslos: nur Entwürfe. Datei nicht verlängern ohne neue Angabe von Josh.
+
+gueltig_bis: 2026-12-11
+
+sheet_nummern: [339, 346, 191, 316]
+
+# Bekannte, von Josh akzeptierte Punkte (07.12.2026) – sie bremsen den Versand NICHT. Jeder andere Befund schon.
+akzeptiert:
+  339:
+    - "Katrin Stockinger hat keine USt-IdNr. im Tab Creator-Adressen; Vertrag verlangt 'UID number' – Steuernummer genügt"
+    - "Zahlungsziel: Rechnung 30 Tage (Sheet), Vertrag 30 business days"
+  191:
+    - "Go Live: Sheet 03.12.2026, Vertrag 26.11.2026 – Sheet gilt"
+    - "Vertrag liegt nur als Bild (jpg) vor"
+  346:
+    - "Vertragstext zeigt nur die Unterschrift i.A. Laura Schimming"
+  316: []

@@ -333,6 +333,26 @@ in beiden Betriebsmodi.
 - Ist die Rechnung laut Gmail schon versendet (gesendete Mail mit der Nummer im Betreff), keinen Entwurf anlegen,
   nur Hinweis.
 
+## 13b. Direktversand statt Entwurf – befristet (Regel vom 07.12.2026)
+
+- Steht die Sheet-Nummer in `config/versand.yaml` → `sheet_nummern` und ist heute ≤ `gueltig_bis`, wird die
+  **Kundenrechnung direkt an den Kunden gesendet** (Gmail `send_message`) statt als Entwurf angelegt – ohne Freigabe
+  durch Josh. Angabe Josh 07.12.2026, nur für die Woche bis 11.12.2026 (Sheet 339, 346, 191, 316).
+- **Nur senden, wenn alles stimmt** – sonst wie bisher Entwurf + Push „nicht versendet, weil …“:
+  1. kein Stopp-Befund, keine Warnung und keine Vertragsabweichung außer den in `versand.yaml` → `akzeptiert`
+     genannten bzw. in `cases/<N>.md` als akzeptiert vermerkten Punkten (jeder neue Befund bremst);
+  2. `meta.gross` = `meta.sheet_gross` (Betrag wie im Finanzsheet);
+  3. Gmail: zur Rechnungsnummer noch keine gesendete Mail an den Kunden (`in:sent subject:"<Nr>"`) und kein
+     offener Entwurf;
+  4. `mail.json` hat eine An-Adresse und keinen Befund (Ansprechpartner/Empfänger);
+  5. PDF gerendert und als Bild geprüft (eine Seite bzw. Anlage wie erwartet, nichts abgeschnitten, Summen = Befund).
+- Versand: `send_message` mit `to`/`cc`/`subject` aus `mail.json`, `body` = Text (🪩 wieder einsetzen), `htmlBody` =
+  mail.html, `includeSignature: true`, Anhang Kundenrechnung als Datei-Referenz `sha256:<sum>:<Pfad>`. Danach sofort
+  `python3 -m invoice.register set <Kundennr> status=gesendet gesendet_am=<TT.MM.JJJJ> "notiz=direkt versendet (Regel 13b), Message-ID <id>"`,
+  committen, pushen.
+- Unverändert: Fee-Rechnungen (keine Mail im Schattenmodus), Zahlungserinnerungen und Posteingang bleiben Entwürfe;
+  andere Sheet-Nummern bleiben Entwürfe. Nach `gueltig_bis` gilt die Ausnahme nicht mehr.
+
 ## 15. Zahlungserinnerungen (Regel vom 11.11.2026)
 
 Läuft bei **jedem** Tageslauf, auch ohne Kalender-Event und in beiden Betriebsmodi. Es werden nur Gmail-Entwürfe
@@ -489,6 +509,10 @@ Jeder Tageslauf liest die **neuen** Mails im Posteingang von finance@ einmal und
 ---
 
 ## Änderungsprotokoll
+
+- 2026-12-07 · Neu Regel 13b: befristeter Direktversand der Kundenrechnung ohne Freigabe für Sheet 339, 346, 191, 316
+  bis 11.12.2026 (`config/versand.yaml`); bekannte Punkte akzeptiert (cases/339, 191, 346), jeder neue Befund ⇒ Entwurf
+  + Push (Josh).
 
 - 2026-12-07 · Regel 3 (Code): „USt IdNr.“ mit Leerzeichen wird als Steuer-ID erkannt (vorher Adresszeile + doppeltes
   „Deutschland“, Sheet 316/359), Leerzeichen in USt-IDs werden entfernt; „Projektname:“ und Kennungen mit „#“
