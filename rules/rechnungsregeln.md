@@ -490,6 +490,11 @@ Jeder Tageslauf liest die **neuen** Mails im Posteingang von finance@ einmal und
 
 ## Änderungsprotokoll
 
+- 2026-12-07 · Regel 3 (Code): „USt IdNr.“ mit Leerzeichen wird als Steuer-ID erkannt (vorher Adresszeile + doppeltes
+  „Deutschland“, Sheet 316/359), Leerzeichen in USt-IDs werden entfernt; „Projektname:“ und Kennungen mit „#“
+  (`AT#: 632605422`) sind Referenzzeilen und behalten ihr `#`; unsichtbare Zeichen (Word Joiner u. ä.) aus dem Sheet
+  werden beim Einlesen entfernt (Sheet 339). Anlass: Wochenvorschau 07.12. (Josh).
+
 - 2026-12-07 · Regel 13/17: Dateinamen eindeutig – Storno immer `Stornorechnung-<Nr>.pdf`, doppelt vergebene Nummer ab der
   zweiten Rechnung `Rechnung-<Nr>-B.pdf` (`-C` …). Steuerbüro-Anhänge bekommen ihre Namen aus dem Register (Brücke
   `draftDrive` mit `names`, Apps Script neu bereitstellen). Anlass: Monatsversand November mit zwei Anhängen

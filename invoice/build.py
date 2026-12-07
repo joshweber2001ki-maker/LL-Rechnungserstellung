@@ -37,11 +37,11 @@ COUNTRY_LABEL = {"CH": ("Schweiz", "Switzerland"), "GB": ("Vereinigtes Königrei
                  "US": ("USA", "the United States"), "NL": ("Niederlande", "the Netherlands"),
                  "DK": ("Dänemark", "Denmark"), "AT": ("Österreich", "Austria"), "DE": ("Deutschland", "Germany")}
 
-ID_PATTERN = re.compile(r"^[\s•·\-–*]*(USt\.?-?Id(?:Nr)?\.?|USt-ID|UID(?:-Nr\.?)?|VAT(?:[- ]?(?:ID|Number|No\.?))?|Tax ID)\s*[:\s]\s*(.+)$", re.I)
-REF_PATTERN = re.compile(r"^[\s•·\-–*]*(Bestellnummer|Bestell-Nr\.?|PO(?: number| no\.?)?|ANID|WBS-Code|Registration number|KVK|Kostenstelle|Projektnummer|Projekt-Nr\.?|Order(?: number)?|Vorgangsnummer|Vorgangs-Nr\.?|Auftragsnummer|Auftrags-Nr\.?|Referenz(?:nummer)?|Reference(?: number| no\.?)?|Ref\.|Kundennummer|Kunden-Nr\.?|Lieferantennummer|Lieferanten-Nr\.?|(?:Supplier|Vendor|Customer) (?:number|no\.?|ID)|Company (?:number|no\.?|registration(?: number)?)|Companies House(?: number)?)\s*[:#]?\s*(.+)$", re.I)
+ID_PATTERN = re.compile(r"^[\s•·\-–*]*(USt\.?[-\s]?Id(?:[-\s]?Nr)?\.?|USt-ID|UID(?:-Nr\.?)?|VAT(?:[- ]?(?:ID|Number|No\.?))?|Tax ID)\s*[:\s]\s*(.+)$", re.I)
+REF_PATTERN = re.compile(r"^[\s•·\-–*]*(Projektname|Project name|Bestellnummer|Bestell-Nr\.?|PO(?: number| no\.?)?|ANID|WBS-Code|Registration number|KVK|Kostenstelle|Projektnummer|Projekt-Nr\.?|Order(?: number)?|Vorgangsnummer|Vorgangs-Nr\.?|Auftragsnummer|Auftrags-Nr\.?|Referenz(?:nummer)?|Reference(?: number| no\.?)?|Ref\.|Kundennummer|Kunden-Nr\.?|Lieferantennummer|Lieferanten-Nr\.?|(?:Supplier|Vendor|Customer) (?:number|no\.?|ID)|Company (?:number|no\.?|registration(?: number)?)|Companies House(?: number)?)\s*[:#]?\s*(.+)$", re.I)
 # Regel 3 (16.11.2026): jede nachvollziehbare Nummer im Empfängerfeld kommt mit auf die Rechnung.
 # Allgemein: "<Bezeichnung>: <Wert mit Ziffer>" (Bezeichnung ohne Ziffern, max. 40 Zeichen) oder "#<Kennung>".
-GENERIC_REF_PATTERN = re.compile(r"^[\s•·\-–*]*([^\d:#•·]{2,40}?)\s*[:#]\s*(\S*\d.*)$")
+GENERIC_REF_PATTERN = re.compile(r"^[\s•·\-–*]*([^\d:#•·]{2,40}?)\s*(?:#\s*:?|:)\s*(\S*\d.*)$")   # „AT#: 632605422“, „Job-Nr: 12“
 HASH_REF_PATTERN = re.compile(r"^\s*(#\S*\d\S*)\s*$")
 # Regel 3 (27.11.2026): Nummern ohne Bezeichnung am Ende des Empfängerfelds sind Steuer-/Referenznummern, keine
 # Adress- oder Landzeile. Schweizer UID (CHE-123.456.789 [MWST]) und EU-USt-IdNr. (Länderkürzel + 8–12 Zeichen) ⇒ Steuer-ID.
@@ -86,11 +86,17 @@ def parse_recipient(raw, customers_cfg, customer_name):
     for l in lines:
         m = ID_PATTERN.match(l)
         if m:
-            ids.append({"label": m.group(1).strip(), "value": m.group(2).strip().rstrip(".")})
+            val = m.group(2).strip().rstrip(".")
+            if re.fullmatch(r"[A-Z]{2,3}[\d\s]+", val):      # „DE 346 885 134“ ⇒ „DE346885134“
+                val = re.sub(r"\s+", "", val)
+            ids.append({"label": m.group(1).strip(), "value": val})
             continue
         m = REF_PATTERN.match(l) or GENERIC_REF_PATTERN.match(l)
         if m:
-            refs.append({"label": m.group(1).strip(), "value": m.group(2).strip()})
+            label = m.group(1).strip()
+            if l[m.end(1):].lstrip().startswith("#") and not label.endswith("#"):
+                label += "#"          # Vermerk wie im Vertrag: „AT#: 632605422“
+            refs.append({"label": label, "value": m.group(2).strip()})
             continue
         m = HASH_REF_PATTERN.match(l)
         if m:

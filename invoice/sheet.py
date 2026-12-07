@@ -105,7 +105,11 @@ def _cell(c):
         return str(c)
     if isinstance(c, float):
         return str(int(c)) if c.is_integer() else f"{c:.2f}".replace(".", ",")
-    return str(c)
+    # unsichtbare Zeichen aus Copy & Paste (Word Joiner, Zero-Width, BOM) entfernen – Anlass Sheet 339 „⁠ 1x IG Reel“
+    return INVISIBLE.sub("", str(c))
+
+
+INVISIBLE = re.compile("[​‌‍⁠﻿]")
 
 
 def load_kampagnen_values(rows):
