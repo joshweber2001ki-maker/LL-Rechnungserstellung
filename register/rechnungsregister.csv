@@ -132,6 +132,7 @@ KS-2026-018,kunde,KS,2026,18,324,Chat GPT,Katrin Stockinger,16.11.2026,11750.0,5
 KS-2026-019,kunde,KS,2026,19,268,This is Marketing,Katrin Stockinger,16.11.2026,1630.72,309.84,1940.56,EUR,DE,entwurf,,https://drive.google.com/file/d/1cbIy4USgHhW5LCxiU3_P6YAhGQPOtshc/view,,r-805946679130020520,5kp2ifqrg5k8s880mmfot6hl14,2026-11-16 09:39,,schatten,
 KS-2026-020,storno,KS,2026,20,324,Chat GPT,Katrin Stockinger,16.11.2026,-11750.0,-575.75,-12325.75,EUR,DRITTLAND,entwurf,KS-2026-018,https://drive.google.com/file/d/1_ij42OI8Snop9XmvQUX1V-uOWT1XKFY7/view,,r-5879439938732278230,0726vj6almbgudruj726a5krn8,2026-11-16 10:05,,schatten,Korrektur 16.11.: KSK irrtümlich berechnet (Regel 4a)
 KS-2026-021,kunde,KS,2026,21,324,Chat GPT,Katrin Stockinger,16.11.2026,11750.0,0.0,11750.0,EUR,DRITTLAND,entwurf,KS-2026-018,https://drive.google.com/file/d/1f7MOxnaJHYf7n5ptMGR4ko18b6WvGnLJ/view,,r-5879439938732278230,0726vj6almbgudruj726a5krn8,2026-11-16 10:05,,schatten,Korrektur 16.11.: KSK irrtümlich berechnet (Regel 4a)
+KS-2026-022,kunde,KS,2026,22,339,Gamma,Katrin Stockinger,08.12.2026,2500.0,122.5,2622.5,EUR,DRITTLAND,entwurf,,,,,24m70limvk200etv818no8auli,2026-12-08 07:14,,schatten,
 LL-2026-001,fee,LL,2026,1,132,Klosterfrau Healthcare Group,Tanja Bülter,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
 LL-2026-002,fee,LL,2026,2,133,Adobe,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
 LL-2026-003,fee,LL,2026,3,136,RAUSCH,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
@@ -304,6 +305,7 @@ LL-2026-179,fee,LL,2026,179,277,Open-i,Selina Hehl,02.12.2026,600.0,0.0,600.0,EU
 LL-2026-180,fee,LL,2026,180,307,Wolt for Work,Marina Ziblis,03.12.2026,1980.0,376.2,2356.2,EUR,DE,entwurf,,https://drive.google.com/file/d/1Xhd_GweVmvbhEJRKNJ-0ICXHQuFnEVTI/view,,,41vkoqsf50kjqq586jl32tpbnp,2026-12-03 07:15,,schatten,
 LL-2026-181,fee,LL,2026,181,317,Scalable Capital,Julie Lepique,04.12.2026,700.0,133.0,833.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1Z1x8wxgYZY09jpsfML2NkYd0CxllV4-f/view,,,7bomdvsqe9vapljbeitq0d9963,2026-12-04 10:33,,schatten,
 LL-2026-182,fee,LL,2026,182,298,Techniker Krankenkasse,Victoria Effer,04.12.2026,8800.0,1672.0,10472.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1fDm1qvPzG2O0UpAK8u4tNYLXyodWs6au/view,,,73bv3l9aqt2s4a494qi3qi8sk3,2026-12-04 10:33,,schatten,
+LL-2026-183,fee,LL,2026,183,339,Gamma,Katrin Stockinger,08.12.2026,622.5,0,622.5,EUR,DRITTLAND,entwurf,,,,,24m70limvk200etv818no8auli,2026-12-08 07:14,,schatten,
 MH-2026-001,kunde,MH,2026,1,161,Brooklyn Soap,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MH-2026-002,kunde,MH,2026,2,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MH-2026-003,kunde,MH,2026,3,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
