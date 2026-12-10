@@ -313,6 +313,7 @@ LL-2026-184,fee,LL,2026,184,346,Simplicue,Katrin Stockinger,09.12.2026,1237.5,23
 LL-2026-185,fee,LL,2026,185,357,Kolsquare,Katrin Stockinger,09.12.2026,1480.05,281.21,1761.26,EUR,EU,entwurf,,https://drive.google.com/file/d/1WJdyitvv8se9SaoakxsuiaEV3rifyzZL/view,,,manuell-2026-12-09,2026-12-09 17:09,,schatten,
 LL-2026-186,fee,LL,2026,186,191,MOS MOSH,Marco Hausdörfer,10.12.2026,1121.25,213.04,1334.29,EUR,EU,entwurf,,https://drive.google.com/file/d/1Yp4C6Tizwt_IgfCJj3NZuLKuh9tVxDzU/view,,,6o1up8b6q2rflsrv105fpn265g,2026-12-10 07:15,,schatten,
 LL-2026-187,fee,LL,2026,187,316,LEGO,Daniel Reith,10.12.2026,1360.0,258.4,1618.4,EUR,DE,entwurf,,https://drive.google.com/file/d/12JKoyh0DH2CJBcYMJGKEhy6j9Nf6ic76/view,,,36mrfl9h396jrs4nt9a0auf5tb,2026-12-10 07:15,,schatten,
+LL-2026-188,fee,LL,2026,188,342,Rituals,Marco Hausdörfer,10.12.2026,1068.16,0,1068.16,EUR,DRITTLAND,entwurf,,,,,manuell-2026-12-10-342,2026-12-10 16:41,,schatten,
 MH-2026-001,kunde,MH,2026,1,161,Brooklyn Soap,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MH-2026-002,kunde,MH,2026,2,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MH-2026-003,kunde,MH,2026,3,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
@@ -325,6 +326,7 @@ MH-2026-010,kunde,MH,2026,10,228,BRAX,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,
 MH-2026-011,kunde,MH,2026,11,195,Kolbe Optik,Marco Hausdörfer,24.11.2026,1975.0,375.25,2350.25,EUR,DE,entwurf,,https://drive.google.com/file/d/1pMft0YlME3bujDDZSQHa-Z5ZTj9xmzlx/view,,r3815874593928505215,7dr6g34ptekhc8iaha3cloqs6u,2026-11-24 07:15,,schatten,
 MH-2026-012,kunde,MH,2026,12,341,Salamander,Marco Hausdörfer,01.12.2026,2000.0,98.0,2098.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1cQA7y5W7K-IjbPbiDlsD-1RQuq6MwlEf/view,,r7006620682573965019,2sfcat1a05onrp6l2bbbgjb9qo,2026-12-01 20:41,,schatten,
 MH-2026-013,kunde,MH,2026,13,191,MOS MOSH,Marco Hausdörfer,10.12.2026,3750.0,183.75,3933.75,EUR,EU,gesendet,,https://drive.google.com/file/d/1c5JupvODMcqYGQxbr_BIEWFfgT23BRlT/view,,,6o1up8b6q2rflsrv105fpn265g,2026-12-10 07:15,10.12.2026,schatten,"direkt versendet (Regel 13b), Message-ID 1a25e994395f6f8f"
+MH-2026-014,kunde,MH,2026,14,342,Rituals,Marco Hausdörfer,10.12.2026,4289.8,210.2,4500.0,EUR,DRITTLAND,entwurf,,,,,manuell-2026-12-10-342,2026-12-10 16:41,,schatten,
 MZ-2026-001,kunde,MZ,2026,1,143,Machtfit,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MZ-2026-002,kunde,MZ,2026,2,184,sevdesk,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MZ-2026-003,kunde,MZ,2026,3,223,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
