@@ -72,3 +72,8 @@ Scalable Capital:
   country: DE
   handles_hinweis: true
   notes: "Auf der Rechnung nur das passende Creator-Handle der Kampagnen-Plattform (Regel 7); jede Rechnung meldet im Befund, welches Handle verwendet wurde. Wunsch Keti/Scalable, Josh 26.11.2026."
+
+Team Beverage:
+  country: DE
+  vat_id: "DE300574582"
+  notes: "Team Beverage Großhandel GmbH, Bremen. USt-IdNr. für Reverse Charge (Selina/AT) nachgereicht 10.12.2026 – bitte auch im Finanzsheet beim Rechnungsempfänger ergänzen."
