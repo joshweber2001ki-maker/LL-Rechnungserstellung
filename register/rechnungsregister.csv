@@ -51,6 +51,7 @@ DR-2026-041,kunde,DR,2026,41,229,PALU,Daniel Reith,19.11.2026,625.0,118.75,743.7
 DR-2026-042,kunde,DR,2026,42,330,SANVT,Daniel Reith,01.12.2026,1500.0,285.0,1785.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1Cr6qx_KEFxLsDOjtiKMPCy2bGmcBs4vb/view,,r6015404590521418640,6ct0he17s3su91eaoimog58rrc,2026-12-01 07:14,,schatten,
 DR-2026-043,kunde,DR,2026,43,340,Salamander,Daniel Reith,01.12.2026,2000.0,98.0,2098.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1qNxebGza2IVLlE_UYKwlsYxwI8vZ9VLd/view,,r4402795842075731519,7auvda4gmb4ud8cdq992brpfcs,2026-12-01 20:38,,schatten,
 DR-2026-044,kunde,DR,2026,44,345,SinoPlaSan,Daniel Reith,02.12.2026,1650.0,313.5,1963.5,EUR,DE,gesendet,,https://drive.google.com/file/d/1NO2yp0VpAQsqZXFSFWFNuaqyKXzLtBx_/view,,r-8012157197645946101,1ajqv2sce6d3i0nsitm8lav7oh,2026-12-02 07:15,2026-12-02,schatten,
+DR-2026-045,kunde,DR,2026,45,316,LEGO,Daniel Reith,10.12.2026,5440.0,1033.6,6473.6,EUR,DE,entwurf,,,,,36mrfl9h396jrs4nt9a0auf5tb,2026-12-10 07:15,,schatten,
 EIH-2026-001,kunde,EIH,2026,1,160,CHRIST,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 EIH-2026-002,kunde,EIH,2026,2,158,E-COMMERCE BERLIN EXPO,Emma-Isadora Hagen,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 EIH-2026-003,kunde,EIH,2026,3,152,PRUEFSTER,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
@@ -310,6 +311,8 @@ LL-2026-182,fee,LL,2026,182,298,Techniker Krankenkasse,Victoria Effer,04.12.2026
 LL-2026-183,fee,LL,2026,183,339,Gamma,Katrin Stockinger,08.12.2026,622.5,0,622.5,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1ovmPg_IOVUeCOvYFn95mg5rYkLt9hlRO/view,,,24m70limvk200etv818no8auli,2026-12-08 07:14,,schatten,
 LL-2026-184,fee,LL,2026,184,346,Simplicue,Katrin Stockinger,09.12.2026,1237.5,235.13,1472.63,EUR,DE,entwurf,,https://drive.google.com/file/d/1GZFta-NdoS_wth-qAfwv96T4HvN2NMwA/view,,,4pcjk5f56v925fhsev52v2s8s9,2026-12-09 07:14,,schatten,
 LL-2026-185,fee,LL,2026,185,357,Kolsquare,Katrin Stockinger,09.12.2026,1480.05,281.21,1761.26,EUR,EU,entwurf,,https://drive.google.com/file/d/1WJdyitvv8se9SaoakxsuiaEV3rifyzZL/view,,,manuell-2026-12-09,2026-12-09 17:09,,schatten,
+LL-2026-186,fee,LL,2026,186,191,MOS MOSH,Marco Hausdörfer,10.12.2026,1121.25,213.04,1334.29,EUR,EU,entwurf,,,,,6o1up8b6q2rflsrv105fpn265g,2026-12-10 07:15,,schatten,
+LL-2026-187,fee,LL,2026,187,316,LEGO,Daniel Reith,10.12.2026,1360.0,258.4,1618.4,EUR,DE,entwurf,,,,,36mrfl9h396jrs4nt9a0auf5tb,2026-12-10 07:15,,schatten,
 MH-2026-001,kunde,MH,2026,1,161,Brooklyn Soap,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MH-2026-002,kunde,MH,2026,2,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MH-2026-003,kunde,MH,2026,3,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
@@ -321,6 +324,7 @@ MH-2026-008,kunde,MH,2026,8,221,Hessnatur,Marco Hausdörfer,,,,,EUR,,altsystem,,
 MH-2026-010,kunde,MH,2026,10,228,BRAX,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MH-2026-011,kunde,MH,2026,11,195,Kolbe Optik,Marco Hausdörfer,24.11.2026,1975.0,375.25,2350.25,EUR,DE,entwurf,,https://drive.google.com/file/d/1pMft0YlME3bujDDZSQHa-Z5ZTj9xmzlx/view,,r3815874593928505215,7dr6g34ptekhc8iaha3cloqs6u,2026-11-24 07:15,,schatten,
 MH-2026-012,kunde,MH,2026,12,341,Salamander,Marco Hausdörfer,01.12.2026,2000.0,98.0,2098.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1cQA7y5W7K-IjbPbiDlsD-1RQuq6MwlEf/view,,r7006620682573965019,2sfcat1a05onrp6l2bbbgjb9qo,2026-12-01 20:41,,schatten,
+MH-2026-013,kunde,MH,2026,13,191,MOS MOSH,Marco Hausdörfer,10.12.2026,3750.0,183.75,3933.75,EUR,EU,entwurf,,,,,6o1up8b6q2rflsrv105fpn265g,2026-12-10 07:15,,schatten,
 MZ-2026-001,kunde,MZ,2026,1,143,Machtfit,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MZ-2026-002,kunde,MZ,2026,2,184,sevdesk,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MZ-2026-003,kunde,MZ,2026,3,223,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
