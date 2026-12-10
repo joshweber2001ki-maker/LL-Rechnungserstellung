@@ -51,7 +51,7 @@ DR-2026-041,kunde,DR,2026,41,229,PALU,Daniel Reith,19.11.2026,625.0,118.75,743.7
 DR-2026-042,kunde,DR,2026,42,330,SANVT,Daniel Reith,01.12.2026,1500.0,285.0,1785.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1Cr6qx_KEFxLsDOjtiKMPCy2bGmcBs4vb/view,,r6015404590521418640,6ct0he17s3su91eaoimog58rrc,2026-12-01 07:14,,schatten,
 DR-2026-043,kunde,DR,2026,43,340,Salamander,Daniel Reith,01.12.2026,2000.0,98.0,2098.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1qNxebGza2IVLlE_UYKwlsYxwI8vZ9VLd/view,,r4402795842075731519,7auvda4gmb4ud8cdq992brpfcs,2026-12-01 20:38,,schatten,
 DR-2026-044,kunde,DR,2026,44,345,SinoPlaSan,Daniel Reith,02.12.2026,1650.0,313.5,1963.5,EUR,DE,gesendet,,https://drive.google.com/file/d/1NO2yp0VpAQsqZXFSFWFNuaqyKXzLtBx_/view,,r-8012157197645946101,1ajqv2sce6d3i0nsitm8lav7oh,2026-12-02 07:15,2026-12-02,schatten,
-DR-2026-045,kunde,DR,2026,45,316,LEGO,Daniel Reith,10.12.2026,5440.0,1033.6,6473.6,EUR,DE,entwurf,,,,,36mrfl9h396jrs4nt9a0auf5tb,2026-12-10 07:15,,schatten,
+DR-2026-045,kunde,DR,2026,45,316,LEGO,Daniel Reith,10.12.2026,5440.0,1033.6,6473.6,EUR,DE,entwurf,,https://drive.google.com/file/d/1CaojRhUvz0uuGg1vNzYuZWlR23wFVV37/view,,r3632580672791596044,36mrfl9h396jrs4nt9a0auf5tb,2026-12-10 07:15,,schatten,
 EIH-2026-001,kunde,EIH,2026,1,160,CHRIST,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 EIH-2026-002,kunde,EIH,2026,2,158,E-COMMERCE BERLIN EXPO,Emma-Isadora Hagen,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 EIH-2026-003,kunde,EIH,2026,3,152,PRUEFSTER,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
@@ -312,7 +312,7 @@ LL-2026-183,fee,LL,2026,183,339,Gamma,Katrin Stockinger,08.12.2026,622.5,0,622.5
 LL-2026-184,fee,LL,2026,184,346,Simplicue,Katrin Stockinger,09.12.2026,1237.5,235.13,1472.63,EUR,DE,entwurf,,https://drive.google.com/file/d/1GZFta-NdoS_wth-qAfwv96T4HvN2NMwA/view,,,4pcjk5f56v925fhsev52v2s8s9,2026-12-09 07:14,,schatten,
 LL-2026-185,fee,LL,2026,185,357,Kolsquare,Katrin Stockinger,09.12.2026,1480.05,281.21,1761.26,EUR,EU,entwurf,,https://drive.google.com/file/d/1WJdyitvv8se9SaoakxsuiaEV3rifyzZL/view,,,manuell-2026-12-09,2026-12-09 17:09,,schatten,
 LL-2026-186,fee,LL,2026,186,191,MOS MOSH,Marco Hausdörfer,10.12.2026,1121.25,213.04,1334.29,EUR,EU,entwurf,,https://drive.google.com/file/d/1Yp4C6Tizwt_IgfCJj3NZuLKuh9tVxDzU/view,,,6o1up8b6q2rflsrv105fpn265g,2026-12-10 07:15,,schatten,
-LL-2026-187,fee,LL,2026,187,316,LEGO,Daniel Reith,10.12.2026,1360.0,258.4,1618.4,EUR,DE,entwurf,,,,,36mrfl9h396jrs4nt9a0auf5tb,2026-12-10 07:15,,schatten,
+LL-2026-187,fee,LL,2026,187,316,LEGO,Daniel Reith,10.12.2026,1360.0,258.4,1618.4,EUR,DE,entwurf,,https://drive.google.com/file/d/12JKoyh0DH2CJBcYMJGKEhy6j9Nf6ic76/view,,,36mrfl9h396jrs4nt9a0auf5tb,2026-12-10 07:15,,schatten,
 MH-2026-001,kunde,MH,2026,1,161,Brooklyn Soap,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MH-2026-002,kunde,MH,2026,2,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
 MH-2026-003,kunde,MH,2026,3,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
