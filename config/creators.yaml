@@ -129,6 +129,17 @@ Julie Lepique:
     Arbeitet über JL Studio Compound UG (haftungsbeschränkt). Kundenrechnung im Namen der UG,
     Fee-Rechnung an die UG. Design und KSK-Kostenumlage nach Regel 16 (Muster JL-2026-001, StB Buhl).
 
+Amelie & Leena:
+  prefix: AL
+  entity: gmbh
+  country: DE
+  vat_liable: true
+  fee_default: [25]
+  notes: >-
+    Gemeinsame GmbH von Amelie & Leena (Angabe Josh, 14.12.2026). Wie Julie: Kundenrechnung im Namen der GmbH
+    mit 19 % MwSt und KSK-Kostenumlage als Position (Regel 16), Fee-Rechnung an die GmbH. Tab Creator-Adressen
+    unter „Amelie & Leena“; erste Adresszeile muss der GmbH-Name sein. Betreuung Wendy.
+
 Annahita Esmailzadeh:
   prefix: AS
   entity: person
