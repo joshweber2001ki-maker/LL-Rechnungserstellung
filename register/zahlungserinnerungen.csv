@@ -18,3 +18,5 @@ datum,nummer,sheet_nummer,kunde,creator,kontakt,faellig,betrag,aktion,grund,wied
 2026-12-09,EIH-2026-023,289,Chat GPT,Emma-Isadora Hagen,,25.11.2026,,freigegeben,Josh 09.12.: Entwurf vom 30.11. nie gesendet und nicht mehr vorhanden – Erinnerung jetzt verschicken,,
 2026-12-09,EIH-2026-023,289,Chat GPT,Emma-Isadora Hagen,finance@benchmark-media.co,25.11.2026,18500.0,manuell_erinnert,"Payment reminder EIH-2026-023 am 09.12.2026 an finance@benchmark-media.co gesendet (auf Anweisung Josh, Message-ID 1a25ba261246bc46); keine Rechnungsmail in finance@ gefunden, daher neue Mail",,
 2026-12-14,DR-2026-035,327,PALU,Daniel Reith,louisa@getpalu.com,10.12.2026,1428.0,entwurf_angelegt,Entwurf im Thread Rechnung DR-2026-035,,r-3355456852530924475
+2026-12-14,DR-2026-034,,,,,,,entwurf_angelegt,"Nachfrage Differenz 85,75 € (KSK) im Thread Invoice DR-2026-034, auf Wunsch Josh 14.12.",,r8536134392438510558
+2026-12-14,MZ-2026-021,329,AT World,Marina Ziblis,,22.11.2026,,entwurf_angelegt,"2. Erinnerung im Thread Zahlungserinnerung MZ-2026-021, auf Wunsch Josh 14.12.",,r-5784443137478617283
