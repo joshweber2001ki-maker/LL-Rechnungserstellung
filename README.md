@@ -43,7 +43,7 @@ python3 -m invoice.register next DR 2026
 ## Betrieb
 
 - **Schattenmodus** (`config/betrieb.yaml: modus: schatten`): n8n bleibt führend, Claude erzeugt täglich
-  Vergleichs-PDFs nach `Locker & Lauter Finanzen/_parallelbetrieb/<Datum>/` und schickt eine Abweichungsliste an
+  Vergleichs-PDFs nach `Locker & Lauter Finanzen/_Rechnungsbot/<Datum>/` und schickt eine Abweichungsliste an
   finance@. Nummernvergabe und Register wie produktiv, Gmail-Entwurf an den Kunden, keiner an die Creatorin.
 - **Produktiv**: Nummern aus dem Register, PDFs nach `Rechnungskopien/<Jahr>/<Monat>` und in den Kampagnenordner,
   Gmail-Entwürfe an Kunde und Creatorin, Zusammenfassung an finance@.

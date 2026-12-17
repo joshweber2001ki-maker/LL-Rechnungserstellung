@@ -9,7 +9,7 @@ Am 5. jedes Monats gehen ALLE Kundenrechnungen (Creator-Nummernkreise, inkl. Sto
 Quellen: Register (Rechnungsdatum im Monat, Status ≠ verworfen) → PDF aus `drive_kopie`; Altsystem-Rechnungen ohne
 Datum im Register aus dem Finanzsheet (Datum = Fälligkeit − Zahlungsfrist, als „geschätzt“ markiert). PDF ohne
 Register-Link: Drive-Suche nach `Rechnung-<Nr>.pdf` / `Stornorechnung-<Nr>.pdf` (Kampagnenordner vor
-_parallelbetrieb; mehrdeutig ⇒ ohne PDF + Kandidaten). Fremdkostenbelege (Register `drive_belege`, invoice.belege)
+_Rechnungsbot; mehrdeutig ⇒ ohne PDF + Kandidaten). Fremdkostenbelege (Register `drive_belege`, invoice.belege)
 gehen als `Rechnung-<Nr>_Belege.pdf` mit. Protokoll: register/steuerbuero.csv (ein Entwurf je Monat).
 """
 import csv
@@ -95,7 +95,7 @@ def pick_file(nr, kunde, used):
     cands = [f for n in names for f in find(n, "application/pdf") if f["id"] not in used]
     if len(cands) <= 1:
         return (cands[0] if cands else None), cands
-    real = [f for f in cands if "_parallelbetrieb" not in f.get("parents", [])] or cands
+    real = [f for f in cands if not {"_parallelbetrieb", "_Rechnungsbot"} & set(f.get("parents", []))] or cands
     if len(real) == 1:
         return real[0], cands
     toks = _kunde_tokens(kunde)

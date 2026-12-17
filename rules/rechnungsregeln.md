@@ -307,8 +307,15 @@ in beiden Betriebsmodi.
 
 - PDFs: Drive `Locker & Lauter Finanzen/Rechnungskopien/<Jahr>/<Monat>` (Monat deutsch ausgeschrieben,
   fehlende Ordner werden angelegt) **und** im Kampagnenordner der Creatorin
-  `<CREATOR> (L&L)/02_Partners/01_Bezahlte Partnerschaften/<Jahr>/<NN_Kunde_MM/JJJJ>/06_Rechnungen`
+  `<CREATOR> (L&L)/02_Partners/01_Bezahlte Partnerschaften/<Jahr>/<NN_Kunde_MM/JJJJ>/06_Rechnung(en)`
   (Match über Creator + Kunde + Monat; 0 oder >1 Treffer ⇒ nur Rechnungskopien + Hinweis).
+- **Kampagnenordner in beiden Modi (18.12.2026, Josh):** Kunden- und Fee-Rechnung kommen immer zusätzlich in den
+  Rechnungsordner des Kampagnenordners (Unterordner mit „Rechnung“ im Namen, z. B. `06_Rechnung`, `04_Rechnung`). Es
+  wird nichts neu angelegt; gibt es keinen eindeutigen Kampagnen- oder Rechnungsordner, bleibt es beim Sammelordner und
+  im Chat steht „kein Kampagnenordner“. Bei Korrekturen wird die Datei in beiden Ordnern ersetzt.
+- **Sammelordner `_Rechnungsbot/<JJJJ-MM-TT>`** (bis 17.12.2026 „_parallelbetrieb“): enthält alle an einem Tag erstellten
+  Rechnungen und ist die Quelle für den Monatsupload bei Simba Direkt (Regel 17) sowie die Ablage, wenn kein
+  Kampagnenordner existiert.
 - Dateinamen: `Rechnung-<Nr>.pdf`, `Stornorechnung-<Nr>.pdf`, `Rechnung-<Nr>_Belege.pdf` (Belegbündel).
   **Doppelt vergebene Nummer (07.12.2026):** Nie zwei Dateien mit gleichem Namen – die zuerst ausgestellte Rechnung
   behält `Rechnung-<Nr>.pdf`, jede weitere bekommt `-B`, `-C` … (`Rechnung-<Nr>-B.pdf`, Storno analog
@@ -431,7 +438,7 @@ leistendes Unternehmen). Stornos und Neudrucke älterer Rechnungen behalten das 
   Finanzsheet geschätzt (Fälligkeit − Zahlungsfrist), in der Zusammenfassung als „geschätzt“ markiert. Verworfene
   Nummern gehen nicht mit.
 - PDFs: Register-Link (`drive_kopie`), sonst Drive-Suche nach `Rechnung-<Nr>.pdf` (Kampagnenordner vor
-  `_parallelbetrieb`). Mehrdeutig/nicht gefunden ⇒ nicht anhängen, in der Zusammenfassung mit Kandidaten nennen.
+  `_Rechnungsbot`). Mehrdeutig/nicht gefunden ⇒ nicht anhängen, in der Zusammenfassung mit Kandidaten nennen.
 - **Anhangnamen (07.12.2026):** werden aus dem Register vergeben, nicht vom Drive-Namen übernommen: Storno ⇒
   `Stornorechnung-<Nr>.pdf`, sonst `Rechnung-<Nr>.pdf`; doppelt vergebene Nummer ⇒ ab der zweiten (nach Rechnungsdatum)
   `Rechnung-<Nr>-B.pdf`, `-C` … (Regel 13). In der Liste im Mailtext steht dann `<Nr>-B` mit „(Nummer doppelt vergeben)“.
@@ -488,10 +495,10 @@ Jeder Tageslauf liest die **neuen** Mails im Posteingang von finance@ einmal und
 
 - **Keine Zusammenfassungsmail mehr** an finance@ – der Tageslauf sendet überhaupt keine Mail. Die Zusammenfassung steht
   nur im Chat (gleicher Inhalt wie bisher: Events, Befunde, Vorschläge, Zahlungserinnerungen, Posteingang).
-- Im Chat steht immer der **Link zum Drive-Ordner** mit den Rechnungen des Tages (Schatten:
-  `_parallelbetrieb/<JJJJ-MM-TT>`, `folderId` aus der Upload-Antwort der Brücke ⇒
-  `https://drive.google.com/drive/folders/<folderId>`; produktiv: Monatsordner der Rechnungskopien). Ohne neue PDFs:
-  „heute keine neuen Rechnungen“.
+- Im Chat steht immer **einmal der Link zum Sammelordner des Tages** (`_Rechnungsbot/<JJJJ-MM-TT>`, `folderId` aus der
+  Upload-Antwort der Brücke ⇒ `https://drive.google.com/drive/folders/<folderId>`; produktiv zusätzlich der Monatsordner
+  der Rechnungskopien) **und je erstellter Rechnung der Link zum Rechnungsordner im Kampagnenordner** (oder „kein
+  Kampagnenordner“). Ohne neue PDFs: „heute keine neuen Rechnungen“ (18.12.2026, Josh).
 - Push wie bisher bei Rückfragen, neuen Erinnerungsentwürfen und (Regel 19) Posteingang.
 
 ## 14. Betriebsmodus
@@ -499,8 +506,8 @@ Jeder Tageslauf liest die **neuen** Mails im Posteingang von finance@ einmal und
 - **Rechnungsnummern laufen in beiden Modi wie produktiv** (Regel 8): Vergabe aus Finanzsheet/Register,
   sofortige Reservierung im Register, Commit + Push + Spiegel, Widerspruch Register ↔ Finanzsheet = Stopp.
   Josh verwendet die Claude-Rechnungen; n8n läuft nur noch zum Abgleich.
-- `modus: schatten` – PDFs nach `Locker & Lauter Finanzen/_parallelbetrieb/<Datum>/`, Gmail-Entwurf an den Kunden
-  laut Regel 13a (keiner an die Creatorin), keine Ablage in Rechnungskopien/Kampagnenordner. Abweichungen zur
+- `modus: schatten` – PDFs nach `Locker & Lauter Finanzen/_Rechnungsbot/<Datum>/` **und** in den Kampagnenordner
+  (Regel 13), Gmail-Entwurf an den Kunden laut Regel 13a (keiner an die Creatorin), keine Ablage in Rechnungskopien. Abweichungen zur
   n8n-Rechnung (Betrag, Steuerfall, Texte; vergibt n8n eine andere Nummer, ist das ein Befund – maßgeblich ist die
   Register-Nummer) stehen in der Chat-Zusammenfassung (Regel 20).
 - `modus: produktiv` – voller Ablauf nach Abschnitt 8 und 13.
@@ -508,6 +515,11 @@ Jeder Tageslauf liest die **neuen** Mails im Posteingang von finance@ einmal und
 ---
 
 ## Änderungsprotokoll
+
+- 2026-12-18 · Regel 13/14/20: Rechnungen (Kunde + Fee) in beiden Modi zusätzlich im Rechnungsordner des
+  Kampagnenordners ablegen; Ordner „_parallelbetrieb“ heißt jetzt „_Rechnungsbot“ (Sammelordner je Tag für den
+  Simba-Upload und Fälle ohne Kampagnenordner); Chat nennt je Rechnung den Kampagnenordner-Link plus einmal den
+  Sammelordner des Tages (Josh).
 
 - 2026-12-18 · Regel 10: Fee-Rechnung bei EU-Auslandskunden ohne USt, nur KSK durchreichen; USt nur bei Creator:innen mit
   UG/GmbH (altes Prinzip, Josh). LL-2026-185, 186, 190, 191 ohne Storno unter gleicher Nummer korrigiert (je 0 € USt

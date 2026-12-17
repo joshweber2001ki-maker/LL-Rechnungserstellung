@@ -1,6 +1,6 @@
 # Betriebsmodus der Rechnungsroutine (siehe rules/rechnungsregeln.md, Abschnitt 14)
 #   Rechnungsnummern laufen in BEIDEN Modi wie produktiv (Register-Reservierung, Commit + Push).
-#   schatten  – n8n nur noch zum Abgleich; PDFs nur nach _parallelbetrieb/<Datum>/, Gmail-Entwurf an Kunden,
+#   schatten  – n8n nur noch zum Abgleich; PDFs nach _Rechnungsbot/<Datum>/ (Sammelordner) + Kampagnenordner, Gmail-Entwurf an Kunden,
 #               keiner an Creator:innen, keine Ablage in Rechnungskopien/Kampagnenordnern
 #   produktiv – voller Ablauf (Register, Rechnungskopien, Kampagnenordner, Gmail-Entwürfe)
 modus: schatten
@@ -9,6 +9,7 @@ modus: schatten
 drive:
   finanzen: "188XnxRQFqdpcLZ-Vy3yKXegvaujrVujV"        # Locker & Lauter Finanzen
   rechnungskopien: "1Rri9WmPNTVKwKNHX9nbE9lt4gY6iCrnf"  # …/Rechnungskopien/<Jahr>/<Monat>
+  sammelordner: "1Qih0oENrp5d1Mn4HQzFaj8YnKOx3wAqY"  # …/_Rechnungsbot/<JJJJ-MM-TT> (bis 17.12.2026 „_parallelbetrieb“)
   daten: "1TA1pnaak4JTcMtNLNCTRWuoA3QeksJw4"            # …/_daten
   finanzsheet: "1C6WoZ72bN-nOwY74CN3fjYQem-txyPsaaw26iN5Uobk"
 

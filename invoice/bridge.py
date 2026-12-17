@@ -67,6 +67,8 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
 
 def upload(path, drive_path=None, folder_id=None, replace=False, mime="application/pdf"):
     p = Path(path)
+    if not p.is_file() or not p.stat().st_size or not (folder_id or drive_path):
+        raise SystemExit(f"upload: Datei leer/fehlt oder kein Zielordner ({path}) – nichts hochgeladen.")
     b64 = base64.b64encode(p.read_bytes()).decode()
     kw = {"filename": p.name, "base64": b64, "mimeType": mime, "replace": replace}
     if folder_id:

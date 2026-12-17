@@ -14,7 +14,7 @@ Das Finanzsheet wird **nie** beschrieben. Nichts wird automatisch per Mail verse
 `config/betrieb.yaml` → `modus: schatten | produktiv` (siehe Regel 14). **Rechnungsnummern laufen in beiden
 Modi wie produktiv** (Schritt 5 + 9: Vergabe, sofortige Reservierung im Register, Commit + Push). Im Schattenmodus
 unterscheiden sich nur Ablage und Mails: PDFs nur in
-`Locker & Lauter Finanzen/_parallelbetrieb/<JJJJ-MM-TT>/`, Gmail-Entwurf an den Kunden (Regel 13a), keiner an die
+`Locker & Lauter Finanzen/_Rechnungsbot/<JJJJ-MM-TT>/` (Sammelordner) **und** im Kampagnenordner (Regel 13), Gmail-Entwurf an den Kunden (Regel 13a), keiner an die
 Creatorin. Keine Mail an finance@ – Ausgabe nur im Chat (Regel 20).
 
 ## Werkzeuge im Repo
@@ -128,11 +128,15 @@ Für jedes Event des Tages:
      Jahr-/Monatsordner legt die Brücke an. Fallback: `search_files` `title = '<Monat>' and parentId = '<Jahr-Ordner>'`,
      fehlende Ordner mit `create_file` (`contentMimeType: application/vnd.google-apps.folder`), PDF mit `create_file`
      (`contentMimeType: application/pdf`, `disableConversionToGoogleType: true`, base64).
-     Zusätzlich Kampagnenordner (Regel 13): `python3 -m invoice.bridge find 06_Rechnungen` (liefert je Treffer die
-     Elternkette `<NN_Kunde_MM/JJJJ>` → `<Jahr>` → `01_Bezahlte Partnerschaften` → `02_Partners` → `<CREATOR> (L&L)`);
-     genau ein Treffer mit passendem Creator + Kunde + Monat ⇒ dort ablegen (`upload … --folder-id` bzw. `folderId`),
-     sonst nur Rechnungskopien + Hinweis. Drive-IDs ins Register (`drive_kopie`, `drive_kampagne`).
-   - `schatten`: `_parallelbetrieb/<JJJJ-MM-TT>/` (Brücke legt Ordner an; Fallback: Ordner-ID `1Qih0oENrp5d1Mn4HQzFaj8YnKOx3wAqY`).
+   - `schatten`: Sammelordner `_Rechnungsbot/<JJJJ-MM-TT>/` (`python3 -m invoice.bridge upload <pdf> _Rechnungsbot/<JJJJ-MM-TT>`,
+     Brücke legt den Tagesordner an; Ordner-ID `_Rechnungsbot`: `1Qih0oENrp5d1Mn4HQzFaj8YnKOx3wAqY`, bis 17.12.2026
+     „_parallelbetrieb“) ⇒ `drive_kopie`. Der Sammelordner ist die Quelle für den Monatsversand ans Steuerbüro (Regel 17).
+   - **Beide Modi zusätzlich** Kampagnenordner (Regel 13, beide Modi): der beim Vertragsabgleich (Schritt 4) gefundene Ordner
+     `<NN_Kunde_MM/JJJJ>` der Creatorin; darin `search_files` `parentId = '<Kampagnenordner>' and title contains 'Rechnung'
+     and mimeType = 'application/vnd.google-apps.folder'` (heißt `06_Rechnung`, `06_Rechnungen` oder `04_Rechnung`).
+     Genau ein Treffer ⇒ Kunden- **und** Fee-Rechnung dorthin: `python3 -m invoice.bridge upload out/<N>/Rechnung-<Nr>.pdf
+     --folder-id <Rechnungsordner-ID> --replace`; `drive_kampagne` ins Register. Kein Kampagnenordner, keiner oder mehrere
+     Rechnungsordner ⇒ nur der Sammelordner + Hinweis „kein eindeutiger Kampagnenordner“ (nichts neu anlegen).
      Ordner-ID „Locker & Lauter Finanzen": `188XnxRQFqdpcLZ-Vy3yKXegvaujrVujV`; „Rechnungskopien": `1Rri9WmPNTVKwKNHX9nbE9lt4gY6iCrnf`.
 8. Gmail-Entwürfe:
    - **an Kunde – immer, auch im Schattenmodus** (Regel 13a): vorher Gmail `search_threads`
