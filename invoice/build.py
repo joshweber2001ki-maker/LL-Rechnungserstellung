@@ -744,12 +744,18 @@ def build_fee_doc(row, cinfo, ccfg, tax_case, fee_net, ksk_passthrough, number_f
         totals = [{"label": "NETTOSUMME:", "value": f(fee_net), "style": "sub"}, {"label": "UMSATZSTEUER (0 %)*:", "value": 0.0}, {"label": "RECHNUNGSBETRAG:", "value": f(fee_net), "style": "grand"}]
         notes = [{"text": "* Steuerschuldnerschaft des Leistungsempfängers (Reverse Charge, § 13b UStG / Art. 196 MwStSystRL). Leistungsempfängerin: " + lines[0] + ".", "plain": True}]
         payment = "Hinweis zur Zahlung: Der Rechnungsbetrag wird mit eingehenden Kundenzahlungen verrechnet. Eine gesonderte Zahlung ist nicht erforderlich."
-    else:
-        if tax_case == "EU" and ksk_passthrough:
+    elif tax_case == "EU" and str(ccfg.get("entity", "person")).lower() not in ("ug", "gmbh"):
+        # Regel 10 (18.12.2026, Josh): Kunde im EU-Ausland, Kundenrechnung ohne USt ⇒ Fee-Rechnung ohne USt,
+        # nur die KSK der Kundenrechnung wird weitergereicht. USt nur bei Creator:innen mit UG/GmbH.
+        if ksk_passthrough:
             items.append({"title": "KSK (4,9%)", "qty": 1, "unit_price": f(ksk_passthrough), "amount": f(ksk_passthrough)})
-            base = fee_net + ksk_passthrough
-        else:
-            base = fee_net
+        net = fee_net + (ksk_passthrough or 0)
+        totals = [{"label": "GESAMTNETTOSUMME:", "value": f(net), "style": "sub"}, {"label": "GESAMTBETRAG:", "value": f(net), "style": "grand"}]
+        if ksk_passthrough:
+            notes = [{"text": f"Die Position KSK (4,9%) entspricht der in Rechnung {number_customer} ausgewiesenen Künstlersozialabgabe.", "plain": True}]
+        payment = f"Hinweis zur Zahlung: Der Rechnungsbetrag wird mit der Kundenzahlung zu {number_customer} verrechnet. Eine gesonderte Zahlung ist nicht erforderlich."
+    else:
+        base = fee_net
         vat = q(base * vat_rate)
         totals = [{"label": "NETTOSUMME:", "value": f(base), "style": "sub"}, {"label": "zzgl. Umsatzsteuer (19%)", "value": f(vat)}, {"label": "BRUTTOSUMME:", "value": f(base + vat), "style": "grand"}]
         payment = "Hinweis zur Zahlung: Der Rechnungsbetrag wird mit eingehenden Kundenzahlungen verrechnet. Eine gesonderte Zahlung ist nicht erforderlich."

@@ -263,7 +263,13 @@ in beiden Betriebsmodi.
 
 - Empfänger: Creatorin (Adresse aus Tab Creator-Adressen) bzw. ihre UG. Immer Deutsch.
 - Betrag: Spalte „Vergütung L&L" netto.
-- Steuer: Creatorin DE und Kunde DE/EU ⇒ 19 % USt.
+- Steuer (Regel vom 18.12.2026, Josh): USt auf der Fee-Rechnung nur, wenn auch die Kundenrechnung USt ausweist.
+  - Kunde DE ⇒ 19 % USt (wie bisher).
+  - Kunde im EU-Ausland (Kundenrechnung Reverse Charge, ohne USt) ⇒ **ohne USt**; die KSK-Position der Kundenrechnung
+    wird als eigene Position durchgereicht (wie Drittland, aber ohne Hinweis auf § 4 Nr. 5 UStG). Ausnahme: Creatorin
+    arbeitet über eine UG/GmbH (`entity: ug|gmbh`) ⇒ 19 % USt, kein KSK-Durchreichen.
+  - (Vom 17.11. bis 17.12.2026 wurden EU-Fälle mit 19 % USt auf Fee + KSK abgerechnet – korrigiert: LL-2026-185, 186,
+    190, 191.)
   Kunde im Drittland (CH, GB, US …) ⇒ steuerfrei „gemäß § 4 Nr. 5 Buchst. c UStG" (Vermittlungsleistung zu
   einem im Drittland ausgeführten Umsatz) und KSK-Anteil der Kundenrechnung als eigene Position durchreichen
   (Beispiel LL-2026-151). Creatorin AT ⇒ ohne USt, Reverse Charge.
@@ -502,6 +508,11 @@ Jeder Tageslauf liest die **neuen** Mails im Posteingang von finance@ einmal und
 ---
 
 ## Änderungsprotokoll
+
+- 2026-12-18 · Regel 10: Fee-Rechnung bei EU-Auslandskunden ohne USt, nur KSK durchreichen; USt nur bei Creator:innen mit
+  UG/GmbH (altes Prinzip, Josh). LL-2026-185, 186, 190, 191 ohne Storno unter gleicher Nummer korrigiert (je 0 € USt
+  statt 281,21 / 213,04 / 568,10 / 170,43 €), PDFs in _parallelbetrieb und Kampagnenordnern ersetzt. LL-2026-173 (Sophia
+  Tran, Spotlight! GmbH) bleibt mit 19 % USt.
 
 - 2026-12-17 · Neu Regel 6a, Regel 17 erweitert: Fremdkostenbelege zu Rechnungen zentral unter
   `Fremdkostenbelege/<Jahr>/<Monat>` ablegen und im Monatsversand mit ans Steuerbüro geben (Wunsch Frau Bersch, Josh).
