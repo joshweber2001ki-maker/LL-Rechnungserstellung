@@ -139,6 +139,15 @@ sagt explizit etwas anderes (dann Sheet).
   Budgetabgleich (Budget · bereits abgerechnet · verbleibend · mit dieser Rechnung berechnet). Alles über
   dem Budget zahlt die Creatorin – L&L stellt ihr den Eigenanteil mit einer LL-Rechnung in Rechnung.
 
+## 6a. Ablage der Fremdkostenbelege (Regel vom 17.12.2026)
+
+- Alle Belege, die an eine Kundenrechnung angehängt werden, kommen zusätzlich als **ein Belegbündel je Rechnung**
+  (`Rechnung-<Nr>_Belege.pdf`) nach Drive `Locker & Lauter Finanzen/Fremdkostenbelege/<Jahr>/<Monat>` (Monat des
+  Rechnungsdatums) – in beiden Betriebsmodi. Der Link steht im Register in der Spalte `drive_belege`.
+- Werkzeug: `python3 -m invoice.belege` (anhaengen / ablegen / herausloesen). Wird eine Rechnung korrigiert, wird das
+  Bündel mit ersetzt (gleicher Dateiname).
+- Das Bündel geht im Monatsversand zusammen mit den Rechnungen ans Steuerbüro (Regel 17). Anlass: Bitte von Frau Bersch.
+
 ## 7. Leistungsbeschreibung (neues Format, bestätigt 02.11.2026)
 
 Ziel: lesbar statt Textklumpen. Nur aus Sheet-Daten (Leistungen, Go Live, Kunde, Handles).
@@ -420,6 +429,10 @@ leistendes Unternehmen). Stornos und Neudrucke älterer Rechnungen behalten das 
 - **Anhangnamen (07.12.2026):** werden aus dem Register vergeben, nicht vom Drive-Namen übernommen: Storno ⇒
   `Stornorechnung-<Nr>.pdf`, sonst `Rechnung-<Nr>.pdf`; doppelt vergebene Nummer ⇒ ab der zweiten (nach Rechnungsdatum)
   `Rechnung-<Nr>-B.pdf`, `-C` … (Regel 13). In der Liste im Mailtext steht dann `<Nr>-B` mit „(Nummer doppelt vergeben)“.
+- **Fremdkostenbelege (17.12.2026):** Zu jeder Rechnung mit Belegbündel (Register `drive_belege`, Regel 6a) hängt
+  `Rechnung-<Nr>_Belege.pdf` in derselben Mail direkt hinter der Rechnung; im Mailtext steht „+ Fremdkostenbelege“. Steht
+  im Finanzsheet bei einer Rechnung etwas unter „Zusatzkosten“, aber kein Bündel liegt vor ⇒ Befund (`belege_fehlen`) in
+  der Zusammenfassung, der Entwurf wird trotzdem angelegt.
 - Es wird nur ein **Gmail-Entwurf** angelegt (Betreff `Ausgangsrechnungen <Monat> <Jahr>`, Liste der Nummern im Text,
   PDFs als Anhang, über die Brücke `draftDrive`); Josh prüft und sendet. Ein Entwurf je Monat (Protokoll
   `register/steuerbuero.csv`); > 20 MB ⇒ mehrere Teile.
@@ -489,6 +502,11 @@ Jeder Tageslauf liest die **neuen** Mails im Posteingang von finance@ einmal und
 ---
 
 ## Änderungsprotokoll
+
+- 2026-12-17 · Neu Regel 6a, Regel 17 erweitert: Fremdkostenbelege zu Rechnungen zentral unter
+  `Fremdkostenbelege/<Jahr>/<Monat>` ablegen und im Monatsversand mit ans Steuerbüro geben (Wunsch Frau Bersch, Josh).
+  Dezember 2026 nachgezogen: SH-2026-002, SH-2026-003, VE-2026-010, KML-2026-029. KML-2026-029 (Sheet 360, OpenUp) vor
+  Versand korrigiert: Auslagen 355,23 € netto laut Sheet ergänzt, gleiche Nummer.
 
 - 2026-12-10 · Regel 13b (befristeter Direktversand 07.–11.12.2026, Sheet 339/346/191/316) aufgehoben, `config/versand.yaml`
   entfernt – wieder ausnahmslos nur Entwürfe (Josh).

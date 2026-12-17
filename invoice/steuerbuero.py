@@ -9,7 +9,8 @@ Am 5. jedes Monats gehen ALLE Kundenrechnungen (Creator-Nummernkreise, inkl. Sto
 Quellen: Register (Rechnungsdatum im Monat, Status ≠ verworfen) → PDF aus `drive_kopie`; Altsystem-Rechnungen ohne
 Datum im Register aus dem Finanzsheet (Datum = Fälligkeit − Zahlungsfrist, als „geschätzt“ markiert). PDF ohne
 Register-Link: Drive-Suche nach `Rechnung-<Nr>.pdf` / `Stornorechnung-<Nr>.pdf` (Kampagnenordner vor
-_parallelbetrieb; mehrdeutig ⇒ ohne PDF + Kandidaten). Protokoll: register/steuerbuero.csv (ein Entwurf je Monat).
+_parallelbetrieb; mehrdeutig ⇒ ohne PDF + Kandidaten). Fremdkostenbelege (Register `drive_belege`, invoice.belege)
+gehen als `Rechnung-<Nr>_Belege.pdf` mit. Protokoll: register/steuerbuero.csv (ein Entwurf je Monat).
 """
 import csv
 import json
@@ -104,6 +105,17 @@ def pick_file(nr, kunde, used):
     return None, cands
 
 
+def fremdkosten(sheet_json):
+    """Sheet-Nummer → Text der Spalte „Zusatzkosten“, wenn dort etwas steht (Betrag > 0 oder z. B. „zzgl. Reisekosten“)."""
+    from invoice.sheet import load_kampagnen_values
+    out = {}
+    for r in load_kampagnen_values(json.load(open(sheet_json, encoding="utf-8"))["Finance | Kampagnen"]):
+        z = str(r.get("zusatzkosten") or "").strip()
+        if z and re.search(r"[1-9A-Za-z]", z):
+            out[str(r["nummer"]).strip()] = z
+    return out
+
+
 SUFFIXE = "BCDEFGHIJ"
 
 
@@ -149,7 +161,7 @@ def liste(ym, with_drive=True, sheet_json=None):
             continue
         it = {"nummer": nr, "typ": r.get("typ"), "datum": r.get("datum"), "kunde": r.get("kunde"),
               "sheet_nummer": r.get("sheet_nummer"), "status": r.get("status"), "datum_geschaetzt": False,
-              "drive_id": drive_id(r.get("drive_kopie")), "quelle": "register", "erstellt_am": r.get("erstellt_am", "")}
+              "drive_id": drive_id(r.get("drive_kopie")), "belege_id": drive_id(r.get("drive_belege")), "quelle": "register", "erstellt_am": r.get("erstellt_am", "")}
         items.append(it)
         if it["drive_id"]:
             used.add(it["drive_id"])
@@ -174,6 +186,15 @@ def liste(ym, with_drive=True, sheet_json=None):
             else:
                 it["kandidaten"] = [{"id": c["id"], "ordner": "/".join(reversed(c.get("parents", [])[:3]))} for c in cands]
     anhang_namen(items)
+    # Fremdkostenbelege (Regel 6a/17): Belegbündel je Rechnung als eigener Anhang direkt hinter der Rechnung
+    fk = fremdkosten(sheet_json) if sheet_json else {}
+    belege_fehlen = []
+    for it in items:
+        if it.get("belege_id"):
+            it["belege_datei"] = it["datei"][:-4] + "_Belege.pdf"
+        elif it.get("typ") == "kunde" and str(it.get("sheet_nummer") or "") in fk:
+            belege_fehlen.append(f"{it['nummer']} ({it.get('kunde')}): Zusatzkosten laut Sheet „{fk[str(it['sheet_nummer'])]}“, "
+                                 f"aber kein Belegbündel in Fremdkostenbelege")
     ohne_pdf = [i for i in items if not i["drive_id"]]
     items = [i for i in items if i["drive_id"]]
     from collections import Counter
@@ -209,7 +230,8 @@ def liste(ym, with_drive=True, sheet_json=None):
             luecken.append(f"{nr} ({'; '.join(where) or 'weder Register noch Finanzsheet'})")
     return {"monat": ym, "an": SIMBA_A, "anzahl": len(items), "items": items, "ohne_pdf": ohne_pdf,
             "verworfen": verworfen, "datum_geschaetzt": geschaetzt, "luecken": luecken, "anderer_monat": anderer_monat, "befunde": befunde,
-            "teile": max(1, -(-len(items) // MAX_FILES))}
+            "mit_belegen": [i["nummer"] for i in items if i.get("belege_id")], "belege_fehlen": belege_fehlen,
+            "teile": max(1, -(-(len(items) + sum(1 for i in items if i.get("belege_id"))) // MAX_FILES))}
 
 
 def load_log():
@@ -239,9 +261,15 @@ def entwurf(ym, neu=False, sheet_json=None):
         raise SystemExit(f"Keine Rechnungen mit PDF für {ym}.")
     year, month = (int(x) for x in ym.split("-"))
     items = sorted(data["items"], key=lambda i: (i["typ"] != "kunde" and i["typ"] != "storno", i["nummer"]))
-    teile = [items[i:i + MAX_FILES] for i in range(0, len(items), MAX_FILES)]
+    def dateien(i):   # Rechnung + ggf. Belegbündel – bleiben immer im selben Teil
+        return [(i["drive_id"], i["datei"])] + ([(i["belege_id"], i["belege_datei"])] if i.get("belege_id") else [])
+    teile = [[]]
+    for i in items:
+        if teile[-1] and sum(len(dateien(x)) for x in teile[-1] + [i]) > MAX_FILES:
+            teile.append([])
+        teile[-1].append(i)
     # Größe vorab prüfen (Gmail-Limit 25 MB): zu große Teile halbieren
-    sizes = {i["drive_id"]: int(call("info", fileId=i["drive_id"]).get("size") or 0) for i in items}
+    sizes = {i["drive_id"]: sum(int(call("info", fileId=d).get("size") or 0) for d, _ in dateien(i)) for i in items}
     def split(part):
         if len(part) > 1 and sum(sizes[i["drive_id"]] for i in part) > 20 * 1024 * 1024:
             h = len(part) // 2
@@ -252,14 +280,19 @@ def entwurf(ym, neu=False, sheet_json=None):
     for t, part in enumerate(teile, 1):
         suffix = f" (Teil {t}/{len(teile)})" if len(teile) > 1 else ""
         subject = f"Ausgangsrechnungen {MONATE[month - 1]} {year}{suffix}"
+        n_bel = sum(1 for i in part if i.get("belege_id"))
         text = (f"Ausgangsrechnungen {MONATE[month - 1]} {year} – {len(part)} Rechnungen "
-                f"(Kundenrechnungen und Management-Fee-Rechnungen):\n\n"
+                f"(Kundenrechnungen und Management-Fee-Rechnungen)"
+                + (f", dazu {n_bel} Fremdkosten-Belegbündel (Dateien „…_Belege.pdf“: Belege der Creator:innen zu den "
+                   f"weiterberechneten Auslagen)" if n_bel else "") + ":\n\n"
                 + "\n".join(f"{i['nummer']}{'-' + i['suffix'] if i.get('suffix') else ''} · {i['datum']} · {i['kunde'] or ''}"
                             + (" (Storno)" if i.get("typ") == "storno" else "")
                             + (" (Nummer doppelt vergeben)" if sum(x["nummer"] == i["nummer"] for x in items) > 1 else "")
+                            + (" + Fremdkostenbelege" if i.get("belege_id") else "")
                             for i in part))
-        namen = [i["datei"] for i in part]
-        out = call("draftDrive", to=[SIMBA_A], subject=subject, text=text, fileIds=[i["drive_id"] for i in part],
+        anh = [d for i in part for d in dateien(i)]
+        namen = [n for _, n in anh]
+        out = call("draftDrive", to=[SIMBA_A], subject=subject, text=text, fileIds=[d for d, _ in anh],
                    names=namen)
         if out.get("files") and list(out["files"]) != namen:
             data["befunde"].append(
@@ -267,12 +300,12 @@ def entwurf(ym, neu=False, sheet_json=None):
                 f"in Drive. Entwurf vor dem Senden prüfen; bridge/Code.gs neu bereitstellen.")
         write_log({"monat": ym, "teil": f"{t}/{len(teile)}", "nummern": " ".join(i["nummer"] for i in part),
                    "anzahl": len(part), "draft_id": out["draftId"], "erstellt_am": datetime.now().strftime("%Y-%m-%d %H:%M"),
-                   "status": "entwurf_angelegt", "notiz": f"{out.get('bytes')} Bytes"})
+                   "status": "entwurf_angelegt", "notiz": f"{out.get('bytes')} Bytes" + (f", {n_bel} Belegbündel" if n_bel else "")})
         res.append({"teil": t, "subject": subject, "draftId": out["draftId"], "messageId": out.get("messageId"),
-                    "anzahl": len(part), "bytes": out.get("bytes")})
+                    "anzahl": len(part), "belegbuendel": n_bel, "bytes": out.get("bytes")})
     return {"monat": ym, "entwuerfe": res, "ohne_pdf": data["ohne_pdf"], "luecken": data["luecken"],
             "datum_geschaetzt": data["datum_geschaetzt"], "anderer_monat": data["anderer_monat"],
-            "verworfen": data["verworfen"], "befunde": data["befunde"]}
+            "verworfen": data["verworfen"], "belege_fehlen": data["belege_fehlen"], "befunde": data["befunde"]}
 
 
 if __name__ == "__main__":

@@ -25,6 +25,7 @@ Creatorin. Keine Mail an finance@ – Ausgabe nur im Chat (Regel 20).
 | Dokument-JSON → PDF | `python3 render/render.py <doc.json> <out.pdf>` |
 | Storno aus bestehendem Dokument-JSON | `python3 -m invoice.cli storno --doc <orig.json> --nummer <Nr> --grund "…" [--ersatz <Nr>] --out out/storno --pdf` |
 | Mail-Entwurf zur Kundenrechnung (Regel 13a) | `python3 -m invoice.mail out/<N> --draft` (ohne `--draft`: nur Vorschau `mail.json`/`mail.html`) |
+| Fremdkostenbelege anhängen / ablegen (Regel 6a) | `python3 -m invoice.belege anhaengen out/<N> <belege…>` · `ablegen <Nr> <bündel.pdf>` |
 | Nächste Nummer | `python3 -m invoice.register next <KREIS> <Jahr>` |
 | Nummern eines Laufs reservieren (beide Modi) | `python3 -m invoice.register reserve out/<N> [<Event-ID>]` |
 | Registerfelder nachtragen | `python3 -m invoice.register set <Nr> drive_kopie=<URL> gmail_draft=<ID> [status=gesendet]` |
@@ -115,6 +116,12 @@ Für jedes Event des Tages:
    mit `render/render.py` rendern.
    PDFs: `Rechnung-<Nr>.pdf`. Immer die fertigen PDFs einmal als Bild prüfen (`pdftoppm -r 60`) – Seitenzahl,
    nichts abgeschnitten, Summen plausibel.
+   **Mit Fremdkostenbelegen (Regel 6/6a):** Belege aus dem Kampagnenordner laden (`download_file_content`), Belegliste
+   als JSON per `build --expenses` übergeben (`pages` = Seite im fertigen PDF), dann
+   `python3 -m invoice.belege anhaengen out/<N> <beleg1.pdf> …` – rendert die Rechnung und hängt die Belege an (danach
+   `render.py` nicht noch einmal auf dieselbe Datei). Nach der Reservierung
+   `python3 -m invoice.belege ablegen <Nr> out/<N>/Rechnung-<Nr>_Belege.pdf` ⇒ Drive `Fremdkostenbelege/<Jahr>/<Monat>`
+   + Register `drive_belege`. Ohne diesen Schritt fehlen die Belege im Monatsversand.
 7. Ablage in Drive:
    - `produktiv`: `Rechnungskopien/<Jahr>/<Monat>` (Monat des Rechnungsdatums, deutsch: Januar … Dezember).
      Brücke: `python3 -m invoice.bridge upload out/<N>/Rechnung-<Nr>.pdf Rechnungskopien/<Jahr>/<Monat>` – fehlende
@@ -231,6 +238,8 @@ Nach den Rechnungen, vor der Zusammenfassung. `git pull` und `data/sheet.json` s
    und `list_drafts` mit demselben Betreff. Schon gesendet oder Entwurf vorhanden ⇒ keinen neuen, nur Hinweis.
 3. `python3 -m invoice.steuerbuero liste <JJJJ-MM> --sheet-json data/sheet.json > out/steuerbuero/<JJJJ-MM>.json` lesen:
    `items` (mit PDF), `ohne_pdf` (mit `kandidaten`), `luecken`, `anderer_monat`, `datum_geschaetzt`, `befunde`.
+   `mit_belegen` = Rechnungen, deren Fremdkosten-Belegbündel mitgeht (Regel 6a); `belege_fehlen` = Zusatzkosten im Sheet,
+   aber kein Bündel ⇒ in Zusammenfassung und Push nennen („Bei <Name> nach den Belegen fragen“, Regel 18).
    Jedes Item hat `datei` = Anhangname nach Regel 13 (`Stornorechnung-<Nr>.pdf`, doppelte Nummer ⇒ `Rechnung-<Nr>-B.pdf`).
 4. `python3 -m invoice.steuerbuero entwurf <JJJJ-MM> --sheet-json data/sheet.json` – legt über die Brücke (`draftDrive`)
    den Entwurf an Postfach A an und schreibt `register/steuerbuero.csv`; dann

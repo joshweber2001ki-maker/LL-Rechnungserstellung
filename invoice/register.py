@@ -17,7 +17,7 @@ REGISTER = ROOT / "register" / "rechnungsregister.csv"
 
 FIELDS = ["nummer", "typ", "kreis", "jahr", "lfd", "sheet_nummer", "kunde", "creator", "datum", "netto", "steuer",
           "brutto", "waehrung", "steuerfall", "status", "referenz", "drive_kopie", "drive_kampagne", "gmail_draft",
-          "event_id", "erstellt_am", "gesendet_am", "modus", "notiz"]
+          "event_id", "erstellt_am", "gesendet_am", "modus", "notiz", "drive_belege"]
 
 NUM = re.compile(r"^([A-Z]{1,4})-(\d{4})-(\d{3})$")
 
@@ -186,7 +186,7 @@ def reserve_run(out_dir, event_id="", status="entwurf"):
                 notiz=(hit or {}).get("notiz", "") if hit and hit.get("modus") != "n8n" else "")
         if hit:  # Felder aus der alten Zeile behalten, die reserve() leer lässt
             new = next(r for r in rows if r["nummer"] == nr)
-            for k in ("drive_kopie", "drive_kampagne", "gmail_draft", "gesendet_am", "referenz"):
+            for k in ("drive_kopie", "drive_kampagne", "gmail_draft", "gesendet_am", "referenz", "drive_belege"):
                 if hit.get(k) and not new.get(k):
                     new[k] = hit[k]
         done.append(nr)

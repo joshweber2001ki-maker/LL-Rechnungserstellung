@@ -1,380 +1,380 @@
-nummer,typ,kreis,jahr,lfd,sheet_nummer,kunde,creator,datum,netto,steuer,brutto,waehrung,steuerfall,status,referenz,drive_kopie,drive_kampagne,gmail_draft,event_id,erstellt_am,gesendet_am,modus,notiz
-AB-2026-001,kunde,AB,2026,1,157,FEMALE FOUNDERS VENTURE SUMMIT 2026,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-AB-2026-002,kunde,AB,2026,2,176,ANCIENT+BRAVE,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-AB-2026-003,kunde,AB,2026,3,156,CAPULET,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-AB-2026-004,kunde,AB,2026,4,166,M.STORIES Female Business Festival 2026,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-AB-2026-005,kunde,AB,2026,5,220,Personio,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-AB-2026-006,kunde,AB,2026,6,234,Factorial,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-AB-2026-007,kunde,AB,2026,7,243,Factorial,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-AB-2026-008,kunde,AB,2026,8,257,Extra,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-AB-2026-009,kunde,AB,2026,9,264,epigenics,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-AR-2026-001,kunde,AR,2026,1,288,Tamaris,Alisa Reith,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_creator)
-AS-2026-001,kunde,AS,2026,1,291,Scalable Capital,Annahita Esmailzadeh,24.11.2026,16666.67,3166.67,19833.34,EUR,DE,entwurf,,https://drive.google.com/file/d/1s7DFmVupIWwc2y6oSefp2VXV26MPyCl7/view,,r-546041538209807450,6phpf8m2qkka75udb66f4t8tn9,2026-11-24 14:43,,schatten,
-DR-2026-001,kunde,DR,2026,1,144,DRYKORN (Festive),Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-002,kunde,DR,2026,2,150,Kijimea,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-003,kunde,DR,2026,3,148,Jo Malone,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-004,kunde,DR,2026,4,147,Löwenanteil,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-005,kunde,DR,2026,5,149,Trade Republic,Daniel Reith,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-006,kunde,DR,2026,6,151,El Origen,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-007,kunde,DR,2026,7,146,Apollo (Apollo_Dbyd_2025),Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-008,kunde,DR,2026,8,141,Kilian Paris,Daniel Reith,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-009,kunde,DR,2026,9,187,Löwenanteil,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-010,kunde,DR,2026,10,149,Trade Republic,Daniel Reith,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-011,kunde,DR,2026,11,175,Brooklyn Soap,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-012,kunde,DR,2026,12,172,ECOVAS,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-013,kunde,DR,2026,13,169,MOS MOSH,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-014,kunde,DR,2026,14,219,BRAX,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-015,kunde,DR,2026,15,214,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-016,kunde,DR,2026,16,212,Skechers,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-017,kunde,DR,2026,17,215,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-018,kunde,DR,2026,18,237,Mey & Edlich,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-019,kunde,DR,2026,19,209,Apollo (Sun Camapign),Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-020,kunde,DR,2026,20,259,MR MARVIS,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-021,kunde,DR,2026,21,216,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-022,kunde,DR,2026,22,155,JMGO,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-024,kunde,DR,2026,24,210,RAUSCH,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-025,kunde,DR,2026,25,217,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-026,kunde,DR,2026,26,227,MR MARVIS,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-027,kunde,DR,2026,27,286,Epassi,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-028,kunde,DR,2026,28,218,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-029,kunde,DR,2026,29,271,Falke,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-030,kunde,DR,2026,30,303,Casio,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-033,kunde,DR,2026,33,285,Lindbergh,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-034,kunde,DR,2026,34,287,Etsy,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-035,kunde,DR,2026,35,327,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_creator)
-DR-2026-036,kunde,DR,2026,36,322,Hessnatur,Daniel Reith,11.11.2026,2500.0,475.0,2975.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1ABaDCIPj0hv639jzEg6LhhDZNammLrk3/view,,r3933833352603455313,010bc3bt6mmc58bnl00pm4ka52,2026-11-11 11:34,,schatten,
-DR-2026-037,kunde,DR,2026,37,304,Falke,Daniel Reith,12.11.2026,1050.0,199.5,1249.5,EUR,DE,entwurf,,https://drive.google.com/file/d/1m-PP4YtbdFi-a2ffIolECA6rJtcmpVg0/view,,r4828383471118760097,2pd64g6ejc2jdj010orqgss1h1,2026-11-12 06:19,,schatten,
-DR-2026-038,kunde,DR,2026,38,308,HIDROFUGAL,Daniel Reith,12.11.2026,1200.0,228.0,1428.0,EUR,DE,gesendet,,https://drive.google.com/file/d/1YYtYaW2DIgVlxtqe53zCC2iFgGAbxc5F/view,,r7428810220406309245,0730k4dfsq38h6v87jeaefviai,2026-11-12 06:19,2026-11-12,schatten,"Zahlungsziel auf 60 Tage korrigiert (Buchungsvereinbarung Intermate), fällig 11.01.2027; gleiche Nummer/Datum, kein Storno; PDF ersetzt, Entwurf an Julia r-5422490844733731220 (28.11., Josh). 30.11.: Leistung als 'Testimonial-Tätigkeit' ergänzt (BV 'Sonstiges', Wunsch Julia), kein Storno, PDF ersetzt, Entwurf r-3524518949817133358 (Josh)"
-DR-2026-039,kunde,DR,2026,39,315,Casio,Daniel Reith,12.11.2026,3200.0,608.0,3808.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1B6vckq15DrW_ogclSz1hghkMxTeTgxED/view,,r-5382416154283260197,7erog1bequ7jgopf49rnrc8ff3,2026-11-12 06:19,,schatten,
-DR-2026-040,kunde,DR,2026,40,333,Geely,Daniel Reith,19.11.2026,7612.14,1446.31,9058.45,EUR,DE,gesendet,,https://drive.google.com/file/d/19mPiCv5Pw6xK9S0XN7SPHv_yWTWssmto/view,,r-7423848171930014210,72kipahi6dbcvia22sur34m88l,2026-11-19 06:15,2026-11-19,schatten,
-DR-2026-041,kunde,DR,2026,41,229,PALU,Daniel Reith,19.11.2026,625.0,118.75,743.75,EUR,DE,gesendet,,https://drive.google.com/file/d/1gEW3_upneLMeYfrsKKoYEwDg7fFOmDNX/view,,r-1565196479284164080,7l9bo0dqh4m868m5mphppbk7fo,2026-11-19 09:24,2026-11-19,schatten,Event 7l9bo0dqh4m868m5mphppbk7fo trug irrtümlich Sheet 338; Nummer von 338 übernommen (Josh 19.11.)
-DR-2026-042,kunde,DR,2026,42,330,SANVT,Daniel Reith,01.12.2026,1500.0,285.0,1785.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1Cr6qx_KEFxLsDOjtiKMPCy2bGmcBs4vb/view,,r6015404590521418640,6ct0he17s3su91eaoimog58rrc,2026-12-01 07:14,,schatten,
-DR-2026-043,kunde,DR,2026,43,340,Salamander,Daniel Reith,01.12.2026,2000.0,98.0,2098.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1qNxebGza2IVLlE_UYKwlsYxwI8vZ9VLd/view,,r4402795842075731519,7auvda4gmb4ud8cdq992brpfcs,2026-12-01 20:38,,schatten,
-DR-2026-044,kunde,DR,2026,44,345,SinoPlaSan,Daniel Reith,02.12.2026,1650.0,313.5,1963.5,EUR,DE,gesendet,,https://drive.google.com/file/d/1NO2yp0VpAQsqZXFSFWFNuaqyKXzLtBx_/view,,r-8012157197645946101,1ajqv2sce6d3i0nsitm8lav7oh,2026-12-02 07:15,2026-12-02,schatten,
-DR-2026-045,kunde,DR,2026,45,316,LEGO,Daniel Reith,10.12.2026,5440.0,1033.6,6473.6,EUR,DE,gesendet,,https://drive.google.com/file/d/1CaojRhUvz0uuGg1vNzYuZWlR23wFVV37/view,,r3632580672791596044,36mrfl9h396jrs4nt9a0auf5tb,2026-12-10 07:15,10.12.2026,schatten,von Josh versendet (Entwurf r3632580672791596044)
-DR-2026-046,kunde,DR,2026,46,352,Salamander,Daniel Reith,17.12.2026,2000.0,98.0,2098.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1NzeGp2dlxGQCn2MXuGmR_sRaBhR90RfB/view,,r-6718995290523562794,0va1ttnnsh9va4kc1ook0a71fb,2026-12-17 07:14,,schatten,
-EIH-2026-001,kunde,EIH,2026,1,160,CHRIST,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-002,kunde,EIH,2026,2,158,E-COMMERCE BERLIN EXPO,Emma-Isadora Hagen,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-003,kunde,EIH,2026,3,152,PRUEFSTER,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-004,kunde,EIH,2026,4,174,Hubspot,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-005,kunde,EIH,2026,5,177,ANCIENT+BRAVE,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-006,kunde,EIH,2026,6,158,E-COMMERCE BERLIN EXPO,Emma-Isadora Hagen,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-007,kunde,EIH,2026,7,192,Personio,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-009,kunde,EIH,2026,9,242,Factorial,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-010,kunde,EIH,2026,10,238,Stepstone,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-011,kunde,EIH,2026,11,235,mydays,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-012,kunde,EIH,2026,12,197,Loom,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-013,kunde,EIH,2026,13,245,Michael Page,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-014,kunde,EIH,2026,14,265,HP,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-015,kunde,EIH,2026,15,280,Union Investment,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-016,kunde,EIH,2026,16,253,Michael Page,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-017,kunde,EIH,2026,17,294,HP,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-018,kunde,EIH,2026,18,310,Union Investment,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-019,kunde,EIH,2026,19,311,Chat GPT,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-020,kunde,EIH,2026,20,295,Factorial,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-021,kunde,EIH,2026,21,273,Michael Page,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-022,kunde,EIH,2026,22,188,BFS,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-023,kunde,EIH,2026,23,289,Chat GPT,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-024,kunde,EIH,2026,24,306,Chat GPT,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-025,kunde,EIH,2026,25,313,Union Investment,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_creator)
-EIH-2026-026,kunde,EIH,2026,26,,Union Investment,Emma-Isadora Hagen,30.11.2026,36371.25,6910.54,43281.79,EUR,DE,entwurf,,https://drive.google.com/file/d/1W9ayisuQiXO77tk7vqT8jYRy0Dzb5EJp/view,,,manuell-2026-11-30,2026-11-30 11:46,,schatten,"Sonderfall Union Investment 3. Teilrechnung (25 % Content, ohne Exklusivität); Sheet-Nummer fehlt noch, Josh trägt nach (30.11.). Empfängeradresse korrigiert auf Neue Mainzer Str. 6-12 / Talea Götzinger-von Reinhardt (Josh: Sheet-Adresse falsch)"
-ENM-2026-001,kunde,ENM,2026,1,186,Finom,Elena Noemi Miller,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-ENM-2026-002,kunde,ENM,2026,2,200,Microsoft Business User Forum e.V.,Elena Noemi Miller,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-ENM-2026-003,kunde,ENM,2026,3,,Microsoft Business User Forum e.V.,Elena Noemi Miller,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-JL-2026-001,kunde,JL,2026,1,326,Adobe,Julie Lepique,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_creator)
-JL-2026-002,kunde,JL,2026,2,297,Scalable Capital,Julie Lepique,,,,,EUR,,storniert,JL-2026-003,,,,,2026-11-11,,n8n,"Import aus Finanzsheet (rechnung_creator); storniert mit JL-2026-003, Ersatz JL-2026-004 (Josh 04.12.)"
-JL-2026-003,storno,JL,2026,3,297,Scalable Capital,Julie Lepique,,,,,EUR,,altsystem,JL-2026-002,,,,,2026-12-04,,n8n,Stornorechnung (Angabe Josh 04.12.); nicht im Finanzsheet
-JL-2026-004,kunde,JL,2026,4,297,Scalable Capital,Julie Lepique,,,,,EUR,,altsystem,JL-2026-002,,,,,2026-12-04,,n8n,Import aus Finanzsheet (rechnung_creator); Ersatz für JL-2026-002 (Josh 04.12.)
-JL-2026-005,kunde,JL,2026,5,317,Scalable Capital,Julie Lepique,04.12.2026,3671.5,697.59,4369.09,EUR,DE,entwurf,,https://drive.google.com/file/d/1FYGeyCyg7z7-RuYwwLVe9Za_Ehv7F57K/view,,r1753435920075691602,7bomdvsqe9vapljbeitq0d9963,2026-12-04 10:33,,schatten,
-KML-2026-001,kunde,KML,2026,1,183,Eucerin,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-002,kunde,KML,2026,2,198,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-003,kunde,KML,2026,3,222,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-004,kunde,KML,2026,4,226,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-005,kunde,KML,2026,5,207,Leapsome,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-006,kunde,KML,2026,6,244,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-007,kunde,KML,2026,7,233,Leapsome,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-008,kunde,KML,2026,8,199,Eucerin,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-009,kunde,KML,2026,9,247,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-010,kunde,KML,2026,10,239,Stepstone,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-011,kunde,KML,2026,11,263,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-012,kunde,KML,2026,12,263,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-013,kunde,KML,2026,13,262,HP,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-014,kunde,KML,2026,14,167,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-015,kunde,KML,2026,15,167,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-016,kunde,KML,2026,16,293,HP,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-017,kunde,KML,2026,17,296,Probonio,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-019,kunde,KML,2026,19,260,Jabra,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-020,kunde,KML,2026,20,290,GoodHabitz,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-021,kunde,KML,2026,21,274,American Express,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-022,kunde,KML,2026,22,292,Scalable Capital,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-023,kunde,KML,2026,23,312,Jabra,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KML-2026-024,kunde,KML,2026,24,274,American Express (MDCT AG),Kira Marie Löhden,09.11.2026,850.0,161.5,1011.5,EUR,DE,gesendet,KML-2026-021,,,,,2026-11-24,2026-11-10,manuell,"Manuell gestellt (Kostenerstattung Amex Business Platinum Card, ergänzend zu KML-2026-021), nachgetragen 24.11. (Josh); korrigierte Fassung ohne Beleg am 13.11."
-KML-2026-024,kunde,KML,2026,24,319,Scalable Capital,Kira Marie Löhden,24.11.2026,6000.0,1140.0,7140.0,EUR,DE,storniert,KML-2026-025,https://drive.google.com/file/d/1_k0rS_jevqjuQ-IOc_8irYlH1NPV8HtM/view,,r-1384210018191754941,798rndrlfop685jv94tq4q2mc6,2026-11-24 07:15,2026-11-24,schatten,"Dublette: Nummer war schon an MDCT/Amex (09.11.) vergeben; am 24.11. an Scalable versendet, storniert durch KML-2026-025, ersetzt durch KML-2026-026 (Josh)"
-KML-2026-025,storno,KML,2026,25,319,Scalable Capital,Kira Marie Löhden,24.11.2026,-6000.0,-1140.0,-7140.0,EUR,DE,gesendet,KML-2026-024,https://drive.google.com/file/d/1bBdn3HFBeZMbz9SslZxs_jfiEqsX3kpK/view,,r8454491916438479740,798rndrlfop685jv94tq4q2mc6,2026-11-24 07:15,2026-11-24,schatten,"Storno der Scalable-KML-2026-024 vom 24.11. (Nummer doppelt), Ersatz KML-2026-026"
-KML-2026-026,kunde,KML,2026,26,319,Scalable Capital,Kira Marie Löhden,24.11.2026,6000.0,1140.0,7140.0,EUR,DE,gesendet,KML-2026-024,https://drive.google.com/file/d/1UCQF724cWakJy1wbQKhw5UCQa_q7fULL/view,,r1528350636531245961,798rndrlfop685jv94tq4q2mc6,2026-11-24 07:15,2026-11-24,schatten,"Ersatzrechnung für Scalable-KML-2026-024 vom 24.11. (Nummer doppelt); 26.11. korrigiert ohne Storno: nur LinkedIn-Handle (Wunsch Scalable, Josh), PDF in Drive ersetzt, Korrektur-Entwurf an Keti"
-KML-2026-027,kunde,KML,2026,27,301,Probonio,Kira Marie Löhden,27.11.2026,6000.0,1140.0,7140.0,EUR,DE,gesendet,,https://drive.google.com/file/d/1n2-aphhlcSg-SxVTCIWy-sGQCJsWDouQ/view,,r-8563307312722150470,0v13kqu6u7glgt5jv6ocvf44te,2026-11-27 07:15,2026-11-27,schatten,
-KML-2026-028,kunde,KML,2026,28,320,Scalable Capital,Kira Marie Löhden,16.12.2026,6000.0,1140.0,7140.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1IN8vdKamFGbmRC025tj3eBL195qS5AfM/view,,r6628438335110723886,20ms8ff90bit8j6b4htb94be35,2026-12-16 07:14,,schatten,
-KML-2026-029,kunde,KML,2026,29,360,Open Up,Kira Marie Löhden,17.12.2026,7250.0,1377.5,8627.5,EUR,DE,entwurf,,https://drive.google.com/file/d/1Cn_fUY_1QgFK5n5SnStv-ZKizeB1CxLD/view,,r-1531291882684167479,3orrstm6nke3rl3ogtinv508a8,2026-12-17 07:14,,schatten,
-KS-2026-001,kunde,KS,2026,1,163,Miss Germany,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-002,kunde,KS,2026,2,181,Biogena,Katrin Stockinger,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-003,kunde,KS,2026,3,185,Biogena,Katrin Stockinger,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-004,kunde,KS,2026,4,181,Biogena,Katrin Stockinger,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-005,kunde,KS,2026,5,185,Biogena,Katrin Stockinger,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-006,kunde,KS,2026,6,190,Stepstone,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-007,kunde,KS,2026,7,213,CleverReach,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-008,kunde,KS,2026,8,193,Stepstone,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-009,kunde,KS,2026,9,194,Stepstone,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-010,kunde,KS,2026,10,171,sevdesk,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-011,kunde,KS,2026,11,205,Business Creator Summit,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-012,kunde,KS,2026,12,194,Stepstone,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-013,kunde,KS,2026,13,266,Adobe,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-014,kunde,KS,2026,14,281,Kolsquare,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-015,kunde,KS,2026,15,275,American Express,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-016,kunde,KS,2026,16,170,BFS,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-KS-2026-017,kunde,KS,2026,17,,Stepstone,Katrin Stockinger,,,,,EUR,,gesendet,,,,,,2026-11-16,2026-11-02,manuell,"Fremdkostenrechnung Reisekosten Award Night 14.09.2026 an Merle Schnug (StepStone), gesendet 02.11.2026 per Mail; nicht im Finanzsheet – nachgetragen 16.11.2026"
-KS-2026-018,kunde,KS,2026,18,324,Chat GPT,Katrin Stockinger,16.11.2026,11750.0,575.75,12325.75,EUR,DRITTLAND,storniert,KS-2026-020,https://drive.google.com/file/d/1Td56DxKNEpgqrZrFbrblpL_BkfV7ostU/view,,r-814213084252736937,0726vj6almbgudruj726a5krn8,2026-11-16 09:39,2026-11-16,schatten,"gesendet 16.11. 09:50 an finance@benchmark-media.co; storniert durch KS-2026-020, ersetzt durch KS-2026-021"
-KS-2026-019,kunde,KS,2026,19,268,This is Marketing,Katrin Stockinger,16.11.2026,1630.72,309.84,1940.56,EUR,DE,entwurf,,https://drive.google.com/file/d/1cbIy4USgHhW5LCxiU3_P6YAhGQPOtshc/view,,r-805946679130020520,5kp2ifqrg5k8s880mmfot6hl14,2026-11-16 09:39,,schatten,
-KS-2026-020,storno,KS,2026,20,324,Chat GPT,Katrin Stockinger,16.11.2026,-11750.0,-575.75,-12325.75,EUR,DRITTLAND,entwurf,KS-2026-018,https://drive.google.com/file/d/1_ij42OI8Snop9XmvQUX1V-uOWT1XKFY7/view,,r-5879439938732278230,0726vj6almbgudruj726a5krn8,2026-11-16 10:05,,schatten,Korrektur 16.11.: KSK irrtümlich berechnet (Regel 4a)
-KS-2026-021,kunde,KS,2026,21,324,Chat GPT,Katrin Stockinger,16.11.2026,11750.0,0.0,11750.0,EUR,DRITTLAND,entwurf,KS-2026-018,https://drive.google.com/file/d/1f7MOxnaJHYf7n5ptMGR4ko18b6WvGnLJ/view,,r-5879439938732278230,0726vj6almbgudruj726a5krn8,2026-11-16 10:05,,schatten,Korrektur 16.11.: KSK irrtümlich berechnet (Regel 4a)
-KS-2026-022,kunde,KS,2026,22,339,Gamma,Katrin Stockinger,08.12.2026,2500.0,122.5,2622.5,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1DHZJGWXN6DLqrZHnOEuOmHmsdifn0mYq/view,,r1335699098880011978,24m70limvk200etv818no8auli,2026-12-08 07:14,,schatten,"Entwurf statt Direktversand (Regel 13b): Saulderson Invoice Guidelines – Versand an finance@saulderson.com, Mail/Telefon fehlen"
-KS-2026-023,kunde,KS,2026,23,346,Simplicue,Katrin Stockinger,09.12.2026,4950.0,940.5,5890.5,EUR,DE,gesendet,,https://drive.google.com/file/d/18lnDTl5O37KdUb6D3l8e_X527yJG6Q4S/view,,,4pcjk5f56v925fhsev52v2s8s9,2026-12-09 07:14,09.12.2026,schatten,"direkt versendet (Regel 13b), Message-ID 1a25970cc1aec8fe"
-KS-2026-024,kunde,KS,2026,24,357,Kolsquare,Katrin Stockinger,09.12.2026,4950.0,242.55,5192.55,EUR,EU,entwurf,,https://drive.google.com/file/d/1q-2MMXQkrXY1nbg7NpjiXPuim3HIyNex/view,,r-1075988979424281917,manuell-2026-12-09,2026-12-09 17:09,,schatten,manuell 09.12. (Josh); Empfänger Storyclash GmbH Linz laut Kerstin Jahn 15.10./07.12.; Texte auf Deutsch vereinheitlicht
-KS-2026-025,kunde,KS,2026,25,314,Shopify,Katrin Stockinger,15.12.2026,10000.0,490.0,10490.0,EUR,EU,gesendet,,https://drive.google.com/file/d/1pC0csDzufVTApgidamdyxA0FyE77fUs3/view,,r572088794814875941,5ap4jgdhgn7mlsdmrtt6ooj1h1,2026-12-15 07:14,2026-12-17,schatten,
-LL-2026-001,fee,LL,2026,1,132,Klosterfrau Healthcare Group,Tanja Bülter,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-002,fee,LL,2026,2,133,Adobe,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-003,fee,LL,2026,3,136,RAUSCH,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-004,fee,LL,2026,4,142,Burlington,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-005,fee,LL,2026,5,137,No Excess,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-006,fee,LL,2026,6,138,Biogena,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-007,fee,LL,2026,7,143,Machtfit,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-008,fee,LL,2026,8,141,Kilian Paris,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-009,fee,LL,2026,9,139,Duolingo,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-010,fee,LL,2026,10,144,DRYKORN (Festive),Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-011,fee,LL,2026,11,140,Duolingo,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-012,fee,LL,2026,12,150,Kijimea,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-013,fee,LL,2026,13,148,Jo Malone,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-014,fee,LL,2026,14,147,Löwenanteil,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-015,fee,LL,2026,15,149,Trade Republic,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-016,fee,LL,2026,16,151,El Origen,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-017,fee,LL,2026,17,164,Burda,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-018,fee,LL,2026,18,160,CHRIST,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-019,fee,LL,2026,19,146,Apollo (Apollo_Dbyd_2025),Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-020,fee,LL,2026,20,161,Brooklyn Soap,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-021,fee,LL,2026,21,158,E-COMMERCE BERLIN EXPO,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-022,fee,LL,2026,22,152,PRUEFSTER,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-023,fee,LL,2026,23,159,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-024,fee,LL,2026,24,174,Hubspot,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-025,fee,LL,2026,25,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-026,fee,LL,2026,26,163,Miss Germany,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-027,fee,LL,2026,27,157,FEMALE FOUNDERS VENTURE SUMMIT 2026,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-028,fee,LL,2026,28,181,Biogena,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-029,fee,LL,2026,29,153,KAELL,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-030,fee,LL,2026,30,187,Löwenanteil,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-031,fee,LL,2026,31,176,ANCIENT+BRAVE,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-032,fee,LL,2026,32,179,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-033,fee,LL,2026,33,177,ANCIENT+BRAVE,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-039,fee,LL,2026,39,175,Brooklyn Soap,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-040,fee,LL,2026,40,183,Eucerin,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-041,fee,LL,2026,41,156,CAPULET,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-042,fee,LL,2026,42,184,sevdesk,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-043,fee,LL,2026,43,186,Finom,Elena Noemi Miller,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-044,fee,LL,2026,44,198,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-045,fee,LL,2026,45,182,MOS MOSH,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-046,fee,LL,2026,46,172,ECOVAS,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-047,fee,LL,2026,47,162,Kolbe Optik,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-048,fee,LL,2026,48,180,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-049,fee,LL,2026,49,165,BRAUN BÜFFEL,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-051,fee,LL,2026,51,190,Stepstone,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-052,fee,LL,2026,52,192,Personio,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-053,fee,LL,2026,53,166,M.STORIES Female Business Festival 2026,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-054,fee,LL,2026,54,208,MOS MOSH,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-055,fee,LL,2026,55,169,MOS MOSH,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-056,fee,LL,2026,56,213,CleverReach,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-057,fee,LL,2026,57,168,Techniker Krankenkasse,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-058,fee,LL,2026,58,222,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-059,fee,LL,2026,59,223,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-060,fee,LL,2026,60,193,Stepstone,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-061,fee,LL,2026,61,219,BRAX,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-062,fee,LL,2026,62,189,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-063,fee,LL,2026,63,214,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-064,fee,LL,2026,64,212,Skechers,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-065,fee,LL,2026,65,220,Personio,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-066,fee,LL,2026,66,226,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-067,fee,LL,2026,67,221,Hessnatur,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-068,fee,LL,2026,68,207,Leapsome,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-070,fee,LL,2026,70,244,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-071,fee,LL,2026,71,215,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-072,fee,LL,2026,72,173,Linked Summit,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-073,fee,LL,2026,73,194,Stepstone,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-074,fee,LL,2026,74,234,Factorial,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-075,fee,LL,2026,75,233,Leapsome,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-076,fee,LL,2026,76,242,Factorial,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-078,fee,LL,2026,78,199,Eucerin,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-079,fee,LL,2026,79,243,Factorial,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-080,fee,LL,2026,80,228,BRAX,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-081,fee,LL,2026,81,247,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-082,fee,LL,2026,82,238,Stepstone,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-083,fee,LL,2026,83,239,Stepstone,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-084,fee,LL,2026,84,237,Mey & Edlich,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-085,fee,LL,2026,85,209,Apollo (Sun Camapign),Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-086,fee,LL,2026,86,171,sevdesk,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-087,fee,LL,2026,87,202,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-088,fee,LL,2026,88,205,Business Creator Summit,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-089,fee,LL,2026,89,197,Loom,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-090,fee,LL,2026,90,235,mydays,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-091,fee,LL,2026,91,248,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-092,fee,LL,2026,92,203,GoodHabitz,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-093,fee,LL,2026,93,259,MR MARVIS,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-094,fee,LL,2026,94,249,GoodHabitz,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-095,fee,LL,2026,95,216,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-096,fee,LL,2026,96,206,Payback,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-097,fee,LL,2026,97,250,GoodHabitz,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-098,fee,LL,2026,98,263,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-099,fee,LL,2026,99,155,JMGO,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-100,fee,LL,2026,100,245,Michael Page,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-101,fee,LL,2026,101,257,Extra,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-102,fee,LL,2026,102,251,Wolt for Work,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-103,fee,LL,2026,103,210,RAUSCH,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-104,fee,LL,2026,104,225,Wolt for Work,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-105,fee,LL,2026,105,252,Wolt for Work,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-106,fee,LL,2026,106,262,HP,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-107,fee,LL,2026,107,265,HP,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-108,fee,LL,2026,108,240,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-109,fee,LL,2026,109,270,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-110,fee,LL,2026,110,264,epigenics,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-111,fee,LL,2026,111,217,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-112,fee,LL,2026,112,256,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-113,fee,LL,2026,113,269,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-114,fee,LL,2026,114,,Adobe,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-115,fee,LL,2026,115,227,MR MARVIS,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-116,fee,LL,2026,116,167,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-117,fee,LL,2026,117,266,Adobe,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-118,fee,LL,2026,118,280,Union Investment,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-119,fee,LL,2026,119,286,Epassi,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-120,fee,LL,2026,120,253,Michael Page,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-121,fee,LL,2026,121,218,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-122,fee,LL,2026,122,294,HP,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-123,fee,LL,2026,123,293,HP,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-124,fee,LL,2026,124,271,Falke,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-125,fee,LL,2026,125,283,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-126,fee,LL,2026,126,299,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-127,fee,LL,2026,127,296,Probonio,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-128,fee,LL,2026,128,281,Kolsquare,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-129,fee,LL,2026,129,311,Chat GPT,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-130,fee,LL,2026,130,,Microsoft Business User Forum e.V.,Elena Noemi Miller,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-131,fee,LL,2026,131,310,Union Investment,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-132,fee,LL,2026,132,260,Jabra,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-133,fee,LL,2026,133,295,Factorial,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-134,fee,LL,2026,134,303,Casio,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-135,fee,LL,2026,135,273,Michael Page,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-136,fee,LL,2026,136,302,Die Lizenz zum Erfolg - Buchlaunch,Selina Hehl,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-137,fee,LL,2026,137,290,GoodHabitz,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-138,fee,LL,2026,138,285,Lindbergh,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-139,fee,LL,2026,139,300,Adobe,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-140,fee,LL,2026,140,274,American Express,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-141,fee,LL,2026,141,275,American Express,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-142,fee,LL,2026,142,170,BFS,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-143,fee,LL,2026,143,188,BFS,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-144,fee,LL,2026,144,329,AT World,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-145,fee,LL,2026,145,335,Deloitte,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-146,fee,LL,2026,146,289,Chat GPT,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-147,fee,LL,2026,147,326,Adobe,Julie Lepique,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-148,fee,LL,2026,148,306,Chat GPT,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-149,fee,LL,2026,149,313,Union Investment,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-152,fee,LL,2026,152,287,Etsy,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-153,fee,LL,2026,153,297,Scalable Capital,Julie Lepique,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-154,fee,LL,2026,154,292,Scalable Capital,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-155,fee,LL,2026,155,312,Jabra,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-156,fee,LL,2026,156,288,Tamaris,Alisa Reith,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-157,fee,LL,2026,157,327,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_ll)
-LL-2026-158,fee,LL,2026,158,322,Hessnatur,Daniel Reith,11.11.2026,625.0,118.75,743.75,EUR,DE,entwurf,,https://drive.google.com/file/d/1olCibR2PokBfHNg29iGO6tRZk1F76CRA/view,,,010bc3bt6mmc58bnl00pm4ka52,2026-11-11 11:34,,schatten,
-LL-2026-159,fee,LL,2026,159,304,Falke,Daniel Reith,12.11.2026,262.5,49.88,312.38,EUR,DE,entwurf,,https://drive.google.com/file/d/17WtGqYhLTRyWLs6Jnhk-R7sKw8VlIeJ1/view,,,2pd64g6ejc2jdj010orqgss1h1,2026-11-12 06:19,,schatten,
-LL-2026-160,fee,LL,2026,160,308,HIDROFUGAL,Daniel Reith,12.11.2026,300.0,57.0,357.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1QLyfDlT8mj6OVtt3X5-3QCYuHe6ooaAV/view,,,0730k4dfsq38h6v87jeaefviai,2026-11-12 06:19,,schatten,
-LL-2026-161,fee,LL,2026,161,315,Casio,Daniel Reith,12.11.2026,800.0,152.0,952.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1D_oJVPAX9VtCvzLx8ngAIiuPRFrYfQBo/view,,,7erog1bequ7jgopf49rnrc8ff3,2026-11-12 06:19,,schatten,
-LL-2026-162,fee,LL,2026,162,324,Chat GPT,Katrin Stockinger,16.11.2026,2937.5,0,2937.5,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1vc2FS-AHoMBbgX2jLIzTuAYPe2BlaVIG/view,,,0726vj6almbgudruj726a5krn8,2026-11-16 09:39,,schatten,"korrigiert 16.11.: KSK-Position entfernt (Regel 4a), Verweis auf Ersatzrechnung KS-2026-021 (Fee-Rechnungen werden korrigiert, nicht storniert)"
-LL-2026-163,fee,LL,2026,163,268,This is Marketing,Katrin Stockinger,16.11.2026,300.0,57.0,357.0,EUR,DE,entwurf,,https://drive.google.com/file/d/18FgGSqSfDxcA8wcsQLuBiq3ZpUmoPS3o/view,,,5kp2ifqrg5k8s880mmfot6hl14,2026-11-16 09:39,,schatten,
-LL-2026-164,fee,LL,2026,164,325,Chat GPT,Sophia Tran,17.11.2026,2437.5,0,2437.5,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1HMzesehXbe16wJMvC8B5ush40blx1wQw/view,,,2pclglmk0mqbh1h5maans4hn1a,2026-11-17 06:16,,schatten,"umnummeriert 17.11. von LL-2026-166 (Josh: nie verschickte, verworfene Nummern 164/165 freigegeben)"
-LL-2026-165,fee,LL,2026,165,333,Geely,Daniel Reith,19.11.2026,1875.0,356.25,2231.25,EUR,DE,entwurf,,https://drive.google.com/file/d/1Ohi0ccYJtpt1RKU4qRqZUcWi2TC_XtPX/view,,,72kipahi6dbcvia22sur34m88l,2026-11-19 06:15,,schatten,
-LL-2026-166,fee,LL,2026,166,229,PALU,Daniel Reith,19.11.2026,156.25,29.69,185.94,EUR,DE,entwurf,,https://drive.google.com/file/d/1i0OzpxQvfhk8OMclCTape9HfFgmawNWY/view,,,7l9bo0dqh4m868m5mphppbk7fo,2026-11-19 09:24,,schatten,
-LL-2026-167,fee,LL,2026,167,319,Scalable Capital,Kira Marie Löhden,24.11.2026,1200.0,228.0,1428.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1Ru8yuFgyTQ0-ewjnlf0NoMq9inG92A2V/view,,,798rndrlfop685jv94tq4q2mc6,2026-11-24 07:15,,schatten,korrigiert 24.11.: Verweis auf KML-2026-026 statt KML-2026-024 (Regel 9)
-LL-2026-168,fee,LL,2026,168,195,Kolbe Optik,Marco Hausdörfer,24.11.2026,395.0,75.05,470.05,EUR,DE,entwurf,,https://drive.google.com/file/d/1TuOrFgqWXujsRKPGhNsGQx1b1bzg3vu4/view,,,7dr6g34ptekhc8iaha3cloqs6u,2026-11-24 07:15,,schatten,
-LL-2026-169,fee,LL,2026,169,305,Freelance Summit,Marina Ziblis,24.11.2026,1400.0,266.0,1666.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1tz1AmPhMmQ6jjDLPoyXOaOhQfyxkfDJw/view,,,37dt7qttkh0jrstm02i3d9nttb,2026-11-24 07:15,,schatten,
-LL-2026-170,fee,LL,2026,170,291,Scalable Capital,Annahita Esmailzadeh,24.11.2026,4166.67,791.67,4958.34,EUR,DE,entwurf,,https://drive.google.com/file/d/1jxHs_W9bI3ulnOf58WgVR0OWp40zyQlX/view,,,6phpf8m2qkka75udb66f4t8tn9,2026-11-24 14:43,,schatten,
-LL-2026-171,fee,LL,2026,171,301,Probonio,Kira Marie Löhden,27.11.2026,1200.0,228.0,1428.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1qR78ql5VFjesBjE_O6wNPS9CWiSFIyhX/view,,,0v13kqu6u7glgt5jv6ocvf44te,2026-11-27 07:15,,schatten,
-LL-2026-172,fee,LL,2026,172,,Union Investment,Emma-Isadora Hagen,30.11.2026,7274.25,1382.11,8656.36,EUR,DE,entwurf,,https://drive.google.com/file/d/18i5j3nhCaKcxEGHe1DIJ_3_wEW-7X5y0/view,,,manuell-2026-11-30,2026-11-30 11:46,,schatten,"Sonderfall Union Investment 3. Teilrechnung (25 % Content, ohne Exklusivität); Sheet-Nummer fehlt noch, Josh trägt nach (30.11.)"
-LL-2026-173,fee,LL,2026,173,343,Kolsquare,Sophia Tran,01.12.2026,487.5,92.63,580.13,EUR,EU,entwurf,,https://drive.google.com/file/d/1_rgYtpfZJQMKWLFmDSo7-WDH5S-wroUW/view,,,4pe1pq4sbflnvaaqkm6juuc8tr,2026-12-01 07:14,,schatten,
-LL-2026-174,fee,LL,2026,174,330,SANVT,Daniel Reith,01.12.2026,375.0,71.25,446.25,EUR,DE,entwurf,,https://drive.google.com/file/d/1fB9AXWibySqY2NqWLlW-naoWFgCcQcdX/view,,,6ct0he17s3su91eaoimog58rrc,2026-12-01 07:14,,schatten,
-LL-2026-175,fee,LL,2026,175,340,Salamander,Daniel Reith,01.12.2026,598.0,0,598.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1daXObgReuw4x_choVWSxuhCJDyrfleL3/view,,,7auvda4gmb4ud8cdq992brpfcs,2026-12-01 20:38,,schatten,
-LL-2026-176,fee,LL,2026,176,341,Salamander,Marco Hausdörfer,01.12.2026,498.0,0,498.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1VTHrNkJMk357fCke1I51XRpxnpGmunCk/view,,,2sfcat1a05onrp6l2bbbgjb9qo,2026-12-01 20:41,,schatten,
-LL-2026-177,fee,LL,2026,177,345,SinoPlaSan,Daniel Reith,02.12.2026,412.5,78.38,490.88,EUR,DE,entwurf,,https://drive.google.com/file/d/1TbJbF71Fa6b7HMzNyxs0al8HsghE15ye/view,,,1ajqv2sce6d3i0nsitm8lav7oh,2026-12-02 07:15,,schatten,
-LL-2026-178,fee,LL,2026,178,331,Team Beverage,Selina Hehl,02.12.2026,1300.0,0.0,1300.0,EUR,CREATOR_AT,entwurf,,https://drive.google.com/file/d/1pG0i33Fj3xRUHakmcZzvy0DnL7jPt-uF/view,,,2ajj139mfdje9ic71bts9tjsdb,2026-12-02 11:58,,schatten,
-LL-2026-179,fee,LL,2026,179,277,Open-i,Selina Hehl,02.12.2026,600.0,0.0,600.0,EUR,CREATOR_AT,entwurf,,https://drive.google.com/file/d/1QxwzG1f07DOq-Xwwzc9OquJ9dCc2PQ1_/view,,,3h5fe93gd938712sr916v94qed,2026-12-02 12:33,,schatten,
-LL-2026-180,fee,LL,2026,180,307,Wolt for Work,Marina Ziblis,03.12.2026,1980.0,376.2,2356.2,EUR,DE,entwurf,,https://drive.google.com/file/d/1Xhd_GweVmvbhEJRKNJ-0ICXHQuFnEVTI/view,,,41vkoqsf50kjqq586jl32tpbnp,2026-12-03 07:15,,schatten,
-LL-2026-181,fee,LL,2026,181,317,Scalable Capital,Julie Lepique,04.12.2026,700.0,133.0,833.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1Z1x8wxgYZY09jpsfML2NkYd0CxllV4-f/view,,,7bomdvsqe9vapljbeitq0d9963,2026-12-04 10:33,,schatten,
-LL-2026-182,fee,LL,2026,182,298,Techniker Krankenkasse,Victoria Effer,04.12.2026,8800.0,1672.0,10472.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1fDm1qvPzG2O0UpAK8u4tNYLXyodWs6au/view,,,73bv3l9aqt2s4a494qi3qi8sk3,2026-12-04 10:33,,schatten,
-LL-2026-183,fee,LL,2026,183,339,Gamma,Katrin Stockinger,08.12.2026,622.5,0,622.5,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1ovmPg_IOVUeCOvYFn95mg5rYkLt9hlRO/view,,,24m70limvk200etv818no8auli,2026-12-08 07:14,,schatten,
-LL-2026-184,fee,LL,2026,184,346,Simplicue,Katrin Stockinger,09.12.2026,1237.5,235.13,1472.63,EUR,DE,entwurf,,https://drive.google.com/file/d/1GZFta-NdoS_wth-qAfwv96T4HvN2NMwA/view,,,4pcjk5f56v925fhsev52v2s8s9,2026-12-09 07:14,,schatten,
-LL-2026-185,fee,LL,2026,185,357,Kolsquare,Katrin Stockinger,09.12.2026,1480.05,281.21,1761.26,EUR,EU,entwurf,,https://drive.google.com/file/d/1WJdyitvv8se9SaoakxsuiaEV3rifyzZL/view,,,manuell-2026-12-09,2026-12-09 17:09,,schatten,
-LL-2026-186,fee,LL,2026,186,191,MOS MOSH,Marco Hausdörfer,10.12.2026,1121.25,213.04,1334.29,EUR,EU,entwurf,,https://drive.google.com/file/d/1Yp4C6Tizwt_IgfCJj3NZuLKuh9tVxDzU/view,,,6o1up8b6q2rflsrv105fpn265g,2026-12-10 07:15,,schatten,
-LL-2026-187,fee,LL,2026,187,316,LEGO,Daniel Reith,10.12.2026,1360.0,258.4,1618.4,EUR,DE,entwurf,,https://drive.google.com/file/d/12JKoyh0DH2CJBcYMJGKEhy6j9Nf6ic76/view,,,36mrfl9h396jrs4nt9a0auf5tb,2026-12-10 07:15,,schatten,
-LL-2026-188,fee,LL,2026,188,342,Rituals,Marco Hausdörfer,10.12.2026,1068.16,0,1068.16,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1Gx1FZi_Nh8Lz7D6USOQB7W_GXUJeX3D-/view,,,manuell-2026-12-10-342,2026-12-10 16:41,,schatten,
-LL-2026-189,fee,LL,2026,189,349,ProvenExpert,Marina Ziblis,14.12.2026,1250.0,237.5,1487.5,EUR,DE,entwurf,,https://drive.google.com/file/d/1ZHtnvfvuoidVYkJYy6RE6wRbyHJgHxLm/view,,,5h1kos53v7oapf06ouok5hf3eq,2026-12-14 07:16,,schatten,
-LL-2026-190,fee,LL,2026,190,314,Shopify,Katrin Stockinger,15.12.2026,2990.0,568.1,3558.1,EUR,EU,entwurf,,https://drive.google.com/file/d/17gzBBLNNSybITWUK7hXAvZMX_Uo5AR6C/view,,,5ap4jgdhgn7mlsdmrtt6ooj1h1,2026-12-15 07:14,,schatten,
-LL-2026-191,fee,LL,2026,191,334,365 Talents,Marina Ziblis,15.12.2026,897.0,170.43,1067.43,EUR,EU,entwurf,,https://drive.google.com/file/d/1zO_H8YWcGDZi-yfBCW4IeWeQj4RyETs7/view,,,5bq22s9hvjp09gvceu101l6jja,2026-12-15 10:56,,schatten,
-LL-2026-192,fee,LL,2026,192,320,Scalable Capital,Kira Marie Löhden,16.12.2026,1200.0,228.0,1428.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1hgiYt1LxNyLZiyq7rsc5mhWk5Remv6BM/view,,,20ms8ff90bit8j6b4htb94be35,2026-12-16 07:14,,schatten,
-LL-2026-193,fee,LL,2026,193,351,Salamander,Marco Hausdörfer,17.12.2026,498.0,0,498.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1y2HjKsj8ViXSipP9NThypooMYEcXb9HX/view,,,2gr04tv8lbv4u17jq8jkp76sl3,2026-12-17 07:14,,schatten,
-LL-2026-194,fee,LL,2026,194,352,Salamander,Daniel Reith,17.12.2026,598.0,0,598.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1tRdOSongt_fAIOj5OGDms3SWE-fH99TL/view,,,0va1ttnnsh9va4kc1ook0a71fb,2026-12-17 07:14,,schatten,
-LL-2026-195,fee,LL,2026,195,360,Open Up,Kira Marie Löhden,17.12.2026,1450.0,275.5,1725.5,EUR,DE,entwurf,,https://drive.google.com/file/d/1hh3bzT73HM0lLNl-MblOlbHd6XY8cKyq/view,,,3orrstm6nke3rl3ogtinv508a8,2026-12-17 07:14,,schatten,
-MH-2026-001,kunde,MH,2026,1,161,Brooklyn Soap,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MH-2026-002,kunde,MH,2026,2,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MH-2026-003,kunde,MH,2026,3,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MH-2026-004,kunde,MH,2026,4,182,MOS MOSH,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MH-2026-005,kunde,MH,2026,5,162,Kolbe Optik,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MH-2026-006,kunde,MH,2026,6,165,BRAUN BÜFFEL,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MH-2026-007,kunde,MH,2026,7,208,MOS MOSH,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MH-2026-008,kunde,MH,2026,8,221,Hessnatur,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MH-2026-010,kunde,MH,2026,10,228,BRAX,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MH-2026-011,kunde,MH,2026,11,195,Kolbe Optik,Marco Hausdörfer,24.11.2026,1975.0,375.25,2350.25,EUR,DE,entwurf,,https://drive.google.com/file/d/1pMft0YlME3bujDDZSQHa-Z5ZTj9xmzlx/view,,r3815874593928505215,7dr6g34ptekhc8iaha3cloqs6u,2026-11-24 07:15,,schatten,
-MH-2026-012,kunde,MH,2026,12,341,Salamander,Marco Hausdörfer,01.12.2026,2000.0,98.0,2098.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1cQA7y5W7K-IjbPbiDlsD-1RQuq6MwlEf/view,,r7006620682573965019,2sfcat1a05onrp6l2bbbgjb9qo,2026-12-01 20:41,,schatten,
-MH-2026-013,kunde,MH,2026,13,191,MOS MOSH,Marco Hausdörfer,10.12.2026,3750.0,183.75,3933.75,EUR,EU,gesendet,,https://drive.google.com/file/d/1c5JupvODMcqYGQxbr_BIEWFfgT23BRlT/view,,,6o1up8b6q2rflsrv105fpn265g,2026-12-10 07:15,10.12.2026,schatten,"direkt versendet (Regel 13b), Message-ID 1a25e994395f6f8f"
-MH-2026-014,kunde,MH,2026,14,342,Rituals,Marco Hausdörfer,10.12.2026,4289.8,210.2,4500.0,EUR,DRITTLAND,gesendet,,https://drive.google.com/file/d/1dLy9Io_-qitOtv9w517cA_gt1P8zKt8E/view,,r3591697625094629018,manuell-2026-12-10-342,2026-12-10 16:41,10.12.2026,schatten,"PO 78007; im Portal angemeldet, Versand per Mail (Josh 10.12.2026)"
-MH-2026-015,kunde,MH,2026,15,351,Salamander,Marco Hausdörfer,17.12.2026,2000.0,98.0,2098.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1yFqfXs0qygyR-hnPWbmXjq49lDmfDOpK/view,,r4133738887127647312,2gr04tv8lbv4u17jq8jkp76sl3,2026-12-17 07:14,,schatten,
-MZ-2026-001,kunde,MZ,2026,1,143,Machtfit,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-002,kunde,MZ,2026,2,184,sevdesk,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-003,kunde,MZ,2026,3,223,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-004,kunde,MZ,2026,4,202,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-005,kunde,MZ,2026,5,248,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-006,kunde,MZ,2026,6,203,GoodHabitz,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-007,kunde,MZ,2026,7,249,GoodHabitz,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-008,kunde,MZ,2026,8,250,GoodHabitz,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-009,kunde,MZ,2026,9,251,Wolt for Work,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-010,kunde,MZ,2026,10,225,Wolt for Work,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-011,kunde,MZ,2026,11,252,Wolt for Work,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-012,kunde,MZ,2026,12,240,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-013,kunde,MZ,2026,13,270,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-014,kunde,MZ,2026,14,256,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-015,kunde,MZ,2026,15,269,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-017,kunde,MZ,2026,17,283,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-018,kunde,MZ,2026,18,299,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-020,kunde,MZ,2026,20,300,Adobe,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-021,kunde,MZ,2026,21,329,AT World,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-022,kunde,MZ,2026,22,335,Deloitte,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-MZ-2026-023,kunde,MZ,2026,23,305,Freelance Summit,Marina Ziblis,24.11.2026,7000.0,1330.0,8330.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1Osx3Fm7qxndsCne82BgAFe2COxoskA9P/view,,r-9049220319746899598,37dt7qttkh0jrstm02i3d9nttb,2026-11-24 07:15,,schatten,
-MZ-2026-024,kunde,MZ,2026,24,307,Wolt for Work,Marina Ziblis,03.12.2026,9900.0,1881.0,11781.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1zbe6PIhuzeacZum8x_13byFm0avQ9pqM/view,,r-5002771799716367477,41vkoqsf50kjqq586jl32tpbnp,2026-12-03 07:15,,schatten,
-MZ-2026-025,kunde,MZ,2026,25,349,ProvenExpert,Marina Ziblis,14.12.2026,5000.0,950.0,5950.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1qMLJ-7TfxFRg2jSZnNc51KMxNQl1gBQw/view,,r-2197849583662782803,5h1kos53v7oapf06ouok5hf3eq,2026-12-14 07:16,,schatten,
-MZ-2026-026,kunde,MZ,2026,26,334,365 Talents,Marina Ziblis,15.12.2026,3000.0,147.0,3147.0,EUR,EU,entwurf,,https://drive.google.com/file/d/17oMRq5rBhWeEgUGTgsK9mcUcMIES1b77/view,,r-3165014276496048088,5bq22s9hvjp09gvceu101l6jja,2026-12-15 10:56,,schatten,
-SH-2026-001,kunde,SH,2026,1,302,Die Lizenz zum Erfolg - Buchlaunch,Selina Hehl,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-SH-2026-002,kunde,SH,2026,2,331,Team Beverage,Selina Hehl,02.12.2026,7358.07,0.0,7358.07,EUR,CREATOR_AT,gesendet,,https://drive.google.com/file/d/1InONJa_I9eWIZqeswbOe0Y8SnUQYYh3f/view,,r1866875844581138580,2ajj139mfdje9ic71bts9tjsdb,2026-12-02 11:58,2026-12-02,schatten,10.12.2026 ohne Storno ergänzt: USt-IdNr. Kunde DE300574582 (Josh); Entwurf im Rechnungsthread
-SH-2026-003,kunde,SH,2026,3,277,Open-i,Selina Hehl,02.12.2026,3066.72,0.0,3066.72,EUR,CREATOR_AT,gesendet,,https://drive.google.com/file/d/1hcmKxMqcAEMWQZnA9e0j81QM_spXEhie/view,,r6781375374911033579,3h5fe93gd938712sr916v94qed,2026-12-02 12:33,2026-12-02,schatten,
-ST-2026-001,kunde,ST,2026,1,325,Chat GPT,Sophia Tran,17.11.2026,9750.0,0.0,9750.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1gTSI9scb2CrefyXU8bTNtWVA8TdEMGK-/view,,r-6310711836796517967,2pclglmk0mqbh1h5maans4hn1a,2026-11-17 06:16,,schatten,
-ST-2026-002,kunde,ST,2026,2,343,Kolsquare,Sophia Tran,01.12.2026,2045.55,0.0,2045.55,EUR,EU,entwurf,,https://drive.google.com/file/d/1EV6vK5iPdhHq02zGsxkCt8D45qJR5XjD/view,,r6690078963933453555,4pe1pq4sbflnvaaqkm6juuc8tr,2026-12-01 07:14,,schatten,"korrigiert 07.12.: Empfänger Storyclash GmbH, Linz (ATU69364314) statt Kolsquare SAS auf Wunsch Kerstin Jahn; gleiche Nummer/Datum wie KS-2026-014 (Josh); Antwortentwurf r3128992787209886186"
-VE-2026-001,kunde,VE,2026,1,164,Burda,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-VE-2026-002,kunde,VE,2026,2,159,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-VE-2026-003,kunde,VE,2026,3,179,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-VE-2026-004,kunde,VE,2026,4,180,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-VE-2026-005,kunde,VE,2026,5,168,Techniker Krankenkasse,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-VE-2026-006,kunde,VE,2026,6,189,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-VE-2026-007,kunde,VE,2026,7,173,Linked Summit,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-VE-2026-008,kunde,VE,2026,8,206,Payback,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-VE-2026-009,kunde,VE,2026,9,,Adobe,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator)
-VE-2026-010,kunde,VE,2026,10,298,Techniker Krankenkasse,Victoria Effer,04.12.2026,44149.02,8388.31,52537.33,EUR,DE,entwurf,,https://drive.google.com/file/d/1schDYOhAobXqx1lS9tvKgl5ZpC9bQ4Jl/view,,r4777454287197737564,73bv3l9aqt2s4a494qi3qi8sk3,2026-12-04 10:33,,schatten,
+nummer,typ,kreis,jahr,lfd,sheet_nummer,kunde,creator,datum,netto,steuer,brutto,waehrung,steuerfall,status,referenz,drive_kopie,drive_kampagne,gmail_draft,event_id,erstellt_am,gesendet_am,modus,notiz,drive_belege
+AB-2026-001,kunde,AB,2026,1,157,FEMALE FOUNDERS VENTURE SUMMIT 2026,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+AB-2026-002,kunde,AB,2026,2,176,ANCIENT+BRAVE,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+AB-2026-003,kunde,AB,2026,3,156,CAPULET,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+AB-2026-004,kunde,AB,2026,4,166,M.STORIES Female Business Festival 2026,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+AB-2026-005,kunde,AB,2026,5,220,Personio,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+AB-2026-006,kunde,AB,2026,6,234,Factorial,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+AB-2026-007,kunde,AB,2026,7,243,Factorial,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+AB-2026-008,kunde,AB,2026,8,257,Extra,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+AB-2026-009,kunde,AB,2026,9,264,epigenics,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+AR-2026-001,kunde,AR,2026,1,288,Tamaris,Alisa Reith,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_creator),
+AS-2026-001,kunde,AS,2026,1,291,Scalable Capital,Annahita Esmailzadeh,24.11.2026,16666.67,3166.67,19833.34,EUR,DE,entwurf,,https://drive.google.com/file/d/1s7DFmVupIWwc2y6oSefp2VXV26MPyCl7/view,,r-546041538209807450,6phpf8m2qkka75udb66f4t8tn9,2026-11-24 14:43,,schatten,,
+DR-2026-001,kunde,DR,2026,1,144,DRYKORN (Festive),Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-002,kunde,DR,2026,2,150,Kijimea,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-003,kunde,DR,2026,3,148,Jo Malone,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-004,kunde,DR,2026,4,147,Löwenanteil,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-005,kunde,DR,2026,5,149,Trade Republic,Daniel Reith,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-006,kunde,DR,2026,6,151,El Origen,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-007,kunde,DR,2026,7,146,Apollo (Apollo_Dbyd_2025),Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-008,kunde,DR,2026,8,141,Kilian Paris,Daniel Reith,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-009,kunde,DR,2026,9,187,Löwenanteil,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-010,kunde,DR,2026,10,149,Trade Republic,Daniel Reith,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-011,kunde,DR,2026,11,175,Brooklyn Soap,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-012,kunde,DR,2026,12,172,ECOVAS,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-013,kunde,DR,2026,13,169,MOS MOSH,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-014,kunde,DR,2026,14,219,BRAX,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-015,kunde,DR,2026,15,214,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-016,kunde,DR,2026,16,212,Skechers,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-017,kunde,DR,2026,17,215,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-018,kunde,DR,2026,18,237,Mey & Edlich,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-019,kunde,DR,2026,19,209,Apollo (Sun Camapign),Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-020,kunde,DR,2026,20,259,MR MARVIS,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-021,kunde,DR,2026,21,216,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-022,kunde,DR,2026,22,155,JMGO,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-024,kunde,DR,2026,24,210,RAUSCH,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-025,kunde,DR,2026,25,217,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-026,kunde,DR,2026,26,227,MR MARVIS,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-027,kunde,DR,2026,27,286,Epassi,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-028,kunde,DR,2026,28,218,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-029,kunde,DR,2026,29,271,Falke,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-030,kunde,DR,2026,30,303,Casio,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-033,kunde,DR,2026,33,285,Lindbergh,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-034,kunde,DR,2026,34,287,Etsy,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-035,kunde,DR,2026,35,327,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_creator),
+DR-2026-036,kunde,DR,2026,36,322,Hessnatur,Daniel Reith,11.11.2026,2500.0,475.0,2975.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1ABaDCIPj0hv639jzEg6LhhDZNammLrk3/view,,r3933833352603455313,010bc3bt6mmc58bnl00pm4ka52,2026-11-11 11:34,,schatten,,
+DR-2026-037,kunde,DR,2026,37,304,Falke,Daniel Reith,12.11.2026,1050.0,199.5,1249.5,EUR,DE,entwurf,,https://drive.google.com/file/d/1m-PP4YtbdFi-a2ffIolECA6rJtcmpVg0/view,,r4828383471118760097,2pd64g6ejc2jdj010orqgss1h1,2026-11-12 06:19,,schatten,,
+DR-2026-038,kunde,DR,2026,38,308,HIDROFUGAL,Daniel Reith,12.11.2026,1200.0,228.0,1428.0,EUR,DE,gesendet,,https://drive.google.com/file/d/1YYtYaW2DIgVlxtqe53zCC2iFgGAbxc5F/view,,r7428810220406309245,0730k4dfsq38h6v87jeaefviai,2026-11-12 06:19,2026-11-12,schatten,"Zahlungsziel auf 60 Tage korrigiert (Buchungsvereinbarung Intermate), fällig 11.01.2027; gleiche Nummer/Datum, kein Storno; PDF ersetzt, Entwurf an Julia r-5422490844733731220 (28.11., Josh). 30.11.: Leistung als 'Testimonial-Tätigkeit' ergänzt (BV 'Sonstiges', Wunsch Julia), kein Storno, PDF ersetzt, Entwurf r-3524518949817133358 (Josh)",
+DR-2026-039,kunde,DR,2026,39,315,Casio,Daniel Reith,12.11.2026,3200.0,608.0,3808.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1B6vckq15DrW_ogclSz1hghkMxTeTgxED/view,,r-5382416154283260197,7erog1bequ7jgopf49rnrc8ff3,2026-11-12 06:19,,schatten,,
+DR-2026-040,kunde,DR,2026,40,333,Geely,Daniel Reith,19.11.2026,7612.14,1446.31,9058.45,EUR,DE,gesendet,,https://drive.google.com/file/d/19mPiCv5Pw6xK9S0XN7SPHv_yWTWssmto/view,,r-7423848171930014210,72kipahi6dbcvia22sur34m88l,2026-11-19 06:15,2026-11-19,schatten,,
+DR-2026-041,kunde,DR,2026,41,229,PALU,Daniel Reith,19.11.2026,625.0,118.75,743.75,EUR,DE,gesendet,,https://drive.google.com/file/d/1gEW3_upneLMeYfrsKKoYEwDg7fFOmDNX/view,,r-1565196479284164080,7l9bo0dqh4m868m5mphppbk7fo,2026-11-19 09:24,2026-11-19,schatten,Event 7l9bo0dqh4m868m5mphppbk7fo trug irrtümlich Sheet 338; Nummer von 338 übernommen (Josh 19.11.),
+DR-2026-042,kunde,DR,2026,42,330,SANVT,Daniel Reith,01.12.2026,1500.0,285.0,1785.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1Cr6qx_KEFxLsDOjtiKMPCy2bGmcBs4vb/view,,r6015404590521418640,6ct0he17s3su91eaoimog58rrc,2026-12-01 07:14,,schatten,,
+DR-2026-043,kunde,DR,2026,43,340,Salamander,Daniel Reith,01.12.2026,2000.0,98.0,2098.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1qNxebGza2IVLlE_UYKwlsYxwI8vZ9VLd/view,,r4402795842075731519,7auvda4gmb4ud8cdq992brpfcs,2026-12-01 20:38,,schatten,,
+DR-2026-044,kunde,DR,2026,44,345,SinoPlaSan,Daniel Reith,02.12.2026,1650.0,313.5,1963.5,EUR,DE,gesendet,,https://drive.google.com/file/d/1NO2yp0VpAQsqZXFSFWFNuaqyKXzLtBx_/view,,r-8012157197645946101,1ajqv2sce6d3i0nsitm8lav7oh,2026-12-02 07:15,2026-12-02,schatten,,
+DR-2026-045,kunde,DR,2026,45,316,LEGO,Daniel Reith,10.12.2026,5440.0,1033.6,6473.6,EUR,DE,gesendet,,https://drive.google.com/file/d/1CaojRhUvz0uuGg1vNzYuZWlR23wFVV37/view,,r3632580672791596044,36mrfl9h396jrs4nt9a0auf5tb,2026-12-10 07:15,10.12.2026,schatten,von Josh versendet (Entwurf r3632580672791596044),
+DR-2026-046,kunde,DR,2026,46,352,Salamander,Daniel Reith,17.12.2026,2000.0,98.0,2098.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1NzeGp2dlxGQCn2MXuGmR_sRaBhR90RfB/view,,r-6718995290523562794,0va1ttnnsh9va4kc1ook0a71fb,2026-12-17 07:14,,schatten,,
+EIH-2026-001,kunde,EIH,2026,1,160,CHRIST,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-002,kunde,EIH,2026,2,158,E-COMMERCE BERLIN EXPO,Emma-Isadora Hagen,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-003,kunde,EIH,2026,3,152,PRUEFSTER,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-004,kunde,EIH,2026,4,174,Hubspot,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-005,kunde,EIH,2026,5,177,ANCIENT+BRAVE,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-006,kunde,EIH,2026,6,158,E-COMMERCE BERLIN EXPO,Emma-Isadora Hagen,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-007,kunde,EIH,2026,7,192,Personio,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-009,kunde,EIH,2026,9,242,Factorial,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-010,kunde,EIH,2026,10,238,Stepstone,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-011,kunde,EIH,2026,11,235,mydays,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-012,kunde,EIH,2026,12,197,Loom,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-013,kunde,EIH,2026,13,245,Michael Page,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-014,kunde,EIH,2026,14,265,HP,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-015,kunde,EIH,2026,15,280,Union Investment,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-016,kunde,EIH,2026,16,253,Michael Page,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-017,kunde,EIH,2026,17,294,HP,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-018,kunde,EIH,2026,18,310,Union Investment,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-019,kunde,EIH,2026,19,311,Chat GPT,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-020,kunde,EIH,2026,20,295,Factorial,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-021,kunde,EIH,2026,21,273,Michael Page,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-022,kunde,EIH,2026,22,188,BFS,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-023,kunde,EIH,2026,23,289,Chat GPT,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-024,kunde,EIH,2026,24,306,Chat GPT,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-025,kunde,EIH,2026,25,313,Union Investment,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_creator),
+EIH-2026-026,kunde,EIH,2026,26,,Union Investment,Emma-Isadora Hagen,30.11.2026,36371.25,6910.54,43281.79,EUR,DE,entwurf,,https://drive.google.com/file/d/1W9ayisuQiXO77tk7vqT8jYRy0Dzb5EJp/view,,,manuell-2026-11-30,2026-11-30 11:46,,schatten,"Sonderfall Union Investment 3. Teilrechnung (25 % Content, ohne Exklusivität); Sheet-Nummer fehlt noch, Josh trägt nach (30.11.). Empfängeradresse korrigiert auf Neue Mainzer Str. 6-12 / Talea Götzinger-von Reinhardt (Josh: Sheet-Adresse falsch)",
+ENM-2026-001,kunde,ENM,2026,1,186,Finom,Elena Noemi Miller,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+ENM-2026-002,kunde,ENM,2026,2,200,Microsoft Business User Forum e.V.,Elena Noemi Miller,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+ENM-2026-003,kunde,ENM,2026,3,,Microsoft Business User Forum e.V.,Elena Noemi Miller,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+JL-2026-001,kunde,JL,2026,1,326,Adobe,Julie Lepique,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_creator),
+JL-2026-002,kunde,JL,2026,2,297,Scalable Capital,Julie Lepique,,,,,EUR,,storniert,JL-2026-003,,,,,2026-11-11,,n8n,"Import aus Finanzsheet (rechnung_creator); storniert mit JL-2026-003, Ersatz JL-2026-004 (Josh 04.12.)",
+JL-2026-003,storno,JL,2026,3,297,Scalable Capital,Julie Lepique,,,,,EUR,,altsystem,JL-2026-002,,,,,2026-12-04,,n8n,Stornorechnung (Angabe Josh 04.12.); nicht im Finanzsheet,
+JL-2026-004,kunde,JL,2026,4,297,Scalable Capital,Julie Lepique,,,,,EUR,,altsystem,JL-2026-002,,,,,2026-12-04,,n8n,Import aus Finanzsheet (rechnung_creator); Ersatz für JL-2026-002 (Josh 04.12.),
+JL-2026-005,kunde,JL,2026,5,317,Scalable Capital,Julie Lepique,04.12.2026,3671.5,697.59,4369.09,EUR,DE,entwurf,,https://drive.google.com/file/d/1FYGeyCyg7z7-RuYwwLVe9Za_Ehv7F57K/view,,r1753435920075691602,7bomdvsqe9vapljbeitq0d9963,2026-12-04 10:33,,schatten,,
+KML-2026-001,kunde,KML,2026,1,183,Eucerin,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-002,kunde,KML,2026,2,198,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-003,kunde,KML,2026,3,222,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-004,kunde,KML,2026,4,226,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-005,kunde,KML,2026,5,207,Leapsome,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-006,kunde,KML,2026,6,244,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-007,kunde,KML,2026,7,233,Leapsome,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-008,kunde,KML,2026,8,199,Eucerin,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-009,kunde,KML,2026,9,247,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-010,kunde,KML,2026,10,239,Stepstone,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-011,kunde,KML,2026,11,263,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-012,kunde,KML,2026,12,263,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-013,kunde,KML,2026,13,262,HP,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-014,kunde,KML,2026,14,167,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-015,kunde,KML,2026,15,167,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-016,kunde,KML,2026,16,293,HP,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-017,kunde,KML,2026,17,296,Probonio,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-019,kunde,KML,2026,19,260,Jabra,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-020,kunde,KML,2026,20,290,GoodHabitz,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-021,kunde,KML,2026,21,274,American Express,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-022,kunde,KML,2026,22,292,Scalable Capital,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-023,kunde,KML,2026,23,312,Jabra,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KML-2026-024,kunde,KML,2026,24,274,American Express (MDCT AG),Kira Marie Löhden,09.11.2026,850.0,161.5,1011.5,EUR,DE,gesendet,KML-2026-021,,,,,2026-11-24,2026-11-10,manuell,"Manuell gestellt (Kostenerstattung Amex Business Platinum Card, ergänzend zu KML-2026-021), nachgetragen 24.11. (Josh); korrigierte Fassung ohne Beleg am 13.11.",
+KML-2026-024,kunde,KML,2026,24,319,Scalable Capital,Kira Marie Löhden,24.11.2026,6000.0,1140.0,7140.0,EUR,DE,storniert,KML-2026-025,https://drive.google.com/file/d/1_k0rS_jevqjuQ-IOc_8irYlH1NPV8HtM/view,,r-1384210018191754941,798rndrlfop685jv94tq4q2mc6,2026-11-24 07:15,2026-11-24,schatten,"Dublette: Nummer war schon an MDCT/Amex (09.11.) vergeben; am 24.11. an Scalable versendet, storniert durch KML-2026-025, ersetzt durch KML-2026-026 (Josh)",
+KML-2026-025,storno,KML,2026,25,319,Scalable Capital,Kira Marie Löhden,24.11.2026,-6000.0,-1140.0,-7140.0,EUR,DE,gesendet,KML-2026-024,https://drive.google.com/file/d/1bBdn3HFBeZMbz9SslZxs_jfiEqsX3kpK/view,,r8454491916438479740,798rndrlfop685jv94tq4q2mc6,2026-11-24 07:15,2026-11-24,schatten,"Storno der Scalable-KML-2026-024 vom 24.11. (Nummer doppelt), Ersatz KML-2026-026",
+KML-2026-026,kunde,KML,2026,26,319,Scalable Capital,Kira Marie Löhden,24.11.2026,6000.0,1140.0,7140.0,EUR,DE,gesendet,KML-2026-024,https://drive.google.com/file/d/1UCQF724cWakJy1wbQKhw5UCQa_q7fULL/view,,r1528350636531245961,798rndrlfop685jv94tq4q2mc6,2026-11-24 07:15,2026-11-24,schatten,"Ersatzrechnung für Scalable-KML-2026-024 vom 24.11. (Nummer doppelt); 26.11. korrigiert ohne Storno: nur LinkedIn-Handle (Wunsch Scalable, Josh), PDF in Drive ersetzt, Korrektur-Entwurf an Keti",
+KML-2026-027,kunde,KML,2026,27,301,Probonio,Kira Marie Löhden,27.11.2026,6000.0,1140.0,7140.0,EUR,DE,gesendet,,https://drive.google.com/file/d/1n2-aphhlcSg-SxVTCIWy-sGQCJsWDouQ/view,,r-8563307312722150470,0v13kqu6u7glgt5jv6ocvf44te,2026-11-27 07:15,2026-11-27,schatten,,
+KML-2026-028,kunde,KML,2026,28,320,Scalable Capital,Kira Marie Löhden,16.12.2026,6000.0,1140.0,7140.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1IN8vdKamFGbmRC025tj3eBL195qS5AfM/view,,r6628438335110723886,20ms8ff90bit8j6b4htb94be35,2026-12-16 07:14,,schatten,,
+KML-2026-029,kunde,KML,2026,29,360,Open Up,Kira Marie Löhden,17.12.2026,7605.23,1444.99,9050.22,EUR,DE,entwurf,,https://drive.google.com/file/d/1IJHJWc66a3rp3NkKek_n4dVyZWRl6X4o/view,,r-8674898027661781907,3orrstm6nke3rl3ogtinv508a8,2026-12-17 15:12,,schatten,,https://drive.google.com/file/d/1m6fA2-8SF4q0z04g86dCab9BgYLPYA6g/view
+KS-2026-001,kunde,KS,2026,1,163,Miss Germany,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-002,kunde,KS,2026,2,181,Biogena,Katrin Stockinger,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-003,kunde,KS,2026,3,185,Biogena,Katrin Stockinger,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-004,kunde,KS,2026,4,181,Biogena,Katrin Stockinger,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-005,kunde,KS,2026,5,185,Biogena,Katrin Stockinger,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-006,kunde,KS,2026,6,190,Stepstone,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-007,kunde,KS,2026,7,213,CleverReach,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-008,kunde,KS,2026,8,193,Stepstone,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-009,kunde,KS,2026,9,194,Stepstone,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-010,kunde,KS,2026,10,171,sevdesk,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-011,kunde,KS,2026,11,205,Business Creator Summit,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-012,kunde,KS,2026,12,194,Stepstone,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-013,kunde,KS,2026,13,266,Adobe,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-014,kunde,KS,2026,14,281,Kolsquare,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-015,kunde,KS,2026,15,275,American Express,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-016,kunde,KS,2026,16,170,BFS,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+KS-2026-017,kunde,KS,2026,17,,Stepstone,Katrin Stockinger,,,,,EUR,,gesendet,,,,,,2026-11-16,2026-11-02,manuell,"Fremdkostenrechnung Reisekosten Award Night 14.09.2026 an Merle Schnug (StepStone), gesendet 02.11.2026 per Mail; nicht im Finanzsheet – nachgetragen 16.11.2026",
+KS-2026-018,kunde,KS,2026,18,324,Chat GPT,Katrin Stockinger,16.11.2026,11750.0,575.75,12325.75,EUR,DRITTLAND,storniert,KS-2026-020,https://drive.google.com/file/d/1Td56DxKNEpgqrZrFbrblpL_BkfV7ostU/view,,r-814213084252736937,0726vj6almbgudruj726a5krn8,2026-11-16 09:39,2026-11-16,schatten,"gesendet 16.11. 09:50 an finance@benchmark-media.co; storniert durch KS-2026-020, ersetzt durch KS-2026-021",
+KS-2026-019,kunde,KS,2026,19,268,This is Marketing,Katrin Stockinger,16.11.2026,1630.72,309.84,1940.56,EUR,DE,entwurf,,https://drive.google.com/file/d/1cbIy4USgHhW5LCxiU3_P6YAhGQPOtshc/view,,r-805946679130020520,5kp2ifqrg5k8s880mmfot6hl14,2026-11-16 09:39,,schatten,,
+KS-2026-020,storno,KS,2026,20,324,Chat GPT,Katrin Stockinger,16.11.2026,-11750.0,-575.75,-12325.75,EUR,DRITTLAND,entwurf,KS-2026-018,https://drive.google.com/file/d/1_ij42OI8Snop9XmvQUX1V-uOWT1XKFY7/view,,r-5879439938732278230,0726vj6almbgudruj726a5krn8,2026-11-16 10:05,,schatten,Korrektur 16.11.: KSK irrtümlich berechnet (Regel 4a),
+KS-2026-021,kunde,KS,2026,21,324,Chat GPT,Katrin Stockinger,16.11.2026,11750.0,0.0,11750.0,EUR,DRITTLAND,entwurf,KS-2026-018,https://drive.google.com/file/d/1f7MOxnaJHYf7n5ptMGR4ko18b6WvGnLJ/view,,r-5879439938732278230,0726vj6almbgudruj726a5krn8,2026-11-16 10:05,,schatten,Korrektur 16.11.: KSK irrtümlich berechnet (Regel 4a),
+KS-2026-022,kunde,KS,2026,22,339,Gamma,Katrin Stockinger,08.12.2026,2500.0,122.5,2622.5,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1DHZJGWXN6DLqrZHnOEuOmHmsdifn0mYq/view,,r1335699098880011978,24m70limvk200etv818no8auli,2026-12-08 07:14,,schatten,"Entwurf statt Direktversand (Regel 13b): Saulderson Invoice Guidelines – Versand an finance@saulderson.com, Mail/Telefon fehlen",
+KS-2026-023,kunde,KS,2026,23,346,Simplicue,Katrin Stockinger,09.12.2026,4950.0,940.5,5890.5,EUR,DE,gesendet,,https://drive.google.com/file/d/18lnDTl5O37KdUb6D3l8e_X527yJG6Q4S/view,,,4pcjk5f56v925fhsev52v2s8s9,2026-12-09 07:14,09.12.2026,schatten,"direkt versendet (Regel 13b), Message-ID 1a25970cc1aec8fe",
+KS-2026-024,kunde,KS,2026,24,357,Kolsquare,Katrin Stockinger,09.12.2026,4950.0,242.55,5192.55,EUR,EU,entwurf,,https://drive.google.com/file/d/1q-2MMXQkrXY1nbg7NpjiXPuim3HIyNex/view,,r-1075988979424281917,manuell-2026-12-09,2026-12-09 17:09,,schatten,manuell 09.12. (Josh); Empfänger Storyclash GmbH Linz laut Kerstin Jahn 15.10./07.12.; Texte auf Deutsch vereinheitlicht,
+KS-2026-025,kunde,KS,2026,25,314,Shopify,Katrin Stockinger,15.12.2026,10000.0,490.0,10490.0,EUR,EU,gesendet,,https://drive.google.com/file/d/1pC0csDzufVTApgidamdyxA0FyE77fUs3/view,,r572088794814875941,5ap4jgdhgn7mlsdmrtt6ooj1h1,2026-12-15 07:14,2026-12-17,schatten,,
+LL-2026-001,fee,LL,2026,1,132,Klosterfrau Healthcare Group,Tanja Bülter,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-002,fee,LL,2026,2,133,Adobe,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-003,fee,LL,2026,3,136,RAUSCH,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-004,fee,LL,2026,4,142,Burlington,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-005,fee,LL,2026,5,137,No Excess,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-006,fee,LL,2026,6,138,Biogena,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-007,fee,LL,2026,7,143,Machtfit,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-008,fee,LL,2026,8,141,Kilian Paris,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-009,fee,LL,2026,9,139,Duolingo,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-010,fee,LL,2026,10,144,DRYKORN (Festive),Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-011,fee,LL,2026,11,140,Duolingo,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-012,fee,LL,2026,12,150,Kijimea,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-013,fee,LL,2026,13,148,Jo Malone,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-014,fee,LL,2026,14,147,Löwenanteil,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-015,fee,LL,2026,15,149,Trade Republic,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-016,fee,LL,2026,16,151,El Origen,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-017,fee,LL,2026,17,164,Burda,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-018,fee,LL,2026,18,160,CHRIST,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-019,fee,LL,2026,19,146,Apollo (Apollo_Dbyd_2025),Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-020,fee,LL,2026,20,161,Brooklyn Soap,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-021,fee,LL,2026,21,158,E-COMMERCE BERLIN EXPO,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-022,fee,LL,2026,22,152,PRUEFSTER,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-023,fee,LL,2026,23,159,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-024,fee,LL,2026,24,174,Hubspot,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-025,fee,LL,2026,25,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-026,fee,LL,2026,26,163,Miss Germany,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-027,fee,LL,2026,27,157,FEMALE FOUNDERS VENTURE SUMMIT 2026,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-028,fee,LL,2026,28,181,Biogena,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-029,fee,LL,2026,29,153,KAELL,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-030,fee,LL,2026,30,187,Löwenanteil,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-031,fee,LL,2026,31,176,ANCIENT+BRAVE,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-032,fee,LL,2026,32,179,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-033,fee,LL,2026,33,177,ANCIENT+BRAVE,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-039,fee,LL,2026,39,175,Brooklyn Soap,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-040,fee,LL,2026,40,183,Eucerin,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-041,fee,LL,2026,41,156,CAPULET,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-042,fee,LL,2026,42,184,sevdesk,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-043,fee,LL,2026,43,186,Finom,Elena Noemi Miller,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-044,fee,LL,2026,44,198,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-045,fee,LL,2026,45,182,MOS MOSH,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-046,fee,LL,2026,46,172,ECOVAS,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-047,fee,LL,2026,47,162,Kolbe Optik,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-048,fee,LL,2026,48,180,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-049,fee,LL,2026,49,165,BRAUN BÜFFEL,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-051,fee,LL,2026,51,190,Stepstone,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-052,fee,LL,2026,52,192,Personio,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-053,fee,LL,2026,53,166,M.STORIES Female Business Festival 2026,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-054,fee,LL,2026,54,208,MOS MOSH,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-055,fee,LL,2026,55,169,MOS MOSH,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-056,fee,LL,2026,56,213,CleverReach,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-057,fee,LL,2026,57,168,Techniker Krankenkasse,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-058,fee,LL,2026,58,222,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-059,fee,LL,2026,59,223,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-060,fee,LL,2026,60,193,Stepstone,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-061,fee,LL,2026,61,219,BRAX,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-062,fee,LL,2026,62,189,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-063,fee,LL,2026,63,214,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-064,fee,LL,2026,64,212,Skechers,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-065,fee,LL,2026,65,220,Personio,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-066,fee,LL,2026,66,226,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-067,fee,LL,2026,67,221,Hessnatur,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-068,fee,LL,2026,68,207,Leapsome,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-070,fee,LL,2026,70,244,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-071,fee,LL,2026,71,215,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-072,fee,LL,2026,72,173,Linked Summit,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-073,fee,LL,2026,73,194,Stepstone,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-074,fee,LL,2026,74,234,Factorial,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-075,fee,LL,2026,75,233,Leapsome,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-076,fee,LL,2026,76,242,Factorial,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-078,fee,LL,2026,78,199,Eucerin,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-079,fee,LL,2026,79,243,Factorial,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-080,fee,LL,2026,80,228,BRAX,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-081,fee,LL,2026,81,247,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-082,fee,LL,2026,82,238,Stepstone,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-083,fee,LL,2026,83,239,Stepstone,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-084,fee,LL,2026,84,237,Mey & Edlich,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-085,fee,LL,2026,85,209,Apollo (Sun Camapign),Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-086,fee,LL,2026,86,171,sevdesk,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-087,fee,LL,2026,87,202,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-088,fee,LL,2026,88,205,Business Creator Summit,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-089,fee,LL,2026,89,197,Loom,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-090,fee,LL,2026,90,235,mydays,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-091,fee,LL,2026,91,248,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-092,fee,LL,2026,92,203,GoodHabitz,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-093,fee,LL,2026,93,259,MR MARVIS,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-094,fee,LL,2026,94,249,GoodHabitz,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-095,fee,LL,2026,95,216,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-096,fee,LL,2026,96,206,Payback,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-097,fee,LL,2026,97,250,GoodHabitz,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-098,fee,LL,2026,98,263,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-099,fee,LL,2026,99,155,JMGO,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-100,fee,LL,2026,100,245,Michael Page,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-101,fee,LL,2026,101,257,Extra,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-102,fee,LL,2026,102,251,Wolt for Work,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-103,fee,LL,2026,103,210,RAUSCH,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-104,fee,LL,2026,104,225,Wolt for Work,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-105,fee,LL,2026,105,252,Wolt for Work,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-106,fee,LL,2026,106,262,HP,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-107,fee,LL,2026,107,265,HP,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-108,fee,LL,2026,108,240,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-109,fee,LL,2026,109,270,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-110,fee,LL,2026,110,264,epigenics,Anastasia Barner,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-111,fee,LL,2026,111,217,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-112,fee,LL,2026,112,256,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-113,fee,LL,2026,113,269,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-114,fee,LL,2026,114,,Adobe,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-115,fee,LL,2026,115,227,MR MARVIS,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-116,fee,LL,2026,116,167,Techniker Krankenkasse,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-117,fee,LL,2026,117,266,Adobe,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-118,fee,LL,2026,118,280,Union Investment,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-119,fee,LL,2026,119,286,Epassi,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-120,fee,LL,2026,120,253,Michael Page,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-121,fee,LL,2026,121,218,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-122,fee,LL,2026,122,294,HP,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-123,fee,LL,2026,123,293,HP,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-124,fee,LL,2026,124,271,Falke,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-125,fee,LL,2026,125,283,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-126,fee,LL,2026,126,299,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-127,fee,LL,2026,127,296,Probonio,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-128,fee,LL,2026,128,281,Kolsquare,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-129,fee,LL,2026,129,311,Chat GPT,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-130,fee,LL,2026,130,,Microsoft Business User Forum e.V.,Elena Noemi Miller,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-131,fee,LL,2026,131,310,Union Investment,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-132,fee,LL,2026,132,260,Jabra,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-133,fee,LL,2026,133,295,Factorial,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-134,fee,LL,2026,134,303,Casio,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-135,fee,LL,2026,135,273,Michael Page,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-136,fee,LL,2026,136,302,Die Lizenz zum Erfolg - Buchlaunch,Selina Hehl,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-137,fee,LL,2026,137,290,GoodHabitz,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-138,fee,LL,2026,138,285,Lindbergh,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-139,fee,LL,2026,139,300,Adobe,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-140,fee,LL,2026,140,274,American Express,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-141,fee,LL,2026,141,275,American Express,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-142,fee,LL,2026,142,170,BFS,Katrin Stockinger,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-143,fee,LL,2026,143,188,BFS,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-144,fee,LL,2026,144,329,AT World,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-145,fee,LL,2026,145,335,Deloitte,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-146,fee,LL,2026,146,289,Chat GPT,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-147,fee,LL,2026,147,326,Adobe,Julie Lepique,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-148,fee,LL,2026,148,306,Chat GPT,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-149,fee,LL,2026,149,313,Union Investment,Emma-Isadora Hagen,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-152,fee,LL,2026,152,287,Etsy,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-153,fee,LL,2026,153,297,Scalable Capital,Julie Lepique,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-154,fee,LL,2026,154,292,Scalable Capital,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-155,fee,LL,2026,155,312,Jabra,Kira Marie Löhden,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-156,fee,LL,2026,156,288,Tamaris,Alisa Reith,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-157,fee,LL,2026,157,327,PALU,Daniel Reith,,,,,EUR,,altsystem,,,,,,2026-11-11,,n8n,Import aus Finanzsheet (rechnung_ll),
+LL-2026-158,fee,LL,2026,158,322,Hessnatur,Daniel Reith,11.11.2026,625.0,118.75,743.75,EUR,DE,entwurf,,https://drive.google.com/file/d/1olCibR2PokBfHNg29iGO6tRZk1F76CRA/view,,,010bc3bt6mmc58bnl00pm4ka52,2026-11-11 11:34,,schatten,,
+LL-2026-159,fee,LL,2026,159,304,Falke,Daniel Reith,12.11.2026,262.5,49.88,312.38,EUR,DE,entwurf,,https://drive.google.com/file/d/17WtGqYhLTRyWLs6Jnhk-R7sKw8VlIeJ1/view,,,2pd64g6ejc2jdj010orqgss1h1,2026-11-12 06:19,,schatten,,
+LL-2026-160,fee,LL,2026,160,308,HIDROFUGAL,Daniel Reith,12.11.2026,300.0,57.0,357.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1QLyfDlT8mj6OVtt3X5-3QCYuHe6ooaAV/view,,,0730k4dfsq38h6v87jeaefviai,2026-11-12 06:19,,schatten,,
+LL-2026-161,fee,LL,2026,161,315,Casio,Daniel Reith,12.11.2026,800.0,152.0,952.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1D_oJVPAX9VtCvzLx8ngAIiuPRFrYfQBo/view,,,7erog1bequ7jgopf49rnrc8ff3,2026-11-12 06:19,,schatten,,
+LL-2026-162,fee,LL,2026,162,324,Chat GPT,Katrin Stockinger,16.11.2026,2937.5,0,2937.5,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1vc2FS-AHoMBbgX2jLIzTuAYPe2BlaVIG/view,,,0726vj6almbgudruj726a5krn8,2026-11-16 09:39,,schatten,"korrigiert 16.11.: KSK-Position entfernt (Regel 4a), Verweis auf Ersatzrechnung KS-2026-021 (Fee-Rechnungen werden korrigiert, nicht storniert)",
+LL-2026-163,fee,LL,2026,163,268,This is Marketing,Katrin Stockinger,16.11.2026,300.0,57.0,357.0,EUR,DE,entwurf,,https://drive.google.com/file/d/18FgGSqSfDxcA8wcsQLuBiq3ZpUmoPS3o/view,,,5kp2ifqrg5k8s880mmfot6hl14,2026-11-16 09:39,,schatten,,
+LL-2026-164,fee,LL,2026,164,325,Chat GPT,Sophia Tran,17.11.2026,2437.5,0,2437.5,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1HMzesehXbe16wJMvC8B5ush40blx1wQw/view,,,2pclglmk0mqbh1h5maans4hn1a,2026-11-17 06:16,,schatten,"umnummeriert 17.11. von LL-2026-166 (Josh: nie verschickte, verworfene Nummern 164/165 freigegeben)",
+LL-2026-165,fee,LL,2026,165,333,Geely,Daniel Reith,19.11.2026,1875.0,356.25,2231.25,EUR,DE,entwurf,,https://drive.google.com/file/d/1Ohi0ccYJtpt1RKU4qRqZUcWi2TC_XtPX/view,,,72kipahi6dbcvia22sur34m88l,2026-11-19 06:15,,schatten,,
+LL-2026-166,fee,LL,2026,166,229,PALU,Daniel Reith,19.11.2026,156.25,29.69,185.94,EUR,DE,entwurf,,https://drive.google.com/file/d/1i0OzpxQvfhk8OMclCTape9HfFgmawNWY/view,,,7l9bo0dqh4m868m5mphppbk7fo,2026-11-19 09:24,,schatten,,
+LL-2026-167,fee,LL,2026,167,319,Scalable Capital,Kira Marie Löhden,24.11.2026,1200.0,228.0,1428.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1Ru8yuFgyTQ0-ewjnlf0NoMq9inG92A2V/view,,,798rndrlfop685jv94tq4q2mc6,2026-11-24 07:15,,schatten,korrigiert 24.11.: Verweis auf KML-2026-026 statt KML-2026-024 (Regel 9),
+LL-2026-168,fee,LL,2026,168,195,Kolbe Optik,Marco Hausdörfer,24.11.2026,395.0,75.05,470.05,EUR,DE,entwurf,,https://drive.google.com/file/d/1TuOrFgqWXujsRKPGhNsGQx1b1bzg3vu4/view,,,7dr6g34ptekhc8iaha3cloqs6u,2026-11-24 07:15,,schatten,,
+LL-2026-169,fee,LL,2026,169,305,Freelance Summit,Marina Ziblis,24.11.2026,1400.0,266.0,1666.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1tz1AmPhMmQ6jjDLPoyXOaOhQfyxkfDJw/view,,,37dt7qttkh0jrstm02i3d9nttb,2026-11-24 07:15,,schatten,,
+LL-2026-170,fee,LL,2026,170,291,Scalable Capital,Annahita Esmailzadeh,24.11.2026,4166.67,791.67,4958.34,EUR,DE,entwurf,,https://drive.google.com/file/d/1jxHs_W9bI3ulnOf58WgVR0OWp40zyQlX/view,,,6phpf8m2qkka75udb66f4t8tn9,2026-11-24 14:43,,schatten,,
+LL-2026-171,fee,LL,2026,171,301,Probonio,Kira Marie Löhden,27.11.2026,1200.0,228.0,1428.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1qR78ql5VFjesBjE_O6wNPS9CWiSFIyhX/view,,,0v13kqu6u7glgt5jv6ocvf44te,2026-11-27 07:15,,schatten,,
+LL-2026-172,fee,LL,2026,172,,Union Investment,Emma-Isadora Hagen,30.11.2026,7274.25,1382.11,8656.36,EUR,DE,entwurf,,https://drive.google.com/file/d/18i5j3nhCaKcxEGHe1DIJ_3_wEW-7X5y0/view,,,manuell-2026-11-30,2026-11-30 11:46,,schatten,"Sonderfall Union Investment 3. Teilrechnung (25 % Content, ohne Exklusivität); Sheet-Nummer fehlt noch, Josh trägt nach (30.11.)",
+LL-2026-173,fee,LL,2026,173,343,Kolsquare,Sophia Tran,01.12.2026,487.5,92.63,580.13,EUR,EU,entwurf,,https://drive.google.com/file/d/1_rgYtpfZJQMKWLFmDSo7-WDH5S-wroUW/view,,,4pe1pq4sbflnvaaqkm6juuc8tr,2026-12-01 07:14,,schatten,,
+LL-2026-174,fee,LL,2026,174,330,SANVT,Daniel Reith,01.12.2026,375.0,71.25,446.25,EUR,DE,entwurf,,https://drive.google.com/file/d/1fB9AXWibySqY2NqWLlW-naoWFgCcQcdX/view,,,6ct0he17s3su91eaoimog58rrc,2026-12-01 07:14,,schatten,,
+LL-2026-175,fee,LL,2026,175,340,Salamander,Daniel Reith,01.12.2026,598.0,0,598.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1daXObgReuw4x_choVWSxuhCJDyrfleL3/view,,,7auvda4gmb4ud8cdq992brpfcs,2026-12-01 20:38,,schatten,,
+LL-2026-176,fee,LL,2026,176,341,Salamander,Marco Hausdörfer,01.12.2026,498.0,0,498.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1VTHrNkJMk357fCke1I51XRpxnpGmunCk/view,,,2sfcat1a05onrp6l2bbbgjb9qo,2026-12-01 20:41,,schatten,,
+LL-2026-177,fee,LL,2026,177,345,SinoPlaSan,Daniel Reith,02.12.2026,412.5,78.38,490.88,EUR,DE,entwurf,,https://drive.google.com/file/d/1TbJbF71Fa6b7HMzNyxs0al8HsghE15ye/view,,,1ajqv2sce6d3i0nsitm8lav7oh,2026-12-02 07:15,,schatten,,
+LL-2026-178,fee,LL,2026,178,331,Team Beverage,Selina Hehl,02.12.2026,1300.0,0.0,1300.0,EUR,CREATOR_AT,entwurf,,https://drive.google.com/file/d/1pG0i33Fj3xRUHakmcZzvy0DnL7jPt-uF/view,,,2ajj139mfdje9ic71bts9tjsdb,2026-12-02 11:58,,schatten,,
+LL-2026-179,fee,LL,2026,179,277,Open-i,Selina Hehl,02.12.2026,600.0,0.0,600.0,EUR,CREATOR_AT,entwurf,,https://drive.google.com/file/d/1QxwzG1f07DOq-Xwwzc9OquJ9dCc2PQ1_/view,,,3h5fe93gd938712sr916v94qed,2026-12-02 12:33,,schatten,,
+LL-2026-180,fee,LL,2026,180,307,Wolt for Work,Marina Ziblis,03.12.2026,1980.0,376.2,2356.2,EUR,DE,entwurf,,https://drive.google.com/file/d/1Xhd_GweVmvbhEJRKNJ-0ICXHQuFnEVTI/view,,,41vkoqsf50kjqq586jl32tpbnp,2026-12-03 07:15,,schatten,,
+LL-2026-181,fee,LL,2026,181,317,Scalable Capital,Julie Lepique,04.12.2026,700.0,133.0,833.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1Z1x8wxgYZY09jpsfML2NkYd0CxllV4-f/view,,,7bomdvsqe9vapljbeitq0d9963,2026-12-04 10:33,,schatten,,
+LL-2026-182,fee,LL,2026,182,298,Techniker Krankenkasse,Victoria Effer,04.12.2026,8800.0,1672.0,10472.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1fDm1qvPzG2O0UpAK8u4tNYLXyodWs6au/view,,,73bv3l9aqt2s4a494qi3qi8sk3,2026-12-04 10:33,,schatten,,
+LL-2026-183,fee,LL,2026,183,339,Gamma,Katrin Stockinger,08.12.2026,622.5,0,622.5,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1ovmPg_IOVUeCOvYFn95mg5rYkLt9hlRO/view,,,24m70limvk200etv818no8auli,2026-12-08 07:14,,schatten,,
+LL-2026-184,fee,LL,2026,184,346,Simplicue,Katrin Stockinger,09.12.2026,1237.5,235.13,1472.63,EUR,DE,entwurf,,https://drive.google.com/file/d/1GZFta-NdoS_wth-qAfwv96T4HvN2NMwA/view,,,4pcjk5f56v925fhsev52v2s8s9,2026-12-09 07:14,,schatten,,
+LL-2026-185,fee,LL,2026,185,357,Kolsquare,Katrin Stockinger,09.12.2026,1480.05,281.21,1761.26,EUR,EU,entwurf,,https://drive.google.com/file/d/1WJdyitvv8se9SaoakxsuiaEV3rifyzZL/view,,,manuell-2026-12-09,2026-12-09 17:09,,schatten,,
+LL-2026-186,fee,LL,2026,186,191,MOS MOSH,Marco Hausdörfer,10.12.2026,1121.25,213.04,1334.29,EUR,EU,entwurf,,https://drive.google.com/file/d/1Yp4C6Tizwt_IgfCJj3NZuLKuh9tVxDzU/view,,,6o1up8b6q2rflsrv105fpn265g,2026-12-10 07:15,,schatten,,
+LL-2026-187,fee,LL,2026,187,316,LEGO,Daniel Reith,10.12.2026,1360.0,258.4,1618.4,EUR,DE,entwurf,,https://drive.google.com/file/d/12JKoyh0DH2CJBcYMJGKEhy6j9Nf6ic76/view,,,36mrfl9h396jrs4nt9a0auf5tb,2026-12-10 07:15,,schatten,,
+LL-2026-188,fee,LL,2026,188,342,Rituals,Marco Hausdörfer,10.12.2026,1068.16,0,1068.16,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1Gx1FZi_Nh8Lz7D6USOQB7W_GXUJeX3D-/view,,,manuell-2026-12-10-342,2026-12-10 16:41,,schatten,,
+LL-2026-189,fee,LL,2026,189,349,ProvenExpert,Marina Ziblis,14.12.2026,1250.0,237.5,1487.5,EUR,DE,entwurf,,https://drive.google.com/file/d/1ZHtnvfvuoidVYkJYy6RE6wRbyHJgHxLm/view,,,5h1kos53v7oapf06ouok5hf3eq,2026-12-14 07:16,,schatten,,
+LL-2026-190,fee,LL,2026,190,314,Shopify,Katrin Stockinger,15.12.2026,2990.0,568.1,3558.1,EUR,EU,entwurf,,https://drive.google.com/file/d/17gzBBLNNSybITWUK7hXAvZMX_Uo5AR6C/view,,,5ap4jgdhgn7mlsdmrtt6ooj1h1,2026-12-15 07:14,,schatten,,
+LL-2026-191,fee,LL,2026,191,334,365 Talents,Marina Ziblis,15.12.2026,897.0,170.43,1067.43,EUR,EU,entwurf,,https://drive.google.com/file/d/1zO_H8YWcGDZi-yfBCW4IeWeQj4RyETs7/view,,,5bq22s9hvjp09gvceu101l6jja,2026-12-15 10:56,,schatten,,
+LL-2026-192,fee,LL,2026,192,320,Scalable Capital,Kira Marie Löhden,16.12.2026,1200.0,228.0,1428.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1hgiYt1LxNyLZiyq7rsc5mhWk5Remv6BM/view,,,20ms8ff90bit8j6b4htb94be35,2026-12-16 07:14,,schatten,,
+LL-2026-193,fee,LL,2026,193,351,Salamander,Marco Hausdörfer,17.12.2026,498.0,0,498.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1y2HjKsj8ViXSipP9NThypooMYEcXb9HX/view,,,2gr04tv8lbv4u17jq8jkp76sl3,2026-12-17 07:14,,schatten,,
+LL-2026-194,fee,LL,2026,194,352,Salamander,Daniel Reith,17.12.2026,598.0,0,598.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1tRdOSongt_fAIOj5OGDms3SWE-fH99TL/view,,,0va1ttnnsh9va4kc1ook0a71fb,2026-12-17 07:14,,schatten,,
+LL-2026-195,fee,LL,2026,195,360,Open Up,Kira Marie Löhden,17.12.2026,1450.0,275.5,1725.5,EUR,DE,entwurf,,https://drive.google.com/file/d/1hh3bzT73HM0lLNl-MblOlbHd6XY8cKyq/view,,,3orrstm6nke3rl3ogtinv508a8,2026-12-17 15:12,,schatten,,
+MH-2026-001,kunde,MH,2026,1,161,Brooklyn Soap,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MH-2026-002,kunde,MH,2026,2,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MH-2026-003,kunde,MH,2026,3,154,MOS MOSH,Marco Hausdörfer,,,,,EUR,,storniert,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MH-2026-004,kunde,MH,2026,4,182,MOS MOSH,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MH-2026-005,kunde,MH,2026,5,162,Kolbe Optik,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MH-2026-006,kunde,MH,2026,6,165,BRAUN BÜFFEL,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MH-2026-007,kunde,MH,2026,7,208,MOS MOSH,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MH-2026-008,kunde,MH,2026,8,221,Hessnatur,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MH-2026-010,kunde,MH,2026,10,228,BRAX,Marco Hausdörfer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MH-2026-011,kunde,MH,2026,11,195,Kolbe Optik,Marco Hausdörfer,24.11.2026,1975.0,375.25,2350.25,EUR,DE,entwurf,,https://drive.google.com/file/d/1pMft0YlME3bujDDZSQHa-Z5ZTj9xmzlx/view,,r3815874593928505215,7dr6g34ptekhc8iaha3cloqs6u,2026-11-24 07:15,,schatten,,
+MH-2026-012,kunde,MH,2026,12,341,Salamander,Marco Hausdörfer,01.12.2026,2000.0,98.0,2098.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1cQA7y5W7K-IjbPbiDlsD-1RQuq6MwlEf/view,,r7006620682573965019,2sfcat1a05onrp6l2bbbgjb9qo,2026-12-01 20:41,,schatten,,
+MH-2026-013,kunde,MH,2026,13,191,MOS MOSH,Marco Hausdörfer,10.12.2026,3750.0,183.75,3933.75,EUR,EU,gesendet,,https://drive.google.com/file/d/1c5JupvODMcqYGQxbr_BIEWFfgT23BRlT/view,,,6o1up8b6q2rflsrv105fpn265g,2026-12-10 07:15,10.12.2026,schatten,"direkt versendet (Regel 13b), Message-ID 1a25e994395f6f8f",
+MH-2026-014,kunde,MH,2026,14,342,Rituals,Marco Hausdörfer,10.12.2026,4289.8,210.2,4500.0,EUR,DRITTLAND,gesendet,,https://drive.google.com/file/d/1dLy9Io_-qitOtv9w517cA_gt1P8zKt8E/view,,r3591697625094629018,manuell-2026-12-10-342,2026-12-10 16:41,10.12.2026,schatten,"PO 78007; im Portal angemeldet, Versand per Mail (Josh 10.12.2026)",
+MH-2026-015,kunde,MH,2026,15,351,Salamander,Marco Hausdörfer,17.12.2026,2000.0,98.0,2098.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1yFqfXs0qygyR-hnPWbmXjq49lDmfDOpK/view,,r4133738887127647312,2gr04tv8lbv4u17jq8jkp76sl3,2026-12-17 07:14,,schatten,,
+MZ-2026-001,kunde,MZ,2026,1,143,Machtfit,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-002,kunde,MZ,2026,2,184,sevdesk,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-003,kunde,MZ,2026,3,223,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-004,kunde,MZ,2026,4,202,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-005,kunde,MZ,2026,5,248,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-006,kunde,MZ,2026,6,203,GoodHabitz,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-007,kunde,MZ,2026,7,249,GoodHabitz,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-008,kunde,MZ,2026,8,250,GoodHabitz,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-009,kunde,MZ,2026,9,251,Wolt for Work,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-010,kunde,MZ,2026,10,225,Wolt for Work,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-011,kunde,MZ,2026,11,252,Wolt for Work,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-012,kunde,MZ,2026,12,240,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-013,kunde,MZ,2026,13,270,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-014,kunde,MZ,2026,14,256,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-015,kunde,MZ,2026,15,269,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-017,kunde,MZ,2026,17,283,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-018,kunde,MZ,2026,18,299,Leapsome,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-020,kunde,MZ,2026,20,300,Adobe,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-021,kunde,MZ,2026,21,329,AT World,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-022,kunde,MZ,2026,22,335,Deloitte,Marina Ziblis,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+MZ-2026-023,kunde,MZ,2026,23,305,Freelance Summit,Marina Ziblis,24.11.2026,7000.0,1330.0,8330.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1Osx3Fm7qxndsCne82BgAFe2COxoskA9P/view,,r-9049220319746899598,37dt7qttkh0jrstm02i3d9nttb,2026-11-24 07:15,,schatten,,
+MZ-2026-024,kunde,MZ,2026,24,307,Wolt for Work,Marina Ziblis,03.12.2026,9900.0,1881.0,11781.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1zbe6PIhuzeacZum8x_13byFm0avQ9pqM/view,,r-5002771799716367477,41vkoqsf50kjqq586jl32tpbnp,2026-12-03 07:15,,schatten,,
+MZ-2026-025,kunde,MZ,2026,25,349,ProvenExpert,Marina Ziblis,14.12.2026,5000.0,950.0,5950.0,EUR,DE,entwurf,,https://drive.google.com/file/d/1qMLJ-7TfxFRg2jSZnNc51KMxNQl1gBQw/view,,r-2197849583662782803,5h1kos53v7oapf06ouok5hf3eq,2026-12-14 07:16,,schatten,,
+MZ-2026-026,kunde,MZ,2026,26,334,365 Talents,Marina Ziblis,15.12.2026,3000.0,147.0,3147.0,EUR,EU,entwurf,,https://drive.google.com/file/d/17oMRq5rBhWeEgUGTgsK9mcUcMIES1b77/view,,r-3165014276496048088,5bq22s9hvjp09gvceu101l6jja,2026-12-15 10:56,,schatten,,
+SH-2026-001,kunde,SH,2026,1,302,Die Lizenz zum Erfolg - Buchlaunch,Selina Hehl,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+SH-2026-002,kunde,SH,2026,2,331,Team Beverage,Selina Hehl,02.12.2026,7358.07,0.0,7358.07,EUR,CREATOR_AT,gesendet,,https://drive.google.com/file/d/1InONJa_I9eWIZqeswbOe0Y8SnUQYYh3f/view,,r1866875844581138580,2ajj139mfdje9ic71bts9tjsdb,2026-12-02 11:58,2026-12-02,schatten,10.12.2026 ohne Storno ergänzt: USt-IdNr. Kunde DE300574582 (Josh); Entwurf im Rechnungsthread,https://drive.google.com/file/d/1n7OE59MnBurKn5q6voocVvmr6pZ0CW8K/view
+SH-2026-003,kunde,SH,2026,3,277,Open-i,Selina Hehl,02.12.2026,3066.72,0.0,3066.72,EUR,CREATOR_AT,gesendet,,https://drive.google.com/file/d/1hcmKxMqcAEMWQZnA9e0j81QM_spXEhie/view,,r6781375374911033579,3h5fe93gd938712sr916v94qed,2026-12-02 12:33,2026-12-02,schatten,,https://drive.google.com/file/d/1lZk6nTPd363Yj4Z7u4tBBSAJKyo4AnPe/view
+ST-2026-001,kunde,ST,2026,1,325,Chat GPT,Sophia Tran,17.11.2026,9750.0,0.0,9750.0,EUR,DRITTLAND,entwurf,,https://drive.google.com/file/d/1gTSI9scb2CrefyXU8bTNtWVA8TdEMGK-/view,,r-6310711836796517967,2pclglmk0mqbh1h5maans4hn1a,2026-11-17 06:16,,schatten,,
+ST-2026-002,kunde,ST,2026,2,343,Kolsquare,Sophia Tran,01.12.2026,2045.55,0.0,2045.55,EUR,EU,entwurf,,https://drive.google.com/file/d/1EV6vK5iPdhHq02zGsxkCt8D45qJR5XjD/view,,r6690078963933453555,4pe1pq4sbflnvaaqkm6juuc8tr,2026-12-01 07:14,,schatten,"korrigiert 07.12.: Empfänger Storyclash GmbH, Linz (ATU69364314) statt Kolsquare SAS auf Wunsch Kerstin Jahn; gleiche Nummer/Datum wie KS-2026-014 (Josh); Antwortentwurf r3128992787209886186",
+VE-2026-001,kunde,VE,2026,1,164,Burda,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+VE-2026-002,kunde,VE,2026,2,159,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+VE-2026-003,kunde,VE,2026,3,179,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+VE-2026-004,kunde,VE,2026,4,180,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+VE-2026-005,kunde,VE,2026,5,168,Techniker Krankenkasse,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+VE-2026-006,kunde,VE,2026,6,189,Charité,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+VE-2026-007,kunde,VE,2026,7,173,Linked Summit,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+VE-2026-008,kunde,VE,2026,8,206,Payback,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+VE-2026-009,kunde,VE,2026,9,,Adobe,Victoria Effer,,,,,EUR,,altsystem,,,,,,2026-11-02,,n8n,Import aus Finanzsheet (rechnung_creator),
+VE-2026-010,kunde,VE,2026,10,298,Techniker Krankenkasse,Victoria Effer,04.12.2026,44149.02,8388.31,52537.33,EUR,DE,entwurf,,https://drive.google.com/file/d/1schDYOhAobXqx1lS9tvKgl5ZpC9bQ4Jl/view,,r4777454287197737564,73bv3l9aqt2s4a494qi3qi8sk3,2026-12-04 10:33,,schatten,,https://drive.google.com/file/d/1etWzBpKq14-1kiKUOHhD-ugWpuZ40KJK/view
