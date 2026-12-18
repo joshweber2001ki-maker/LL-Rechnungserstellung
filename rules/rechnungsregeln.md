@@ -266,10 +266,10 @@ in beiden Betriebsmodi.
 - Steuer (Regel vom 18.12.2026, Josh): USt auf der Fee-Rechnung nur, wenn auch die Kundenrechnung USt ausweist.
   - Kunde DE ⇒ 19 % USt (wie bisher).
   - Kunde im EU-Ausland (Kundenrechnung Reverse Charge, ohne USt) ⇒ **ohne USt**; die KSK-Position der Kundenrechnung
-    wird als eigene Position durchgereicht (wie Drittland, aber ohne Hinweis auf § 4 Nr. 5 UStG). Ausnahme: Creatorin
-    arbeitet über eine UG/GmbH (`entity: ug|gmbh`) ⇒ 19 % USt, kein KSK-Durchreichen.
+    wird als eigene Position durchgereicht (wie Drittland, aber ohne Hinweis auf § 4 Nr. 5 UStG). Gilt auch für
+    Creator:innen mit UG/GmbH (`entity: ug|gmbh`) – dort ohne KSK-Position (Kostenumlage ist Erlös der Gesellschaft).
   - (Vom 17.11. bis 17.12.2026 wurden EU-Fälle mit 19 % USt auf Fee + KSK abgerechnet – korrigiert: LL-2026-185, 186,
-    190, 191.)
+    190, 191, 173.)
   Kunde im Drittland (CH, GB, US …) ⇒ steuerfrei „gemäß § 4 Nr. 5 Buchst. c UStG" (Vermittlungsleistung zu
   einem im Drittland ausgeführten Umsatz) und KSK-Anteil der Kundenrechnung als eigene Position durchreichen
   (Beispiel LL-2026-151). Creatorin AT ⇒ ohne USt, Reverse Charge.
@@ -515,6 +515,9 @@ Jeder Tageslauf liest die **neuen** Mails im Posteingang von finance@ einmal und
 ---
 
 ## Änderungsprotokoll
+
+- 2026-12-18 · Regel 10: auch bei Creator:innen mit UG/GmbH keine USt auf der Fee-Rechnung, wenn der Kunde im Ausland
+  sitzt (Josh). LL-2026-173 (Sophia Tran / Kolsquare, AT) unter gleicher Nummer auf 487,50 € ohne USt korrigiert.
 
 - 2026-12-18 · Regel 13/14/20: Rechnungen (Kunde + Fee) in beiden Modi zusätzlich im Rechnungsordner des
   Kampagnenordners ablegen; Ordner „_parallelbetrieb“ heißt jetzt „_Rechnungsbot“ (Sammelordner je Tag für den
