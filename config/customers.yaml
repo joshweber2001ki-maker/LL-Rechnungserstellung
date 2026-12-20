@@ -51,7 +51,7 @@ Edelman:
 Union Investment:
   country: DE
   reference_label: ["ANID", "Bestellnummer"]
-  notes: "ANID und Bestellnummer müssen im Empfängerblock stehen (siehe EIH-2026-018)."
+  notes: "Rechnungsadresse (Josh, 20.12.2026): Union Investment Management GmbH, Weißfrauenstr. 7, 60311 Frankfurt + ANID AN01665702343 + Bestellnummer 4700001050 im Empfängerblock – NICHT Neue Mainzer Str. 6-12 / Talea Götzinger-von Reinhardt (falsche Ablageversion von EIH-2026-018/025/026, am 20.12. korrigiert). Kontakt im Sheet „Sonderfall“: Versand über Portal, kein Mail-Entwurf."
 
 Whalar:
   country: GB
