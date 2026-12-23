@@ -25,3 +25,4 @@ datum,nummer,sheet_nummer,kunde,creator,kontakt,faellig,betrag,aktion,grund,wied
 2026-12-19,DR-2026-030,303,Casio,Daniel Reith,,19.10.2026,,manuell_erinnert,"Nachfassen direkter formuliert (Josh, 19.12.): ersetzt Entwurf r6487147232242844633; Verlauf 21.10./24.11./08.12./10.12. genannt, Zahltermin bis 21.12. erbeten",,r-7590428328387702071
 2026-12-22,DR-2026-042,330,SANVT,Daniel Reith,,15.12.2026,,erledigt,"Zahlungseingang SANVT GmbH 1.785,00 EUR laut Kontowecker 14.12.2026 (Sheet-Status noch RE Erinnerung gesendet)",,
 2026-12-22,DR-2026-034,,,,,,,zurueckgestellt,"Kelly Knudsen (Etsy) 18.12.: Restzahlung 85,75 EUR angewiesen, Verarbeitung voraussichtlich 24.12.2026",2026-12-27,
+2026-12-23,EIH-2026-023,289,Chat GPT,Emma-Isadora Hagen,,25.12.2026,,erledigt,"Alex (Benchmark Finance) bestätigt am 22.12.2026 im Thread 'Payment reminder EIH-2026-023': heute bezahlt, Eingang am 23.12. erwartet",,
